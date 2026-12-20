@@ -1,0 +1,2566 @@
+id,question,type,gold_answer,system_answer,answer,tools_used,calls,llm_calls,json_errors,seen_pages,in_tokens,out_tokens,cost_usd,seconds,context
+101,By what percentage did Dangote Cement's profit for the year grow from 2024 to 2025?,calculation,"From N503,247m (2024) to N1,014,921m (2025): about +101.7% (Group)","Dangote Cement's Group profit for the year grew by 101.67% from 2024 to 2025, rising from ₦503,247 million to ₦1,014,921 million (DANGCEM 2025, p.21).","Dangote Cement's Group profit for the year grew by 101.67% from 2024 to 2025, rising from ₦503,247 million to ₦1,014,921 million (DANGCEM 2025, p.21).",search_reports;calculate,"[{""tool"": ""search_reports"", ""args"": {""query"": ""profit for the year"", ""company"": ""DANGCEM"", ""year"": 2025}, ""result"": ""(DANGCEM 2025, p.22) DANGCEM 2025 audited financial statements, page 22:\nDANGOTE CEMENT PLC\nCONSOLIDATED AND SEPARATE STATEMENTS OF COMPREHENSIVE INCOME\nFOR THE YEAR ENDED 31 DECEMBER 2025\nGroup | Com""}, {""tool"": ""calculate"", ""args"": {""expression"": ""(1014921 - 503247) / 503247 * 100""}, ""result"": ""101.6745""}]",3,0,DANGCEM 2025 21;DANGCEM 2025 22;DANGCEM 2025 24;DANGCEM 2025 25;DANGCEM 2025 89,10672,233,0.00118,3.1,"[search_reports {""query"": ""profit for the year"", ""company"": ""DANGCEM"", ""year"": 2025}]
+(DANGCEM 2025, p.22) DANGCEM 2025 audited financial statements, page 22:
+DANGOTE CEMENT PLC
+CONSOLIDATED AND SEPARATE STATEMENTS OF COMPREHENSIVE INCOME
+FOR THE YEAR ENDED 31 DECEMBER 2025
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Profit for the year | 1,014,921 | 503,247 | 708,842 | 1,027,217
+Other comprehensive income, net of tax:
+Items that may be reclassified subsequently to profit or loss:
+Exchange differences on translating net investments in
+(57,258) | 471,287 | - | - foreign operations
+Other comprehensive (loss)/income for the year, net of tax | (57,258) | 471,287 | - | -
+Total comprehensive income for the year | 957,663 | 974,534 | 708,842 | 1,027,217
+Total comprehensive income for the year attributable to:
+Owners of the Company | 936,911 | 956,124 | 708,842 | 1,027,217
+Non-controlling Interests | 20,752 | 18,410 | - | -
+957,663 | 974,534 | 708,842 | 1,027,217
+The accompanying notes form an integral part of these consolidated and separate financial statements
+21
+
+(DANGCEM 2025, p.21) DANGCEM 2025 audited financial statements, page 21:
+DANGOTE CEMENT PLC
+CONSOLIDATED AND SEPARATE STATEMENTS OF PROFIT OR LOSS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+Notes | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Revenue | 5 | 4,306,704 | 3,580,550 | 2,956,515 | 2,192,695
+Production cost of sales | 7 | (1,634,430) | (1,645,651) | (1,169,998) | (988,041)
+Gross profit | 2,672,274 | 1,934,899 | 1,786,517 | 1,204,654
+Administrative expenses | 8 | (261,761) | (220,537) | (131,682) | (93,385)
+Selling and distribution expenses | 9 | (682,763) | (618,664) | (396,099) | (360,987)
+Other income | 11 | 42,251 | 57,070 | 25,693 | 29,627
+Impairment of financial assets | 30.6.1 | (4,724) | (726) | (10,605) | (387)
+Profit from operating activities | 1,765,277 | 1,152,042 | 1,273,824 | 779,522
+Finance income | 10.1 | 109,942 | 168,572 | 283,342 | 775,686
+Finance costs | 10.2 | (351,504) | (700,299) | (484,349) | (378,881)
+Gain on net monetary position | 35 | 6,452 | 109,404 | - | -
+Share of profit from associate | 18.3 | 2,493 | 2,818 | - | -
+Profit before tax | 1,532,660 | 732,537 | 1,072,817 | 1,176,327
+Income tax expense | 14.1 | (517,739) | (229,290) | (363,975) | (149,110)
+Profit for the year | 1,014,921 | 503,247 | 708,842 | 1,027,217
+Profit for the year attributable to:
+Owners of the Company | 1,002,847 | 498,192 | 708,842 | 1,027,217
+Non-controlling Interests | 12,074 | 5,055 | - | -
+1,014,921 | 503,247 | 708,842 | 1,027,217
+Earnings per share, basic and diluted (Naira) | 13 | 59.86 | 29.74 | 42.31 | 61.32
+The accompanying notes form an integral part of these consolidated and separate financial statements
+20
+
+(DANGCEM 2025, p.89) DANGCEM 2025 audited financial statements, page 89:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+35 | IAS 29 Financial Reporting in Hyperinflationary Economies (continued)
+The application of IAS 29 resulted in uplift for net asset value to ₦47.9 billion (2024: ₦52.0 billion) for Dangote Cement (Sierra Leone)
+Limited. Profit for the year was uplifted with ₦3.6 billion (2024: ₦18.8 billion). The results, net assets and cash flows were translated at the
+closing rates on 31 December 2025 from the local currencies to Naira as shown in Note 10.2.
+The table below shows the 2025 historical and inflation adjusted numbers for the entities.
+Dangote Cement (Sierra Dangote Cement (Sierra
+Leone) Limited | Leone) Limited
+Inflation | Inflation
+Historical | Historical
+adjusted | adjusted
+31/12/2025 31/12/2025 | 31/12/2024 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Information in respect of the profit and loss
+Revenue | - | - | 1,149 | 1,034
+Profit from operating activities | (5,738) | (2,132) | (7,555) | (2,370)
+Gain on monetary assets | 6,452 | - | 21,859 | -
+Profit before tax | 132 | (2,739) | 4,115 | (12,213)
+Profit for the year | 858 | (2,739) | 6,535 | (12,244)
+Information in respect of the financial position of the subsidiaries
+Total non-current assets | 81,260 | 17,464 | 89,009 | 19,986
+Total current assets | 3,373 | 3,348 | 4,228 | 3,989
+Total assets | 84,633 | 20,812 | 93,237 | 23,975
+Total current liabilities | 147,902 | 2,006 | 158,004 | 2,106
+Total non-current liabilities | 26,116 | 156,041 | 28,623 | 167,264
+Total equity | (89,385) | (137,235) | (93,390) | (145,395)
+36 | Contingent liabilities
+The Group and Company are engaged in law suits that have arisen in the normal course of business. The contingent liabilities in respect of
+pending litigation and other claims amounted to ₦457.4 billion and ₦76.9 billion for the Group and Company respectively (2024: ₦308.2
+
+(DANGCEM 2025, p.24) DANGCEM 2025 audited financial statements, page 24:
+DANGOTE CEMENT PLC
+CONSOLIDATED STATEMENT OF CHANGES IN EQUITY
+FOR THE YEAR ENDED 31 DECEMBER 2025
+Group
+Currency | Attributable | Non-
+Share | Share | Treasury | Retained | translation | Capital | to owners of | controlling
+capital | premium | Shares | earnings | reserve | contribution | the Company | interests | Total equity
+₦'million | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+[...]
+Total comprehensive income for the year
+Profit for the year | - | - | - | 1,002,847 | - | - | 1,002,847 | 12,074 | 1,014,921
+Other comprehensive income/(loss) for the year, net of tax | - | - | - | - | (65,936) | - | (65,936) | 8,678 | (57,258)
+Total comprehensive income/(loss) for the year | - | - | - | 1,002,847 | (65,936) | - | 936,911 | 20,752 | 957,663
+Loss on net monetary position (Note 35) | - | - | - | (9,753) | - | - | (9,753) | (77) | (9,830)
+Transactions with owners of the Company
+Contributions and distributions
+Transfer of share (Note 18.6) | - | - | - | (12,210) | (14,190) | - | (26,400) | 26,400 | -
+Dividends | - | - | - | (502,565) | - | - | (502,565) | (377) | (502,942)
+Total contributions and distributions | - | - | - | (514,775) | (14,190) | - | (528,965) | 26,023 | (502,942)
+Total transactions with owners of the Company | - | - | - | (514,775) | (14,190) | - | (528,965) | 26,023 | (502,942)
+Balance as at 31 December 2025 | 8,437 | 42,014 | (41,423) | 1,505,365 | 1,002,966 | 2,877 | 2,520,236 | 99,900 | 2,620,136
+The accompanying notes form an integral part of these consolidated and separate financial statements
+23
+
+(DANGCEM 2025, p.25) DANGCEM 2025 audited financial statements, page 25:
+DANGOTE CEMENT PLC
+SEPARATE STATEMENT OF CHANGES IN EQUITY
+FOR THE YEAR ENDED 31 DECEMBER 2025
+Company
+Share | Share | Treasury | Capital | Retained
+capital | premium | Shares | contribution | earnings | Total equity
+₦'million | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+Balance as at 1 January 2024 | 8,520 | 42,430 | (86,579) | 2,828 | 1,635,765 | 1,602,964
+Total comprehensive income for the year
+Profit for the year | - | - | - | - | 1,027,217 | 1,027,217
+Other comprehensive income for the year, net of tax | - | - | - | - | - | -
+Total comprehensive income for the year | - | - | - | - | 1,027,217 | 1,027,217
+Transactions with owners of the Company
+Contributions and distributions
+Dividends | - | - | - | - | (502,565) | (502,565)
+Treasury shares cancelled | (83) | (416) | 45,156 | - | (44,657) | -
+Total contributions and distributions | (83) | (416) | 45,156 | - | (547,222) | (502,565)
+Total transactions with owners of the Company | (83) | (416) | 45,156 | - | (547,222) | (502,565)
+Balance as at 31 December 2024 | 8,437 | 42,014 | (41,423) | 2,828 | 2,115,760 | 2,127,616
+Balance as at 1 January 2025 | 8,437 | 42,014 | (41,423) | 2,828 | 2,115,760 | 2,127,616
+Total comprehensive income for the year
+Profit for the year | - | - | - | - | 708,842 | 708,842
+Other comprehensive income for the year, net of tax | - | - | - | - | - | -
+Total comprehensive income for the year | - | - | - | - | 708,842 | 708,842
+Transactions with owners of the Company
+Contributions and distributions
+Dividends | - | - | - | - | (502,565) | (502,565)
+Total contributions and distributions | - | - | - | - | (502,565) | (502,565)
+Total transactions with owners of the Company | - | - | - | - | (502,565) | (502,565)
+Balance as at 31 December 2025 | 8,437 | 42,014 | (41,423) | 2,828 | 2,322,037 | 2,333,893
+The accompanying notes form an integral part of these consolidated and separate financial statements
+24
+
+[calculate {""expression"": ""(1014921 - 503247) / 503247 * 100""}]
+101.6745"
+102,What was Dangote Cement's net profit margin (profit for the year divided by revenue) in 2025?,calculation,"N1,014,921m / N4,306,704m = about 23.6% (Group)","Dangote Cement's 2025 Group net profit margin was 23.57%, calculated as profit for the year of ₦1,014,921 million divided by revenue of ₦4,306,704 million (DANGCEM 2025, p.21).","Dangote Cement's 2025 Group net profit margin was 23.57%, calculated as profit for the year of ₦1,014,921 million divided by revenue of ₦4,306,704 million (DANGCEM 2025, p.21).",search_reports;calculate,"[{""tool"": ""search_reports"", ""args"": {""query"": ""profit for the year revenue"", ""company"": ""DANGCEM"", ""year"": 2025}, ""result"": ""(DANGCEM 2025, p.89) DANGCEM 2025 audited financial statements, page 89:\nDANGOTE CEMENT PLC\nNOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS\nFOR THE YEAR ENDED 31 DECEMBER 2025\n35 | IAS 29 ""}, {""tool"": ""calculate"", ""args"": {""expression"": ""1014921 / 4306704 * 100""}, ""result"": ""23.5661""}]",3,0,DANGCEM 2025 21;DANGCEM 2025 4;DANGCEM 2025 49;DANGCEM 2025 65;DANGCEM 2025 89,11746,256,0.0013,2.8,"[search_reports {""query"": ""profit for the year revenue"", ""company"": ""DANGCEM"", ""year"": 2025}]
+(DANGCEM 2025, p.89) DANGCEM 2025 audited financial statements, page 89:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+35 | IAS 29 Financial Reporting in Hyperinflationary Economies (continued)
+The application of IAS 29 resulted in uplift for net asset value to ₦47.9 billion (2024: ₦52.0 billion) for Dangote Cement (Sierra Leone)
+Limited. Profit for the year was uplifted with ₦3.6 billion (2024: ₦18.8 billion). The results, net assets and cash flows were translated at the
+closing rates on 31 December 2025 from the local currencies to Naira as shown in Note 10.2.
+The table below shows the 2025 historical and inflation adjusted numbers for the entities.
+Dangote Cement (Sierra Dangote Cement (Sierra
+Leone) Limited | Leone) Limited
+Inflation | Inflation
+Historical | Historical
+adjusted | adjusted
+31/12/2025 31/12/2025 | 31/12/2024 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Information in respect of the profit and loss
+Revenue | - | - | 1,149 | 1,034
+Profit from operating activities | (5,738) | (2,132) | (7,555) | (2,370)
+Gain on monetary assets | 6,452 | - | 21,859 | -
+Profit before tax | 132 | (2,739) | 4,115 | (12,213)
+Profit for the year | 858 | (2,739) | 6,535 | (12,244)
+Information in respect of the financial position of the subsidiaries
+Total non-current assets | 81,260 | 17,464 | 89,009 | 19,986
+Total current assets | 3,373 | 3,348 | 4,228 | 3,989
+Total assets | 84,633 | 20,812 | 93,237 | 23,975
+Total current liabilities | 147,902 | 2,006 | 158,004 | 2,106
+Total non-current liabilities | 26,116 | 156,041 | 28,623 | 167,264
+Total equity | (89,385) | (137,235) | (93,390) | (145,395)
+36 | Contingent liabilities
+The Group and Company are engaged in law suits that have arisen in the normal course of business. The contingent liabilities in respect of
+pending litigation and other claims amounted to ₦457.4 billion and ₦76.9 billion for the Group and Company respectively (2024: ₦308.2
+
+(DANGCEM 2025, p.21) DANGCEM 2025 audited financial statements, page 21:
+DANGOTE CEMENT PLC
+CONSOLIDATED AND SEPARATE STATEMENTS OF PROFIT OR LOSS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+Notes | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Revenue | 5 | 4,306,704 | 3,580,550 | 2,956,515 | 2,192,695
+Production cost of sales | 7 | (1,634,430) | (1,645,651) | (1,169,998) | (988,041)
+Gross profit | 2,672,274 | 1,934,899 | 1,786,517 | 1,204,654
+Administrative expenses | 8 | (261,761) | (220,537) | (131,682) | (93,385)
+Selling and distribution expenses | 9 | (682,763) | (618,664) | (396,099) | (360,987)
+Other income | 11 | 42,251 | 57,070 | 25,693 | 29,627
+Impairment of financial assets | 30.6.1 | (4,724) | (726) | (10,605) | (387)
+Profit from operating activities | 1,765,277 | 1,152,042 | 1,273,824 | 779,522
+Finance income | 10.1 | 109,942 | 168,572 | 283,342 | 775,686
+Finance costs | 10.2 | (351,504) | (700,299) | (484,349) | (378,881)
+Gain on net monetary position | 35 | 6,452 | 109,404 | - | -
+Share of profit from associate | 18.3 | 2,493 | 2,818 | - | -
+Profit before tax | 1,532,660 | 732,537 | 1,072,817 | 1,176,327
+Income tax expense | 14.1 | (517,739) | (229,290) | (363,975) | (149,110)
+Profit for the year | 1,014,921 | 503,247 | 708,842 | 1,027,217
+Profit for the year attributable to:
+Owners of the Company | 1,002,847 | 498,192 | 708,842 | 1,027,217
+Non-controlling Interests | 12,074 | 5,055 | - | -
+1,014,921 | 503,247 | 708,842 | 1,027,217
+Earnings per share, basic and diluted (Naira) | 13 | 59.86 | 29.74 | 42.31 | 61.32
+The accompanying notes form an integral part of these consolidated and separate financial statements
+20
+
+(DANGCEM 2025, p.49) DANGCEM 2025 audited financial statements, page 49:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+6 | Segment information (continued)
+6.2 Segment revenue and results
+The following is an analysis of the Group's revenue, results, assets and liabilities by reportable segment. Performance is measured based
+on segment sales revenue, earnings before interest, tax, depreciation and amortisation (EBITDA) and profit from operating activities, as
+included in the internal management reports that are reviewed by the Executive Management Committee. Segment revenue and
+operating profit are used to measure performance as management believes that such information is the most relevant in evaluating results
+of certain segments relative to other entities that operate within the industry.
+Profit is measured from the sales of cement and clinker excluding cost of sales, Selling, Distribution and administrative expense together
+with other operating income and expenses directly attributable to the segment
+For the year ended 31 December 2025
+Central
+Nigeria | Pan Africa | Administra- | Eliminations | Total
+Segment Results | tive costs
+₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+Revenue | 2,956,515 | 1,455,970 | - | (105,781) | 4,306,704
+EBITDA* | 1,763,535 | 294,080 | (82,838) | 6,357 | 1,981,134
+Depreciation, amortisation, write off and Impairment | 116,039 | 100,697 | - | (879) | 215,857
+Other income | 24,688 | 17,643 | - | (80) | 42,251
+Profit from operating activities | 1,647,496 | 193,383 | (82,838) | 7,236 | 1,765,277
+Finance income | 150,450 | 209,358 | - | (249,866) | 109,942
+Finance costs | 341,033 | 51,417 | - | (40,946) | 351,504
+Gain on net monetary assets | - | 6,452 | - | - | 6,452
+Income tax expense | 465,877 | 51,862 | - | - | 517,739
+Profit/(loss) after tax | 991,036 | 305,914 | (82,838) | (199,191) | 1,014,921
+Segment Assets & Liabilities
+Non-current assets | 3,480,978 | 2,469,286 | - | (1,881,494) | 4,068,770
+
+(DANGCEM 2025, p.65) DANGCEM 2025 audited financial statements, page 65:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+[...]
+Dangote Cement South | Dangote Cement Senegal
+DCP Cement Limited
+Africa (Pty) Limited | S.A
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+Information in respect of the financial position of the subsidiaries
+Current assets | 87,810 | 87,041 | 236,811 | 121,370 | 154,086 | 164,707
+Non-current assets | 208,321 | 202,535 | 115,642 | 115,673 | 275,203 | 265,422
+Current liabilities | 120,924 | 129,486 | 68,470 | 51,817 | 81,615 | 76,151
+Non-current liabilities | 8,854 | 6,217 | 25,053 | 13,081 | 93,441 | 89,948
+Equity attributable to owners of the Company | 165,945 | 153,619 | 258,930 | 172,145 | 254,233 | 264,030
+Non-controlling interests | 408 | 254 | - | - | - | -
+Information in respect of the profit and loss and other comprehensive income
+Revenue | 223,543 | 222,523 | 206,787 | 176,991 | 151,043 | 192,166
+Expenses | (221,067) | (217,886) | (75,172) | (91,624) | (134,713) | (155,087)
+Tax expense | (422) | (1,237) | (44,830) | (25,331) | (7,115) | (9,548)
+Profit for the year | 2,054 | 3,400 | 86,785 | 60,036 | 9,215 | 27,531
+Profit attributable to owners of the Company | 1,315 | 2,176 | 78,106 | 54,032 | 8,293 | 27,528
+Profit attributable to the non-controlling interests | 739 | 1,224 | 8,679 | 6,004 | 922 | 3
+Profit for the year | 2,054 | 3,400 | 86,785 | 60,036 | 9,215 | 27,531
+Other comprehensive income for the year, net of tax | - | - | - | - | - | -
+Total comprehensive income for the year | 2,054 | 3,400 | 86,785 | 60,036 | 9,215 | 27,531
+Total comprehensive income attributable to owners
+of the Company | 1,315 | 2,176 | 78,106 | 54,032 | 8,293 | 27,528
+Total comprehensive income attributable to the non-
+controlling interests | 739 | 1,224 | 8,679 | 6,004 | 922 | 3
+Total comprehensive income for the year | 2,054 | 3,400 | 86,785 | 60,036 | 9,215 | 27,531
+Information in respect of the cash flows of the
+Subsidiary | 27 | 27 | 27
+
+(DANGCEM 2025, p.4) DANGCEM 2025 audited financial statements, page 4:
+DANGOTE CEMENT PLC
+CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 DECEMBER 2025
+Directors’ Report continued
+6. The Board ensures that the technical and operational aspects of the business are conducted in line with global best
+practices. | It assesses the feasibility of proposed new projects and ensures that plant operations comply with local and
+international laws and align with our business goals. Also, it is responsible for overseeing new technology and development
+programmes of the business. This responsibility is delegated to the Board Sustainability and Technical Committee.
+Board Committees
+The Board Committees do not assume the functions of Management, which remain the responsibility of the Group Managing
+Director and Executive Management. Members of Senior Management are invited to attend meetings of Board Committees as
+required, while the Committee Chairmen hold further meetings with certain members of Executive Management to better
+review areas of concern. The reports of the Committees are presented at Board meetings. As part of the review of the
+effectiveness of its Committees, the Board considered the qualifications and experience of members and is satisfied that all
+Committee members bring a wide range of knowledge and skill and will effectively discharge their duties. The Company
+Secretary is the Secretary to each Committee.
+Results for The Year
+• Group revenue increased by 20% to ₦4.307 Trillion (2024: ₦3.581 Trillion).
+• Company revenue increased by 35% to ₦2.957 Trillion (2024: ₦2.193 Trillion)
+• Group net profit increased by 102% to ₦1.015 Trillion (2024: ₦503 Billion).
+• Company net profit decreased by 31% to ₦709 Billion (2024: ₦1.027 Trillion).
+• Group earnings per share increased by 101% to ₦59.86 (2024: ₦29.74).
+• Company earnings per share decreased by 31% to ₦42.31 (2024: ₦61.32).
+Dividends
+The Directors pursue a dividend policy that reflects the Company’s earnings and cash flow, while maintaining appropriate
+
+[calculate {""expression"": ""1014921 / 4306704 * 100""}]
+23.5661"
+103,What was Dangote Cement's effective tax rate (income tax expense divided by profit before tax) in 2025?,calculation,"N517,739m / N1,532,660m = about 33.8% (Group)","Dangote Cement's Group effective tax rate for 2025 was 33.78%, calculated as income tax expense of ₦517,739 million divided by profit before tax of ₦1,532,660 million (DANGCEM 2025, p.54; DANGCEM 2025, p.55).","Dangote Cement's Group effective tax rate for 2025 was 33.78%, calculated as income tax expense of ₦517,739 million divided by profit before tax of ₦1,532,660 million (DANGCEM 2025, p.54; DANGCEM 2025, p.55).",search_reports;calculate,"[{""tool"": ""search_reports"", ""args"": {""query"": ""income tax expense profit before tax"", ""company"": ""DANGCEM"", ""year"": 2025}, ""result"": ""(DANGCEM 2025, p.55) DANGCEM 2025 audited financial statements, page 55:\nDANGOTE CEMENT PLC\nNOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS\nFOR THE YEAR ENDED 31 DECEMBER 2025\n14. | Income""}, {""tool"": ""calculate"", ""args"": {""expression"": ""517739 / 1532660 * 100""}, ""result"": ""33.7804""}]",4,1,DANGCEM 2025 49;DANGCEM 2025 50;DANGCEM 2025 54;DANGCEM 2025 55,19089,292,0.00205,4.0,"[search_reports {""query"": ""income tax expense profit before tax"", ""company"": ""DANGCEM"", ""year"": 2025}]
+(DANGCEM 2025, p.55) DANGCEM 2025 audited financial statements, page 55:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+14. | Income taxes (continued)
+The income tax expense for the year can be reconciled to the profit before tax as follows:
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Profit before tax | 1,532,660 | 732,537 | 1,072,817 | 1,176,327
+Income tax expense calculated at 30% (2024: 30%) | (459,798) | (219,761) | (321,845) | (352,898)
+Education Tax | (34,776) | (19,949) | (26,196) | (16,424)
+Effect of tax holiday and income that is exempt from taxation | 101,508 | 49,080 | 50,115 | 29,698
+Effect of expenses that are not deductible in determining taxable profit | (5,121) | (4,343) | (4,898) | (765)
+Effect of previously unrecognised temporary difference now recognised as
+deferred tax assets. | 154 | 2,306 | - | -
+Effect of previously recognised temporary difference now derecognised as
+deferred tax assets. | (6,522) | (1,736) | - | -
+Effect of exchange (losses)/gains on net investment | 471 | 27,946 | (42,423) | 190,714
+Effect of prior year over/(under) provision | (4,506) | 453 | (2,407) | (1,905)
+Effect of Investment allowance | - | 4,687 | - | -
+Effect of income taxed at different rates | (927) | 3,115 | (927) | 3,115
+Effect of change in tax rate | (9,564) | - | (9,564) | -
+Effect of unused tax losses not recognised as deferred tax assets | (89,919) | (67,630) | - | -
+Effect of different tax rates of subsidiaries operating in other jurisdictions | (481) | 2,106 | - | -
+Others | (8,258) | (5,564) | (5,830) | (645)
+Income tax expense recognised in profit or loss | (517,739) | (229,290) | (363,975) | (149,110)
+The income tax rate of 30% was used for the company income tax computation as established by the tax legislation of Nigeria effective in
+
+(DANGCEM 2025, p.54) DANGCEM 2025 audited financial statements, page 54:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+12 | Profit before tax
+Profit before tax includes the following charges/(credits):
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Depreciation of property, plant and equipment and right-of-use
+asset | 214,123 | 227,816 | 103,782 | 64,578
+Amortisation of intangible assets | 903 | 1,143 | 28 | 58
+Auditors' remuneration | 1,827 | 1,694 | 605 | 535
+Employee benefits expenses | 272,210 | 244,528 | 123,053 | 101,355
+Gain on disposal of property, plant and equipment | 627 | 13,031 | 627 | 13,031
+Lease rental expenses | 5,088 | 4,303 | 1,450 | 660
+Directors emoluments | 4,577 | 4,235 | 4,556 | 4,204
+Write off & impairment of property, plant, equipment and
+intangible assets | 831 | 1,015 | 84 | 2
+Foreign exchange (gain)/loss | (27,798) | 249,322 | 146,279 | (430,126)
+Management service fee | 13,998 | 9,331 | 13,998 | 9,331
+Royalty | 10,243 | 5,885 | 6,152 | 3,312
+Impairment of financial assets | 4,724 | 726 | 10,605 | 387
+13 | Earnings per share
+The earnings and weighted average number of ordinary shares used in the calculation of basic and diluted earnings per share
+are as follows:
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Profit for the year attributable to owners of the Company | 1,002,847 | 498,192 | 708,842 | 1,027,217
+Year ended | Year ended | Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+Units | Units | Units | Units
+(million) | (million) | (million) | (million)
+Weighted average number of ordinary shares for the purposes of
+basic and diluted earnings per share | 16,752 | 16,752 | 16,752 | 16,752
+Basic & diluted earnings per share (Naira) | 59.86 | 29.74 | 42.31 | 61.32
+14. | Income taxes
+
+(DANGCEM 2025, p.50) DANGCEM 2025 audited financial statements, page 50:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+6 | Segment information (continued)
+6.3 | Eliminations and Adjustments
+Elimination and Adjustments relate to the following:
+• Profit/(loss) after tax of ₦199.2 billion (2024: ₦606.9 billion) is due to elimination of interest on inter-company loan, trading activities and
+exchange differences on net investment reclassified to other comprehensive income.
+[...]
+bears its administrative costs and there are no allocations from central administration. This is the measure reported to the Chief Operating
+Decision Maker for the purposes of resource allocation and assessment of segment performance. Group financing (including finance
+income and finance costs) and income taxes are managed at an individual company level.
+A reconciliation of Earnings Before Interest, Tax, Depreciation and Amortisation (EBITDA) | is presented below:
+Group
+Year ended | Year ended
+31/12/2025 | 31/12/2024
+₦'million | ₦'million
+EBITDA | 1,981,134 | 1,382,016
+Depreciation and amortisation, write off and impairment | (215,857) | (229,974)
+Profit from operating activities | 1,765,277 | 1,152,042
+Finance income | 109,942 | 168,572
+Finance costs | (351,504) | (700,299)
+Gain on net monetary position | 6,452 | 109,404
+Share of profit from associate | 2,493 | 2,818
+Profit before tax | 1,532,660 | 732,537
+Income tax expense | (517,739) | (229,290)
+Profit after tax | 1,014,921 | 503,247
+2,025 | 2024
+₦'million | ₦'million
+Non current assets by country excluding deferred tax
+Nigeria | 3,755,893 | 3,956,268
+South Africa | 191,550 | 187,285
+Senegal | 275,203 | 265,422
+Zambia | 146,201 | 123,171
+Ethiopia | 254,904 | 337,297
+Tanzania | 506,173 | 540,668
+Congo | 261,841 | 257,673
+Cameroon | 145,787 | 141,065
+Ghana | 110,334 | 85,349
+Sierra Leone | 81,260 | 89,009
+Cote d'ivoire | 458,175 | 370,275
+Significant revenue by country (external customers)
+Nigeria | 2,850,734 | 2,099,162
+Ghana | 77,483 | 80,012
+South Africa | 223,543 | 222,523
+Ethiopia | 213,250 | 252,567
+Zambia | 135,705 | 115,900
+Tanzania | 304,257 | 259,702
+Senegal | 151,043 | 192,166
+Cameroon | 199,514 | 236,222
+Congo | 141,037 | 121,147
+Cote D'Ivoire | 10,138 | -
+Revenues are attributed to individual countries based on the geographical location of where the cement and clinker originated.
+49
+
+(DANGCEM 2025, p.49) DANGCEM 2025 audited financial statements, page 49:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+[...]
+Gain on net monetary assets | - | 6,452 | - | - | 6,452
+Income tax expense | 465,877 | 51,862 | - | - | 517,739
+Profit/(loss) after tax | 991,036 | 305,914 | (82,838) | (199,191) | 1,014,921
+Segment Assets & Liabilities
+Non-current assets | 3,480,978 | 2,469,286 | - | (1,881,494) | 4,068,770
+Current assets | 1,727,967 | 752,636 | - | (508,646) | 1,971,957
+Total Assets | 5,208,945 | 3,221,922 | - | (2,390,140) | 6,040,727
+Total liabilities | 2,416,474 | 4,223,941 | - | (3,219,824) | 3,420,591
+Net additions to non-current assets, excluding deferred tax | (542,430) | 102,101 | - | 18,551 | (421,778)
+* Represents earnings before interest, taxes, share of profit from associate, depreciation, amortisation & impairment.
+For the year ended 31 December 2024
+Central
+Administra-
+Segment Results | Nigeria | Pan Africa | tive costs | Eliminations | Total
+₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+Revenue | 2,192,695 | 1,481,388 | - | (93,533) | 3,580,550
+EBITDA* | 1,087,251 | 345,289 | (49,831) | (693) | 1,382,016
+Depreciation, amortisation, write off and Impairment | 81,708 | 149,325 | - | (1,059) | 229,974
+Other Income | 28,306 | 28,831 | - | (67) | 57,070
+Profit from operating activities | 1,005,543 | 195,964 | (49,831) | 366 | 1,152,042
+Finance income | 775,686 | 13,334 | - | (620,448) | 168,572
+Finance costs | 417,736 | 292,971 | - | (10,408) | 700,299
+Gain on net monetary assets | - | 109,404 | - | - | 109,404
+Income tax expense | 179,187 | 50,103 | - | - | 229,290
+Profit/(loss) after tax | 1,184,306 | (24,372) | (49,831) | (606,856) | 503,247
+Segment Assets & Liabilities
+Non-current assets | 3,959,731 | 2,432,531 | - | (1,900,045) | 4,492,217
+Current assets | 1,521,262 | 814,230 | - | (424,471) | 1,911,021
+Total Assets | 5,480,993 | 3,246,761 | - | (2,324,516) | 6,403,238
+Total liabilities | 3,093,526 | 4,306,193 | - | (3,171,726) | 4,227,993
+Net additions to non-current assets, excluding deferred tax | 2,035,117 | 687,431 | - | (753,535) | 1,969,013
+
+(DANGCEM 2025, p.55) DANGCEM 2025 audited financial statements, page 55:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+[...]
+Others | (8,258) | (5,564) | (5,830) | (645)
+Income tax expense recognised in profit or loss | (517,739) | (229,290) | (363,975) | (149,110)
+The income tax rate of 30% was used for the company income tax computation as established by the tax legislation of Nigeria effective in
+2025 and 2024. Among others, the income tax rate in South Africa is 28%, in Congo, 28%, in Cameroon, 38.5%, 25% in Ghana, 25% in
+Sierra Leone and 30% in Zambia.
+14.2 | Current tax assets | Group | Company
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Balance at beginning of the year | 1,826 | 1,944 | 924 | 924
+Charge for the year | 3,938 | 3,954 | - | -
+Payments/(receipts) during the year | (4,007) | 34 | - | -
+Tax credit utilised to offset current tax liabilities | - | (4,075) | - | -
+Effect of currency exchange difference | (184) | (31) | - | -
+Balance at the end of the year | 1,573 | 1,826 | 924 | 924
+14.3 | Current tax liabilities | Group | Company
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Balance at beginning of the year | 183,160 | 174,287 | 129,623 | 118,070
+Charge for the year | 351,171 | 194,339 | 254,702 | 138,876
+Payments during the year | (163,591) | (174,424) | (90,268) | (124,088)
+Withholding tax credit utilised | (6,718) | (3,235) | (2,513) | (3,235)
+Tax credit utilised to offset current tax liabilities | (56,302) | (4,075) | (56,302) | -
+Effect of currency exchange difference | (10,699) | (3,732) | - | -
+Balance at the end of the year | 297,021 | 183,160 | 235,242 | 129,623
+14.3.1 Income tax paid | Group | Company
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Current tax assets (Note14.2) | (4,007) | 34 | - | -
+Current tax liabilities (Note14.3) | 163,591 | 174,424 | 90,268 | 124,088
+Income tax paid as per statement of cash flows | 159,584 | 174,458 | 90,268 | 124,088
+54
+
+[calculate {""expression"": ""517739 / 1532660 * 100""}]
+33.7804"
+104,By what percentage did Zenith Bank's total assets grow between 31 December 2024 and 31 December 2025?,calculation,"From N29,957,525m to N31,458,051m: about +5.0% (Group)","Zenith Bank's Group total assets grew by 5.01% between 31 December 2024 and 31 December 2025, from N29,957,525 million to N31,458,051 million (ZENITHBANK 2025, p.111).","Zenith Bank's Group total assets grew by 5.01% between 31 December 2024 and 31 December 2025, from N29,957,525 million to N31,458,051 million (ZENITHBANK 2025, p.111).",search_reports;calculate,"[{""tool"": ""search_reports"", ""args"": {""query"": ""total assets statement of financial position 31 December 2025 and 31 December 2024"", ""company"": ""ZENITHBANK"", ""year"": 2025}, ""result"": ""(ZENITHBANK 2025, p.258) ZENITHBANK 2025 audited financial statements, page 258:\nZENITH BANK PLC\nNotes to the Consolidated and Separate Financial Statements\nfor the Year Ended 31 December 2025\n26. | P""}, {""tool"": ""calculate"", ""args"": {""expression"": ""(31458051 - 29957525) / 29957525 * 100""}, ""result"": ""5.0088""}]",3,0,ZENITHBANK 2025 111;ZENITHBANK 2025 209;ZENITHBANK 2025 239;ZENITHBANK 2025 240;ZENITHBANK 2025 258,10088,308,0.00116,4.1,"[search_reports {""query"": ""total assets statement of financial position 31 December 2025 and 31 December 2024"", ""company"": ""ZENITHBANK"", ""year"": 2025}]
+(ZENITHBANK 2025, p.258) ZENITHBANK 2025 audited financial statements, page 258:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+26. | Property and equipment (continued)
+(b) Right of use amounts and lease liability amounts recognised in the statement of financial position
+Group | Bank
+31 December 2025 | 31 December 2024 | 31 December 2025 | 31 December 2024
+In millions of Naira
+Right-of-use assets
+Buildings (see note 26) | 63,782 | 56,135 | 14,918 | 15,049
+63,782 | 56,135 | 14,918 | 15,049
+Additions to the right-of-use asset for during the year ended 31 December 2025 was N3.193 billion and N1.77 billion (31 December 2024: N14,089
+million and N1,075 million respectively).
+31 December 2025 | 31 December 2024 | 31 December 2025 | 31 December 2024
+In millions of Naira
+Lease liabilities
+Current | 14,478 | 4,785 | 9,225 | 466
+Non-current | 26,329 | 32,281 | 3,717 | 10,939
+40,807 | 37,066 | 12,942 | 11,405
+(c) Amounts recognised in the income statement
+31 December 2025 | 31 December 2024 | 31 December 2025 | 31 December 2024
+In millions of Naira
+Depreciation charge of
+right-of-use asset
+Buildings (see note 26) | 6,318 | 5,159 | 2,939 | 2,239
+6,318 | 5,159 | 2,939 | 2,239
+Interest expense (included in | 3,953 | 3,599 | 1,294 | 1,161
+finance cost)
+Lease expense (Note 12) | 72 | 695 | 52 | 16
+The total cash outflow of leases as at 31 December 2025 was N7,595 million and N1,686 million respectively (31 December 2024: 4,848 million and
+N1,572 million respectively).
+256 | Zenith Bank Plc Annual Report - 31 December 2025
+
+(ZENITHBANK 2025, p.239) ZENITHBANK 2025 audited financial statements, page 239:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+Group | Bank
+In millions of Naira | 31 December | 31 December | 31 December | 31 December
+2025 | 2024 | 2025 | 2024
+15. | Cash and balances with central banks
+[...]
+ECL Allowance on assets pledged and under repo | (6) | (11) | (6) | (11)
+115,525 | 266,866 | 94,477 | 89,062
+Included in assets pledged as collateral for Group and Bank are bonds at amortised cost of N89.70 billion (31 December 2024 Group : bonds N136.4 billion,
+Bank N89.07 billion), treasury bills at amortized cost of N4.77 billion for Bank and Group (31 December 2024: Group and Bank- Nil).
+The assets pledged as collateral were given to the counterparties without transferring the ownership to them. These are held by the counterparty for the
+term of the transaction being collateralized. These assets were pledged as collateral to;
+- Nigeria Interbank Settlement System (NIBBS) N4 billion (31 December 2024: N4 billion), being collateralized,
+- Financial Market Dealers Quotation (FMDQ) N4.586 billion (31 December 2024:N11.197 billion)
+- E-Tranzact N50 million (31 December 2024: N50 million),
+- V-pay: N50m (31 December 2024: N50 million),
+- Interswitch: N2.4 billion (31 December 2024: N2.4 billion),
+- System specs / Remitta N2.5 billion (31 December 2024: N2.5 billion),
+- CBN Settlement clearing N16 billion (31 December 2024: N16 billion),
+- CBN Real Sector Support Fund: N23.15 billion (31 December 2024: N23 billion),
+- Federal Inland Revenue Service: N9 billion (31 December 2024: N9 billion),
+- Bank of Industries (BOING) N34.05 billion (31 December 2024: N34 billion),
+- Bank of Industries (MSMEs) N5 billion (31 December 2024: Nil).
+237 | Zenith Bank Plc Annual Report - 31 December 2025
+
+(ZENITHBANK 2025, p.209) ZENITHBANK 2025 audited financial statements, page 209:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+[...]
+Loans and advances | 20 | - | 8,167,344 | 8,167,344 | - | 8,708,775 | 8,708,775
+Investment securities | 21 | - | 2,339,994 | 2,339,994 | - | 2,248,587 | 2,248,587
+Other financial assets | 25 | - | 282,357 | 282,357 | - | 114,288 | 114,288
+(d) Financial assets pledged as collateral
+The total financial assets recognized in the statement of financial position that have been pledged as collateral for liabilities as at 31 December 2025 and
+31 December 2024 are shown above. Financial assets are pledged as collateral as part of sales and repurchases, borrowing transaction and collection
+agency transactions under terms that are usual for such activities.
+The Group does not hold any financial assets accepted as collateral that the Group is permitted to sell or repledge in the absence of default.
+3.4.4 | Liquidity gap analysis
+The table below presents the cash flows of the Group's financial assets and liabilities and other liabilities by their remaining contractual maturities at the
+statement of financial position date. The amounts disclosed in the table are the contractual undiscounted cash flows, whereas the Group manages the
+inherent liquidity risk based on expected undiscounted cash flows.
+The liquidity analysis of lease liability is disclosed in note 29c.
+207 | Zenith Bank Plc Annual Report - 31 December 2025
+
+(ZENITHBANK 2025, p.111) ZENITHBANK 2025 audited financial statements, page 111:
+ZENITH BANK PLC
+Consolidated and Separate Statements of Financial Position
+as at 31 December 2025
+Group | Bank
+In millions of Naira | Note(s) | 31 December | 31 December | 31 December | 31 December
+2025 | 2024 | 2025 | 2024
+Assets
+Cash and balances with central banks | 15 | 6,925,426 | 5,888,216 | 5,891,436 | 5,249,789
+Treasury bills | 16 | 4,662,814 | 2,678,929 | 3,893,729 | 2,437,464
+Assets pledged as collateral | 17 | 115,525 | 266,866 | 94,477 | 89,062
+Due from other banks | 18 | 2,721,675 | 4,935,707 | 2,450,381 | 4,442,436
+Derivative assets | 19 | 8,146 | 280,626 | 1,416 | 271,213
+Loans and advances | 20 | 10,448,952 | 9,965,364 | 8,167,344 | 8,708,775
+Investment securities | 21 | 5,409,945 | 5,098,044 | 2,339,994 | 2,248,587
+Investments in subsidiaries | 22 | - | - | 34,625 | 34,625
+Deferred tax asset | 24 | 32,296 | 21,542 | 1,756 | 1,756
+Current tax receivable | 13d | 3,721 | 6,869 | - | -
+Other assets | 25 | 572,712 | 326,725 | 328,884 | 184,136
+Property and equipment | 26 | 478,018 | 400,441 | 329,007 | 290,273
+Intangible assets | 27 | 78,821 | 88,196 | 69,372 | 80,203
+Total assets | 31,458,051 | 29,957,525 | 23,602,421 | 24,038,319
+Liabilities
+Customers' deposits | 28 | 24,329,961 | 21,959,369 | 18,114,919 | 17,163,424
+Derivative liabilities | 32 | 196,072 | 9,258 | 195,498 | 4,465
+Current income tax payable | 13c | 95,198 | 256,168 | 87,168 | 248,613
+Deferred tax liabilities | 24 | 7,492 | 5,502 | - | -
+Other liabilities | 29 | 1,150,591 | 1,402,045 | 1,043,195 | 1,323,440
+On lending facilities | 30 | 103,369 | 250,725 | 83,755 | 250,725
+Borrowings | 31 | 651,162 | 2,045,185 | 377,003 | 1,951,616
+Total liabilities | 26,533,845 | 25,928,252 | 19,901,538 | 20,942,283
+Capital and reserves
+Share capital | 33 | 20,535 | 20,535 | 20,535 | 20,535
+Share premium | 34 | 594,113 | 594,113 | 594,113 | 594,113
+Retained earnings | 34 | 2,808,194 | 2,015,513 | 2,013,692 | 1,538,189
+Other reserves | 34 | 1,497,570 | 1,396,747 | 1,072,543 | 943,199
+
+(ZENITHBANK 2025, p.240) ZENITHBANK 2025 audited financial statements, page 240:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+Group | Bank
+In millions of Naira | 31 December | 31 December | 31 December | 31 December
+2025 | 2024 | 2025 | 2024
+18. | Due From Other Banks
+Current balances with banks within Nigeria | 3,764 | 616 | - | -
+[...]
+Put Option | 1,098 | - | 1,098 | -
+Futures contracts | - | 775 | - | 775
+Total | 411,738 | 1,450,659 | 90,927 | 1,090,822
+a) Hedging derivative assets
+The Group estimates the fair value of the hedge derivative instrument transacted with the counterparties (CBN) using the discounted mark-to-market
+technique. The Group has not designated part of its derivative contracts as hedging instruments in order to manage the foreign exchange volatility in its Profit
+or Loss as at 31 December 2025. As at 31 December 2024, the mark-to-market value of these hedged assets and liabilities is N252bn and N3bn respectively.
+238 | Zenith Bank Plc Annual Report - 31 December 2025
+
+[calculate {""expression"": ""(31458051 - 29957525) / 29957525 * 100""}]
+5.0088"
+105,"What was Zenith Bank's effective tax rate in 2025, worked out from its profit before tax and profit after tax?",calculation,"(N1,263,370m - N1,040,546m) / N1,263,370m = about 17.6% (Group)","Zenith Bank's Group effective tax rate for 2025 was 17.64%. This is the tax expense of N222,824 million divided by profit before tax of N1,263,370 million (equivalently, PBT minus PAT of N1,040,546 million, giving the same N222,824 million tax charge) (ZENITHBANK 2025, p.4; ZENITHBANK 2025, p.237).","Zenith Bank's Group effective tax rate for 2025 was 17.64%. This is the tax expense of N222,824 million divided by profit before tax of N1,263,370 million (equivalently, PBT minus PAT of N1,040,546 million, giving the same N222,824 million tax charge) (ZENITHBANK 2025, p.4; ZENITHBANK 2025, p.237).",search_reports;calculate,"[{""tool"": ""search_reports"", ""args"": {""query"": ""profit before tax and profit after tax income tax expense Group"", ""company"": ""ZENITHBANK"", ""year"": 2025}, ""result"": ""(ZENITHBANK 2025, p.4) ZENITHBANK 2025 audited financial statements, page 4:\nZENITH BANK PLC\nDirectors' Report\nfor the Year Ended 31 December 2025\n[...]\n3. | Operating results\nGross earnings of the Gr""}, {""tool"": ""calculate"", ""args"": {""expression"": ""(1263370 - 1040546) / 1263370 * 100""}, ""result"": ""17.6373""}]",3,0,ZENITHBANK 2025 132;ZENITHBANK 2025 135;ZENITHBANK 2025 229;ZENITHBANK 2025 237;ZENITHBANK 2025 4,10111,410,0.00122,3.7,"[search_reports {""query"": ""profit before tax and profit after tax income tax expense Group"", ""company"": ""ZENITHBANK"", ""year"": 2025}]
+(ZENITHBANK 2025, p.4) ZENITHBANK 2025 audited financial statements, page 4:
+ZENITH BANK PLC
+Directors' Report
+for the Year Ended 31 December 2025
+[...]
+3. | Operating results
+Gross earnings of the Group increased by 6% and profit before tax decreased by 5% . Highlights of the Group’s operating results for the year under review are
+as follows:
+31 December 2025 | 31 December 2024
+N' Million | N' Million
+Gross earnings | 4,192,003 | 3,970,959
+Profit before tax | 1,263,370 | 1,326,851
+Income tax expense | (222,824) | (293,956)
+Profit after tax | 1,040,546 | 1,032,895
+Non- controlling interest | (799) | (184)
+Profit attributable to the equity holders of the parent | 1,039,747 | 1,032,711
+Appropriations
+Transfer to statutory reserve | 161,889 | 140,424
+Transfer to credit risk reserve | 10,135 | 10,200
+Transfer to retained earnings | 867,723 | 882,087
+1,039,747 | 1,032,711
+Basic and diluted earnings per share (Naira) | 25.32 | 32.87
+4. | Dividends
+The Board of Directors, pursuant to the powers vested in it by the provisions of section 426 of the Companies and Allied Matters Act (CAMA 2020) of Nigeria,
+proposed a final dividend of N8.75 which in addition to the N1.25 per share as interim dividend amounts to N10.00 per share (2024: Interim dividend of
+N1.00 per share, final dividend of N4.00 and a total dividend per share of N5.00) as at 31 December 2025. This will be presented for ratification by the
+shareholders at the next Annual General Meeting.
+Payment of dividends is subject to witholding tax rate of 10% in the hands of qualified recipients.
+5. | Directors' shareholding
+The direct and indirect interests of directors in the issued share capital of Zenith Bank Plc as recorded in the register of directors shareholding and/or as
+notified by the directors for the purposes of sections 301 and 302 of the Companies and Allied Matters Act (CAMA 2020) and the listing requirements of the
+Nigerian Stock Exchange is as follows:
+3 | Zenith Bank Plc Annual Report - 31 December 2025
+
+(ZENITHBANK 2025, p.237) ZENITHBANK 2025 audited financial statements, page 237:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+Group | Bank
+In millions of Naira | 31 December | 31 December | 31 December | 31 December
+2025 | 2024 | 2025 | 2024
+13. | Taxation
+(a) Income tax expense
+Major components of the tax expense
+Corporate tax | 158,677 | 201,617 | 66,677 | 153,740
+Information technology tax | 9,369 | 11,354 | 9,231 | 11,244
+Tertiary Education tax | 9,181 | 17,960 | 8,905 | 17,740
+Police trust fund levy | 46 | 56 | 46 | 56
+National agency for science and engineering infrastructure levy (NASENI) | 2,308 | 2,811 | 2,308 | 2,810
+National Fiscal Stabilization Levy & Financial Sector Recovery | 21,379 | 11,220 | - | -
+Effect of hyperinflation | 571 | 2,609 | - | -
+Prior period underprovision/(Reversal of prior period over provision) | 23,656 | 33,452 | 22,892 | 9,224
+Windfall Tax Levy | - | 63,306 | - | 63,306
+Current income tax | 225,187 | 344,385 | 110,059 | 258,120
+Deferred tax expense
+Origination of temporary differences | (2,363) | (50,429) | - | (60,989)
+Income tax expense | 222,824 | 293,956 | 110,059 | 197,131
+Total tax expense | 222,824 | 293,956 | 110,059 | 197,131
+(b) Reconciliation of the tax expense
+Profit before income tax | 1,263,370 | 1,326,851 | 923,142 | 1,133,289
+Tax calculated at the weighted average Group rate of 30% (2024: 30%) | 379,011 | 398,055 | 276,943 | 339,987
+Tax effect of adjustments on taxable income
+Effect of difference of rate across different tax jurisdictions | (14,639) | (9,338) | - | -
+Non-deductible expenses | 95,254 | 163,706 | 87,031 | 185,830
+Tax exempt income | (275,592) | (354,454) | (274,907) | (348,416)
+Balancing charge | 460 | 31,602 | 298 | 241
+Origination of Temporary differences | (2,363) | (50,429) | - | (60,989)
+Information technology levy | 9,369 | 11,354 | 9,231 | 11,244
+Capital allowance utilised | (24,953) | (25,368) | (22,688) | (23,904)
+Tertiary education tax | 9,181 | 17,960 | 8,905 | 17,740
+
+(ZENITHBANK 2025, p.135) ZENITHBANK 2025 audited financial statements, page 135:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+Management periodically evaluates positions taken in tax returns with respect to situations in which applicable tax regulation is subject to interpretation
+and considers whether it is probable that a taxation authority will accept an uncertain tax treatment. The Bank measures its tax balances either based on
+the most likely amount or the expected value, depending on which method provides a better prediction of the resolution of the uncertainty.
+(a) Current tax
+Current tax comprises the expected tax payable or receivable on the taxable income or loss for the period, and any adjustment to tax payable or
+receivable in respect of previous years.
+The amount of current tax payable or receivable is the best estimate of the tax amount expected to be paid or received that reflects uncertainty related
+to income taxes, if any. It is measured using tax rates enacted or substantively enacted at the reporting date and is assessed as follows:
+- Company income tax is computed on taxable profits.
+- Tertiary education tax is computed on assessable profits.
+- National Information Technology Development Agency levy is computed on profit before tax.
+- Nigeria Police Trust Fund levy is computed on net profit (i.e. profit after deducting all expenses and taxes from revenue earned by the company during
+the year).
+-National Agency for Science and Engineering Infrastructure is computed on profit before tax.
+(b) | Deferred tax
+Deferred tax is recognised in respect of temporary differences between the carrying amounts of assets and liabilities for financial reporting purposes and
+the amounts used for taxation purposes. Deferred tax is not recognised for: temporary differences on the initial recognition of assets or liabilities in a
+transaction that is not a business combination and that affects neither accounting nor taxable profit or loss; temporary differences related to
+
+(ZENITHBANK 2025, p.229) ZENITHBANK 2025 audited financial statements, page 229:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+[...]
+Depreciation charge | (43,294) | (13,538) | (1,744) | (15,282) | (58,576) | - | (58,576)
+Amortisation charge | (12,791) | (2,563) | (1,586) | (4,149) | (16,940) | - | (16,940)
+Fees and commission expense | (113,411) | (9,418) | - | (9,418) | (122,829) | 8,736 | (114,094)
+Admin and operating expenses | (796,423) | (110,426) | (58,157) | (168,583) | (965,006) | 1,023 | (963,984)
+Profit / (loss) before tax | 938,069 | 232,934 | 98,865 | 331,799 | 1,269,868 | (6,463) | 1,263,370
+Tax expense | (114,519) | (83,542) | (24,763) | (108,305) | (222,824) | - | (222,824)
+Profit / (loss) after tax | 823,550 | 149,392 | 74,102 | 223,494 | 1,047,044 | (6,463) | 1,040,546
+227 | Zenith Bank Plc Annual Report - 31 December 2025
+
+(ZENITHBANK 2025, p.132) ZENITHBANK 2025 audited financial statements, page 132:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+[...]
+has a present legal or constructive obligation to pay this amount as a result of past services provided by the employee and the obligation can be
+measured reliably.
+(c) Termination benefits
+The Group recognises termination benefits as an expense when the Group is demonstrably committed, without realistic possibility of withdrawal, to a
+formal detailed plan to either terminate employment before the normal retirement date, or to provide termination benefits as a result of an offer made
+to encourage voluntary redundancy. The Group settles termination benefits within twelve months and are accounted for as short-term benefits.
+2.17 | Share capital and reserves
+(a) Share issue costs
+Incremental costs directly attributable to the issue of new shares or options or to the acquisition of a business are shown in equity as a deduction, net of
+tax, from the proceeds.
+(b) Dividends on ordinary shares
+Dividends on ordinary shares are recognised in equity in the period in which they are approved by the Bank’s shareholders. Dividends for the year that
+are declared after the end of the reporting period are dealt with in the subsequent events note.
+(c) Share premium
+Premiums from the issue of shares are reported in share premium.
+(d) Statutory reserve
+Nigerian banking regulations require the Bank to make an annual appropriation to a statutory reserve. As stipulated by The Banks and Other Financial
+Institutions Act (BOFIA) 2020, an appropriation of 30% of profit after tax is made if the statutory reserve is less than the paid-up share capital and 15% of
+profit after tax if the statutory reserve is greater than the paid-up share capital.
+(e) SMIEIS reserve
+The SMIEIS reserve is maintained to comply with the Central Bank of Nigeria (CBN) requirement that all licensed banks set aside a portion of the profit
+after tax in a fund to be used to finance equity investments in qualifying small and medium scale enterprises. Under the terms of the guideline (amended
+
+[calculate {""expression"": ""(1263370 - 1040546) / 1263370 * 100""}]
+17.6373"
+106,By what percentage did Stanbic IBTC's total assets grow from the end of 2024 to the end of 2025?,calculation,"From N6,912,092m to N8,620,110m: about +24.7% (Group)","Stanbic IBTC's total assets grew by about 24.71% from the end of 2024 to the end of 2025. Total equity and liabilities, which equals total assets on the balance sheet, rose from ₦6,912,092 million to ₦8,620,110 million (STANBIC 2025, p.40). I used total equity and liabilities as the total assets figure because the search results did not show a separate ""total assets"" line.","Stanbic IBTC's total assets grew by about 24.71% from the end of 2024 to the end of 2025. Total equity and liabilities, which equals total assets on the balance sheet, rose from ₦6,912,092 million to ₦8,620,110 million (STANBIC 2025, p.40). I used total equity and liabilities as the total assets figure because the search results did not show a separate ""total assets"" line.",search_reports;search_reports;search_reports;search_reports;calculate,"[{""tool"": ""search_reports"", ""args"": {""query"": ""total assets"", ""company"": ""STANBIC"", ""year"": 2025}, ""result"": ""(STANBIC 2025, p.85) STANBIC 2025 audited financial statements, page 85:\nSTANBIC IBTC HOLDINGS PLC\nNotes to the consolidated and separate financial statements\nfor the year ended 31 December 2025\nGroup""}, {""tool"": ""search_reports"", ""args"": {""query"": ""consolidated statement of financial position total assets"", ""company"": ""STANBIC"", ""year"": 2025}, ""result"": ""(STANBIC 2025, p.85) STANBIC 2025 audited financial statements, page 85:\nSTANBIC IBTC HOLDINGS PLC\nNotes to the consolidated and separate financial statements\nfor the year ended 31 December 2025\nGroup""}, {""tool"": ""search_reports"", ""args"": {""query"": ""Total assets"", ""company"": ""STANBIC"", ""year"": 2024}, ""result"": ""(STANBIC 2025, p.85) STANBIC 2025 audited financial statements, page 85:\nSTANBIC IBTC HOLDINGS PLC\nNotes to the consolidated and separate financial statements\nfor the year ended 31 December 2025\nGroup""}, {""tool"": ""search_reports"", ""args"": {""query"": ""statement of financial position total equity and liabilities"", ""company"": ""STANBIC"", ""year"": 2025}, ""result"": ""(STANBIC 2025, p.40) STANBIC 2025 audited financial statements, page 40:\nSTANBIC IBTC HOLDINGS PLC\nConsolidated and separate statements of financial position\nas at 31 December 2025\nGroup | Company\n31 ""}, {""tool"": ""calculate"", ""args"": {""expression"": ""(8620110 - 6912092) / 6912092 * 100""}, ""result"": ""24.7106""}]",6,0,STANBIC 2024 157;STANBIC 2025 113;STANBIC 2025 130;STANBIC 2025 166;STANBIC 2025 170;STANBIC 2025 181;STANBIC 2025 40;STANBIC 2025 46;STANBIC 2025 49;STANBIC 2025 52;STANBIC 2025 54;STANBIC 2025 85;STANBIC 2025 98,58860,799,0.00629,8.8,"[search_reports {""query"": ""total assets"", ""company"": ""STANBIC"", ""year"": 2025}]
+(STANBIC 2025, p.85) STANBIC 2025 audited financial statements, page 85:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+Group | Company
+31 Dec. 2025 | 31 Dec. 2024 | 31 Dec. 2025 | 31 Dec. 2024
+₦’million | ₦’million | ₦’million | ₦’million
+7 | Cash and bank balances
+[...]
+109,846 | 127,928 | - | -
+Current | 34,079 | 24,385 | - | -
+Non-current | 75,767 | 103,543 | - | -
+109,846 | 127,928 | - | -
+Gross contractual maturity analysis
+The maturities represent periods to contractual redemption of the pledged assets recorded.
+Maturing within 1 month | 7,557 | - | - | -
+Maturing after 1 month but within 6 months | 31,622 | - | - | -
+Maturing after 6 months but within 12 months | 162 | 25,364 | - | -
+Maturing after 12 months | 138,234 | 144,222 | - | -
+Total contractual cash flows | 177,575 | 169,586 | - | -
+8.2 | Pledged assets
+The assets pledged by the Group are strictly for the purpose of providing collateral to counterparties for various
+transactions. These transactions include assets pledged in connection with clearing/settlement activities of the Group.
+To the extent that the counterparty is permitted to sell and/or repledge the assets in the absence of default, the assets
+are classified in the statement of financial position as pledged assets.
+Financial assets pledged as collateral for liabilities
+The carrying amount of total financial assets that have been pledged as collateral for liabilities (included in amounts
+reflected in 8.1 above) at 31 December 2025 was ₦35,033 million (Dec. 2024: ₦85,510 million) while the balance
+relates to statutory pledges. The transactions in respect of which the collaterals were pledged are as follows:
+(i) ₦6,150 million (Dec 2024: ₦14,706 million) was pledged with the Central Bank of Nigeria with respect to real sector
+funding.
+(ii) ₦18,500 million (Dec. 2024: ₦16,000 million) pledged with FMDQ in respect of OTC futures.
+(iii) ₦10,383 million (Dec. 2024: Nil) pledged with Development Bank of Nigeria Plc in respect of Livestock
+Page 46
+
+(STANBIC 2025, p.113) STANBIC 2025 audited financial statements, page 113:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+28.3 | Insurance contract liabilities | Annuity | Group life | Credit life | Individual Life | Total
+31 Dec. 25 | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+Insurance contracts assets | - | - | - | - | -
+Insurance contracts liabilities | 60,411 | 2,766 | 1,512 | 7,740 | 72,429
+Total | 60,411 | 2,766 | 1,512 | 7,740 | 72,429
+Reinsurance contracts assets | - | (1,040) | (125) | - | (1,165)
+Reinsurance contracts Liabilities | - | - | - | - | -
+Net insurance contract | 60,411 | 1,726 | 1,387 | 7,740 | 71,264
+* see note 17.1 - Reinsurance contract assets.
+Insurance contract liabilities | Annuity | Group life | Credit life | Individual Life | Total
+31 Dec. 2024 | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+Insurance contracts assets | - | - | - | - | -
+Insurance contracts liabilities | 34,713 | 1,561 | 1,257 | 1,802 | 39,333
+Total | 34,713 | 1,561 | 1,257 | 1,802 | 39,333
+Reinsurance contracts assets | - | (849) | (202) | - | (1,051)
+Reinsurance contracts Liabilities | - | - | - | - | -
+Net insurance contract | 34,713 | 712 | 1,055 | 1,802 | 38,282
+* see note 17.1 - Reinsurance contract assets.
+Insurance contract liabilities | Group | Company
+31 Dec. 2025 | 31 Dec. 2024 31 Dec. 2025 | 31 Dec. 2025
+₦ million | ₦ million | ₦ million | ₦ million
+Current | 6,778 | 6,603 | - | -
+Non-current | 65,651 | 32,730 | - | -
+72,429 | 39,333 | - | -
+Page 74
+
+(STANBIC 2025, p.181) STANBIC 2025 audited financial statements, page 181:
+STANBIC IBTC HOLDINGS PLC
+Risk and capital management (continued)
+for the year ended 31 December 2025
+Concentrations of currency risk – on- and off-balance sheet financial instruments
+At 31 December 2024 | Naira | US Dollar | GBP | Euro | Others* | Total
+Financial assets | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+Cash and bank balances | 857,076 | 1,376,104 | 2,666 | 9,398 | 68 | 2,245,312
+Trading assets | 69,865 | 521,667 | - | - | - | 591,532
+Pledged assets | 102,890 | 25,038 | - | - | - | 127,928
+Derivative assets | 123,574 | 555 | - | - | - | 124,129
+Financial investments | 842,431 | 242,825 | - | - | - | 1,085,256
+Loans and advances to banks | 12,170 | 24,067 | 11,400 | 3,985 | 232 | 51,854
+Loans and advances to customers | 1,470,417 | 836,813 | 4,280 | 36,270 | 598 | 2,348,378
+Other financial assets | 229,643 | 1,450 | 1,122 | - | - | 232,215
+3,708,066 | 3,028,519 | 19,468 | 49,653 | 898 | 6,806,604
+Financial liabilities
+Trading liabilities | 663,438 | 585,467 | - | - | - | 1,248,905
+Derivative liabilities | 60,185 | 1,665 | - | - | - | 61,850
+Deposits and current accounts from banks | 32,597 | 229,664 | - | 1,299 | 234 | 263,794
+Deposits and current accounts from customers | 1,205,474 | 1,721,218 | 29,481 | 51,641 | 2,048 | 3,009,862
+Debt security issued | 6,412 | 411,177 | - | - | - | 417,589
+Other financial liabilitiies | - | 112,697 | - | - | - | 112,697
+Other borrowings | 543,248 | 352,008 | 2,416 | 31,438 | 4,525 | 933,635
+2,511,354 | 3,413,896 | 31,897 | 84,378 | 6,807 | 6,048,332
+Net on-balance sheet financial position | 1,196,712 | (385,377) | (12,429) | (34,725) | (5,909) | 758,272
+Off balance sheet | 280,393 | 348,011 | 262 | 79,250 | 1,396 | 709,312
+*Other include ZAR, JPY, GHS, CAD, CHF, CNY
+Company concentrations of currency risk – on- and off-balance sheet financial instruments
+At 31 December 2024 | Naira | US Dollar | GBP | Euro | Others* | Total
+
+(STANBIC 2025, p.170) STANBIC 2025 audited financial statements, page 170:
+STANBIC IBTC HOLDINGS PLC
+Risk and capital management (continued)
+for the year ended 31 December 2025
+Collateral
+Total collateral coverage
+Secured
+exposure | Greater
+Total | Netting | after | than
+exposure | Unsecured | Secured | agreements | netting | 1%-50% | 50%-100% | 100%
+Note | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million
+31 Dec. 2024
+Corporate | 2,337,808 | 1,784,585 | 553,223 | - | 553,224 | 491,680 | 44,188 | 17,356
+Sovereign | 2,521,549 | 2,521,549 | - | - | - | -
+Bank | 1,587,460 | 1,587,460 | - | - | - | - | - | -
+Retail | 1,022,004 | 490,257 | 531,747 | - | 531,748 | 215,135 | 90,950 | 225,663
+Retail Mortgage | 26,847 | - | 26,847 | - | 26,848 | 4,599 | 7,182 | 15,067
+Other retail | 995,157 | 490,257 | 504,900 | - | 504,900 | 210,536 | 83,768 | 210,596
+Total | 7,468,821 | 6,383,851 | 1,084,970 | - | 1,084,972 | 706,815 | 135,138 | 243,019
+Add: Financial assets not exposed to credit risk | 42,327
+Less: Impairments for loans and advances and IIS | (122,315)
+Less: Unrecognised off balance sheet items | (585,323)
+Total exposure | 6,803,510
+Reconciliation to statement of financial position:
+Cash and bank balances | 7 | 2,245,312
+Derivatives | 10.6 | 124,129
+Financial investments (excluding equity) | 11 | 1,081,111
+Loans and advances | 12 | 2,400,232
+Trading assets | 9 | 591,532
+Pledged assets | 8 | 127,928
+Reinsurance assets | 17 | 1,051
+Other financial assets | 232,215
+Total | 6,803,510
+-
+Page 131
+
+(STANBIC 2025, p.166) STANBIC 2025 audited financial statements, page 166:
+STANBIC IBTC HOLDINGS PLC
+Risk and capital management (continued)
+for the year ended 31 December 2025
+[...]
+Derivatives | 10.6 | 78,110
+Financial investments (excluding equity) | 11 | 1,482,700
+Loans and advances to banks | 12 | 1,465,614
+Trading assets | 9.1 | 862,164
+Pledged assets | 8 | 109,846
+Other financial assets1 | 403,217
+Total on-balance sheet exposure | 8,475,262
+Off-balance sheet exposure:
+Letters of credit | 341,138 | 239 | 341,138 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | -
+Guarantees | 294,603 | 1,150 | 294,603 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | -
+Loan commitments | 450,664 | 722 | 450,664 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | -
+Total exposure to credit risk | 9,561,668
+Expected credit loss for off balance Sheet exposures
+12-month ECL | (1,212)
+Lifetime ECL not credit-impaired
+Lifetime ECL credit-impaired
+Total exposure to credit risk at amortised cost | 9,560,456
+1Other assets presented in the table above comprise financial assets only. The following items have been excluded: prepayment, indirect / withholding tax receivable, and accrued income.
+Page 127
+
+[search_reports {""query"": ""consolidated statement of financial position total assets"", ""company"": ""STANBIC"", ""year"": 2025}]
+(STANBIC 2025, p.85) STANBIC 2025 audited financial statements, page 85:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+Group | Company
+31 Dec. 2025 | 31 Dec. 2024 | 31 Dec. 2025 | 31 Dec. 2024
+₦’million | ₦’million | ₦’million | ₦’million
+7 | Cash and bank balances
+[...]
+109,846 | 127,928 | - | -
+Current | 34,079 | 24,385 | - | -
+Non-current | 75,767 | 103,543 | - | -
+109,846 | 127,928 | - | -
+Gross contractual maturity analysis
+The maturities represent periods to contractual redemption of the pledged assets recorded.
+Maturing within 1 month | 7,557 | - | - | -
+Maturing after 1 month but within 6 months | 31,622 | - | - | -
+Maturing after 6 months but within 12 months | 162 | 25,364 | - | -
+Maturing after 12 months | 138,234 | 144,222 | - | -
+Total contractual cash flows | 177,575 | 169,586 | - | -
+8.2 | Pledged assets
+The assets pledged by the Group are strictly for the purpose of providing collateral to counterparties for various
+transactions. These transactions include assets pledged in connection with clearing/settlement activities of the Group.
+To the extent that the counterparty is permitted to sell and/or repledge the assets in the absence of default, the assets
+are classified in the statement of financial position as pledged assets.
+Financial assets pledged as collateral for liabilities
+The carrying amount of total financial assets that have been pledged as collateral for liabilities (included in amounts
+reflected in 8.1 above) at 31 December 2025 was ₦35,033 million (Dec. 2024: ₦85,510 million) while the balance
+relates to statutory pledges. The transactions in respect of which the collaterals were pledged are as follows:
+(i) ₦6,150 million (Dec 2024: ₦14,706 million) was pledged with the Central Bank of Nigeria with respect to real sector
+funding.
+(ii) ₦18,500 million (Dec. 2024: ₦16,000 million) pledged with FMDQ in respect of OTC futures.
+(iii) ₦10,383 million (Dec. 2024: Nil) pledged with Development Bank of Nigeria Plc in respect of Livestock
+Page 46
+
+(STANBIC 2025, p.130) STANBIC 2025 audited financial statements, page 130:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+[...]
+Deposits from customers | 3,009,862 | - | 3,009,862 | - | 3,009,862
+Other borrowings | 417,589 | - | 417,589 | - | 417,589
+Other financial liabilities | 933,635 | - | 933,635 | - | 933,635
+4,624,880 | - | 4,624,880 | - | 4,624,880
+Total Fair
+Carrying value | Level 1 | Level 2 | Level 3
+value
+Company | ₦ million | ₦ million | ₦ million | ₦ million | ₦ million
+31 December 2024
+Assets
+Cash and cash equivalents | 7,867 | - | 7,867 | - | 7,867
+Other financial assets | 12,555 | - | 12,555 | - | 12,555
+20,422 | - | 20,422 | - | 20,422
+Liabilities
+Other financial liabilities | 16,662 | - | 16,662 | - | 16,662
+16,662 | - | 16,662 | - | 16,662
+Fair value of deposits from banks and customers is estimated using discounted cash flow techniques, applying the
+rates offered for deposits of similar maturities and terms. The fair value of deposits payable on demand is the amount
+payable at the reporting date.
+31 | Financial instruments subject to offsetting, enforceable master netting arrangements and similar agreements
+IFRS requires financial assets and financial liabilities to be offset and the net amount presented in the statement of
+financial position when, and only when, the Group and company have a current legally enforceable right to set off
+recognised amounts, as well as the intention to settle on a net basis or to realise the asset and settle the liability
+simultaneously.
+Accordingly, the following table sets out the impact of offset, as well as financial assets and financial liabilities that are
+subject to an enforceable master netting arrangement or similar agreement, irrespective of whether they have been
+offset in accordance with IFRS.
+It should be noted that the information below is not intended to represent the Group and company’s actual credit
+exposure, nor will it agree to that presented in the statement of financial position.
+Page 91
+
+(STANBIC 2025, p.52) STANBIC 2025 audited financial statements, page 52:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+[...]
+• it becomes probable that the borrower will enter bankruptcy or other financial reorganisation
+• where the Group, for economic or legal reasons relating to the borrower’s financial difficulty,
+grants the borrower a concession that the Group would not otherwise consider.
+Exposures which are overdue for more than 90 days are also considered to be in default.
+Forward-looking | Forward looking information is incorporated into the Group’s impairment methodology calculations
+information | and in the Group’s assessment of SICR. The Group includes all forward looking information which is
+reasonable and available without undue cost or effort. The information will typically include expected
+macro-economic conditions and factors that are expected to impact portfolios or individual
+counterparty exposures.
+Write-off | Financial assets are written off when there is no reasonable expectation of recovery. Financial
+assets which are written off may still be subject to enforcement activities.
+ECLs are recognised within the statement of financial position as follows:
+Financial assets measured Recognised as a deduction from the gross carrying amount of the asset (Group of assets). Where
+at | amortised | cost the impairment allowance exceeds the gross carrying amount of the asset (Group of assets), the
+(including | loan excess is recognised as a provision within other liabilities.
+commitments)
+Off-balance | sheet Recognised as a provision within provisions.
+exposures (excluding loan
+commitments)
+Financial assets measured Recognised in the fair value reserve within equity. The carrying value of the financial asset is
+at fair value through OCI | recognised in the statement of financial position at fair value.
+Reclassification
+Reclassifications of financial assets are permitted only in the following instances:
+Reclassifications of debt financial assets are permitted when, and only when, the Group changes its business model for managing
+
+(STANBIC 2025, p.46) "
+107,What was Stanbic IBTC's return on equity in 2025 (profit after tax divided by total equity at the end of the year)?,calculation,"N380,796m / N1,123,903m = about 33.9% (Group)","Stanbic IBTC's 2025 return on equity was 33.88%, calculated as profit after tax of ₦380,796 million (STANBIC 2025, p.3) divided by total equity of ₦1,123,903 million at 31 December 2025 (STANBIC 2025, p.43). This uses Group figures, with total equity including non-controlling interest.","Stanbic IBTC's 2025 return on equity was 33.88%, calculated as profit after tax of ₦380,796 million (STANBIC 2025, p.3) divided by total equity of ₦1,123,903 million at 31 December 2025 (STANBIC 2025, p.43). This uses Group figures, with total equity including non-controlling interest.",search_reports;search_reports;calculate,"[{""tool"": ""search_reports"", ""args"": {""query"": ""profit after tax total equity"", ""company"": ""STANBIC"", ""year"": 2025}, ""result"": ""(STANBIC 2025, p.3) STANBIC 2025 audited financial statements, page 3:\nSTANBIC IBTC HOLDINGS PLC\nDirectors' report\nfor the year ended 31 December 2025\n[...]\nHighlights of the Group's and Company's ope""}, {""tool"": ""search_reports"", ""args"": {""query"": ""balance as at 31 December 2025 total equity statement of financial position"", ""company"": ""STANBIC"", ""year"": 2025}, ""result"": ""(STANBIC 2025, p.43) STANBIC 2025 audited financial statements, page 43:\nSTANBIC IBTC HOLDINGS PLC\nConsolidated statement of changes in equity\nfor the year ended 31 December 2025\nOrdinary | Statutory ""}, {""tool"": ""calculate"", ""args"": {""expression"": ""380796 / 1123903 * 100""}, ""result"": ""33.8816""}]",4,0,STANBIC 2025 105;STANBIC 2025 107;STANBIC 2025 3;STANBIC 2025 43;STANBIC 2025 44;STANBIC 2025 66;STANBIC 2025 85,21879,477,0.00243,4.6,"[search_reports {""query"": ""profit after tax total equity"", ""company"": ""STANBIC"", ""year"": 2025}]
+(STANBIC 2025, p.3) STANBIC 2025 audited financial statements, page 3:
+STANBIC IBTC HOLDINGS PLC
+Directors' report
+for the year ended 31 December 2025
+[...]
+Highlights of the Group's and Company's operating results for the year under review are as follows:
+31-Dec-25 | 31-Dec-24 | 31-Dec-25 | 31-Dec-24
+Group | Group | Company | Company
+₦'million | ₦'million | ₦'million | ₦'million
+Gross earnings* | 1,136,869 | 823,309 | 122,673 | 63,006
+Profit before tax | 551,757 | 303,796 | 106,075 | 43,422
+Income tax | (170,961) | (78,485) | (135) | (84)
+Profit after tax | 380,796 | 225,311 | 105,940 | 43,338
+Non controlling interest | (4,266) | (3,705) | - | -
+Profit attributable to equity holders of the parent | 376,530 | 221,606 | 105,940 | 43,338
+Dividend Proposed/Paid (Final) | 63,607 | 38,871 | 63,607 | 38,871
+Dividend Paid (Interim) | 39,754 | 25,914 | 39,754 | 25,914
+Total Dividend | 103,362 | 64,785 | 103,362 | 64,785
+*Gross earnings include interest income, gross fees and commission, trading revenue, net insurance service result before
+reinsurance contracts held, and other income.
+i
+
+(STANBIC 2025, p.107) STANBIC 2025 audited financial statements, page 107:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+[...]
+Minority Interest | 1,302 | - | - | -
+2025 Interim Dividend
+Scrip dividend | - | - | - | -
+Cash dividend | 39,754 | - | 39,754 | -
+Minority Interest | 1,303 | - | - | -
+Total dividend paid | 81,230 | 56,755 | 78,625 | 54,419
+21.3 Reserves
+a) Other regulatory reserves
+The other regulatory reserves includes statutory reserve and the small and medium scale industries reserve (SMEEIS) as described below.
+(i) Statutory reserves
+Nigerian banking and pension industry regulations require the Stanbic IBTC Bank Limited (""the bank"") and Stanbic IBTC Pension Managers Ltd
+(""SIPML) that are subsidiary entities, to make an annual appropriation to a statutory reserve.
+As stipulated by S.15(1) of the Banks and Other Financial Institution Act of 2020 (amended), an appropriation of 30% of profit after tax is made if
+the statutory reserve is less than paid-up share capital and 15% of profit after tax | if the statutory reserve is greater than the paid up share
+capital. The bank (a subsidiary) transferred 15% of its profit after tax to statutory reserves as at the end of the year.
+Section 81(2) of Pension Reform Act, 2014 requires SIPML to transfer 12.5% of its profit after tax to a statutory reserve.
+(ii) Agri-Business / Small and medium scale industries reserve (AGSMEEIS)
+The SMEEIS reserve is maintained to comply with the Central Bank of Nigeria (CBN) requirement that all licensed banks set aside a portion of
+the profit after tax in a fund to be used to finance equity investment in qualifying small and medium scale enterprises. Under the terms of the
+guideline (approved by the Bankers' Committee on 9 February 2017), participating banks shall set aside 5% of their PAT annually (see note 15
+(iii)).
+b) Fair value through OCI reserve
+This represents unrealised gains or losses arising from changes in the fair value of FVOCI financial assets which are recognised directly in the
+
+(STANBIC 2025, p.43) STANBIC 2025 audited financial statements, page 43:
+STANBIC IBTC HOLDINGS PLC
+Consolidated statement of changes in equity
+for the year ended 31 December 2025
+Ordinary | Statutory | Fair value | Other | Ordinary | Non-
+share | Share | credit risk | through OCI | AGSMEIS | regulatory | Retained | shareholders' | controlling | Total
+capital | premium | reserve | reserve | reserve | reserves | earnings | equity | interest | equity
+Group | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million
+Balance as at 1 January 2025 | 6,479 | 102,780 | 9,106 | 8,327 | 29,147 | 134,019 | 372,032 | 661,890 | 8,758 | 670,648
+Total comprehensive (loss)/income for the year | 7,942 | - | 376,530 | 384,472 | 4,266 | 388,738
+Profit for the year | - | - | - | - | - | - | 376,530 | 376,530 | 4,266 | 380,796
+Other comprehensive (loss) after tax for the year | - | - | - | 7,942 | - | - | - | 7,942 | - | 7,942
+Net change in fair value on debt financial assets at FVOCI | - | - | - | 9,158 | - | - | - | 9,158 | - | 9,158
+Net change in fair value on equity financial assets at FVOCI | - | - | - | (84) | - | - | - | (84) | - | (84)
+Realised fair value adjustments on financial assets at FVOCI (debt) | - | - | - | (1,202) | - | - | - | (1,202) | - | (1,202)
+Expected credit loss on debt financial assets at FVOCI | - | - | - | 70 | - | - | - | 70 | - | 70
+Income tax on other comprehensive income | - | - | - | - | - | - | - | - | - | -
+Statutory credit risk reserve | - | - | 12,504 | - | - | - | (12,504) | - | - | -
+Transfer to AGSMEIS reserves | - | - | - | - | 15,924 | - | (15,924) | - | - | -
+Transfer to statutory reserves | - | - | - | - | - | 55,190 | (55,190) | - | - | -
+Transactions with shareholders, recorded directly in equity | 1,472 | 144,275 | - | - | - | - | (78,625) | 67,122 | (2,605) | 64,517
+Increase in paid-up capital (Right issue) | 1,472 | 144,275 | - | - | - | - | - | 145,747 | - | 145,747
+
+(STANBIC 2025, p.66) STANBIC 2025 audited financial statements, page 66:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+[...]
+appropriation to a statutory reserve.
+For the banking subsidiary, an appropriation of 30% of profit after tax is made if the statutory reserve is less than
+paid-up share capital and 15% of profit after tax if the statutory reserve is greater than the paid up share capital.
+The pension subsidiary is required to transfer 12.5% of its profit after tax to a statutory reserve. Statutory reserve is
+not available for distribution to shareholders.
+See note 21.3 (a)(i).
+Page 27
+
+(STANBIC 2025, p.66) STANBIC 2025 audited financial statements, page 66:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+[...]
+4.12 Other significant accounting policies
+Other significant
+accounting
+policies
+Segment | Fiduciary | Statutory
+reporting | activities | credit risk | Other regulatory reserve
+reserve
+Statutory reserves
+Small and medium
+scale industries reserve
+Segment reporting | An operating segment is a component of the Group engaged in business activities, whose operating results are
+reviewed regularly by management in order to make decisions about resources to be allocated to segments and
+assessing segment performance. The Group’s identification of segments and the measurement of segment results
+is based on the Group’s internal reporting to management.
+Transactions between segments are priced at market-related rates.
+Fiduciary activities | The Group commonly engages in trust or other fiduciary activities that result in the holding or placing of assets on
+behalf of individuals, trusts, post-employment benefit plans and other institutions. These assets and the income
+arising directly thereon are excluded from these financial statements as they are not assets of the Group. However,
+fee income earned and fee expenses incurred by the Group relating to the Group’s responsibilities from fiduciary
+activities are recognised in profit or loss.
+Statutory credit risk | The statutory credit risk reserve represents a reserve component created when credit impairment on loans and
+reserve | advances as accounted for under IFRS using the expected loss model differs from the Prudential Guidelines set by
+the Central Bank of Nigeria.
+Statutory reserve | Nigerian banking and pension industry regulations require the banking and pension subsidiaries to make an annual
+appropriation to a statutory reserve.
+For the banking subsidiary, an appropriation of 30% of profit after tax is made if the statutory reserve is less than
+paid-up share capital and 15% of profit after tax if the statutory reserve is greater than the paid up share capital.
+
+[search_reports {""query"": ""balance as at 31 December 2025 total equity statement of financial position"", ""company"": ""STANBIC"", ""year"": 2025}]
+(STANBIC 2025, p.43) STANBIC 2025 audited financial statements, page 43:
+STANBIC IBTC HOLDINGS PLC
+Consolidated statement of changes in equity
+for the year ended 31 December 2025
+Ordinary | Statutory | Fair value | Other | Ordinary | Non-
+share | Share | credit risk | through OCI | AGSMEIS | regulatory | Retained | shareholders' | controlling | Total
+capital | premium | reserve | reserve | reserve | reserves | earnings | equity | interest | equity
+Group | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million
+[...]
+Transactions with shareholders, recorded directly in equity | 1,472 | 144,275 | - | - | - | - | (78,625) | 67,122 | (2,605) | 64,517
+Increase in paid-up capital (Right issue) | 1,472 | 144,275 | - | - | - | - | - | 145,747 | - | 145,747
+Dividends paid to equity holders | - | - | - | - | - | - | (78,625) | (78,625) | (2,605) | (81,230)
+Balance at 31 December 2025 | 7,951 | 247,055 | 21,610 | 16,269 | 45,071 | 189,209 | 586,319 | 1,113,484 | 10,419 | 1,123,903
+Balance at 1 January 2024 | 6,479 | 102,780 | 15,800 | 10,864 | 19,983 | 55,492 | 288,178 | 499,576 | 7,348 | 506,924
+Total comprehensive income for the year | (2,537) | - | 221,606 | 219,069 | 3,746 | 222,815
+Profit for the year | - | - | - | - | - | 221,606 | 221,606 | 3,705 | 225,311
+Other comprehensive income after tax for the year | (2,537) | - | - | - | (2,537) | 41 | (2,496)
+Net change in fair value on debt financial assets at FVOCI | - | - | - | (909) | - | - | (909) | 41 | (868)
+Net change in fair value on equity financial assets at FVOCI | (186) | (186) | (186)
+Realised fair value adjustments on financial assets at FVOCI (debt) | - | - | - | (1,004) | - | - | - | (1,004) | - | (1,004)
+Expected credit loss on debt financial assets at FVOCI | - | - | - | (438) | - | - | (438) | - | (438)
+Statutory credit risk reserve | (6,694) | - | - | 6,694 | - | - | -
+Transfer to AGSMEIS reserves | - | - | - | - | 9,164 | - | (9,164) | - | - | -
+Transfer to statutory reserves | 78,527 | (78,527)
+Transactions with shareholders, recorded directly in equity | - | - | - | - | - | - | (56,755) | (56,755) | (2,336) | (59,091)
+Dividends paid to equity holders | - | - | - | - | - | - | (56,755) | (56,755) | (2,336) | (59,091)
+Balance at 31 December 2024 | 6,479 | 102,780 | 9,106 | 8,327 | 29,147 | 134,019 | 372,032 | 661,890 | 8,758 | 670,648
+Refer to note 21 for an assumption of the components of reserve
+The accompanying notes from page 7 to 147 form an integral part of these financial statements
+Page 4
+
+(STANBIC 2025, p.44) STANBIC 2025 audited financial statements, page 44:
+STANBIC IBTC HOLDINGS PLC
+Separate statement of changes in equity
+for the year ended 31 December 2025
+Ordinary
+Ordinary | Share | Retained | shareholders'
+share capital | premium | earnings | equity
+Company | ₦’million | ₦’million | ₦’million | ₦’million
+Balance as at 1 January 2025 | 6,479 | 102,780 | 4,896 | 114,155
+Total comprehensive income for the year | 105,940 | 105,940
+Profit for the year | - | - | 105,940 | 105,940
+-
+Transactions with shareholders, recorded directly in equity | 1,472 | 144,275 | (78,625) | 67,122
+Increase in paid-up capital (right issue) | 1,472 | 144,275 | - | 145,747
+Dividends paid to equity holders | - | - | (78,625) | (78,625)
+Balance at 31 December 2025 | 7,951 | 247,055 | 32,211 | 287,217
+Balance at 1 January 2024 | 6,479 | 102,780 | 15,977 | 125,236
+Total comprehensive income for the year | 43,338 | 43,338
+Profit for the year | - | - | 43,338 | 43,338
+Transactions with shareholders, recorded directly in equity | - | - | (54,419) | (54,419)
+Dividends paid to equity holders | - | (54,419) | (54,419)
+Balance at 31 December 2024 | 6,479 | 102,780 | 4,896 | 114,155
+The accompanying notes from page 7 to 147 form an integral part of these financial statements
+Page 5
+
+(STANBIC 2025, p.85) STANBIC 2025 audited financial statements, page 85:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+Group | Company
+31 Dec. 2025 | 31 Dec. 2024 | 31 Dec. 2025 | 31 Dec. 2024
+₦’million | ₦’million | ₦’million | ₦’million
+7 | Cash and bank balances
+[...]
+109,846 | 127,928 | - | -
+Current | 34,079 | 24,385 | - | -
+Non-current | 75,767 | 103,543 | - | -
+109,846 | 127,928 | - | -
+Gross contractual maturity analysis
+The maturities represent periods to contractual redemption of the pledged assets recorded.
+Maturing within 1 month | 7,557 | - | - | -
+Maturing after 1 month but within 6 months | 31,622 | - | - | -
+Maturing after 6 months but within 12 months | 162 | 25,364 | - | -
+Maturing after 12 months | 138,234 | 144,222 | - | -
+Total contractual cash flows | 177,575 | 169,586 | - | -
+8.2 | Pledged assets
+The assets pledged by the Group are strictly for the purpose of providing collateral to counterparties for various
+transactions. These transactions include assets pledged in connection with clearing/settlement activities of the Group.
+To the extent that the counterparty is permitted to sell and/or repledge the assets in the absence of default, the assets
+are classified in the statement of financial position as pledged assets.
+Financial assets pledged as collateral for liabilities
+The carrying amount of total financial assets that have been pledged as collateral for liabilities (included in amounts
+reflected in 8.1 above) at 31 December 2025 was ₦35,033 million (Dec. 2024: ₦85,510 million) while the balance
+relates to statutory pledges. The transactions in respect of which the collaterals were pledged are as follows:
+(i) ₦6,150 million (Dec 2024: ₦14,706 million) was pledged with the Central Bank of Nigeria with respect to real sector
+funding.
+(ii) ₦18,500 million (Dec. 2024: ₦16,000 million) pledged with FMDQ in respect of OTC futures.
+(iii) ₦10,383 million (Dec. 2024: Nil) pledged with Development Bank of Nigeria Plc in respect of Livestock
+Page 46
+
+(STANBIC 2025, p.105) STANBIC 2025 audited financial statements, page 105:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+19 | Intangible assets
+Reconciliation of carrying amount | Purchased
+Software | Total
+Group | ₦ million | ₦ million
+19.1 Cost
+Balance at 1 January 2025 | 5,846 | 5,846
+Additions | 2,310 | 2,310
+Balance at 31 December 2025 | 8,156 | 8,156
+Balance at 1 January 2024 | 5,831 | 5,831
+Additions | 15 | 15
+Balance at 31 December 2024 | 5,846 | 5,846
+19.2 Accumulated amortisation
+Balance at 1 January 2025 | 4,125 | 4,125
+Amortisation for the year (see note 33.9) | 1,094 | 1,094
+Balance at 31 December 2025 | 5,219 | 5,219
+Balance at 1 January 2024 | 3,360 | 3,360
+Amortisation for the year (see note 33.9) | 765 | 765
+Balance at 31 December 2024 | 4,125 |"
+108,How many times larger were Zenith Bank's total assets than Stanbic IBTC's at the end of 2025?,calculation,"N31,458,051m / N8,620,110m = about 3.65 times (Group)","Zenith Bank's group total assets at 31 December 2025 were ₦31,458,051 million, against Stanbic IBTC's ₦8,620,110 million, so Zenith's were about 3.65 times larger (ZENITHBANK 2025, p.230; STANBIC 2025, p.40).","Zenith Bank's group total assets at 31 December 2025 were ₦31,458,051 million, against Stanbic IBTC's ₦8,620,110 million, so Zenith's were about 3.65 times larger (ZENITHBANK 2025, p.230; STANBIC 2025, p.40).",search_reports;search_reports;search_reports;calculate,"[{""tool"": ""search_reports"", ""args"": {""query"": ""total assets"", ""company"": ""ZENITHBANK"", ""year"": 2025}, ""result"": ""(ZENITHBANK 2025, p.251) ZENITHBANK 2025 audited financial statements, page 251:\nZENITH BANK PLC\nNotes to the Consolidated and Separate Financial Statements\nfor the Year Ended 31 December 2025\n[...]\nO""}, {""tool"": ""search_reports"", ""args"": {""query"": ""total assets"", ""company"": ""STANBIC"", ""year"": 2025}, ""result"": ""(STANBIC 2025, p.85) STANBIC 2025 audited financial statements, page 85:\nSTANBIC IBTC HOLDINGS PLC\nNotes to the consolidated and separate financial statements\nfor the year ended 31 December 2025\nGroup""}, {""tool"": ""search_reports"", ""args"": {""query"": ""statement of financial position total assets 31 December 2025"", ""company"": ""STANBIC"", ""year"": 2025}, ""result"": ""(STANBIC 2025, p.85) STANBIC 2025 audited financial statements, page 85:\nSTANBIC IBTC HOLDINGS PLC\nNotes to the consolidated and separate financial statements\nfor the year ended 31 December 2025\nGroup""}, {""tool"": ""calculate"", ""args"": {""expression"": ""31458051 / 8620110""}, ""result"": ""3.6494""}]",6,1,STANBIC 2025 113;STANBIC 2025 166;STANBIC 2025 170;STANBIC 2025 180;STANBIC 2025 181;STANBIC 2025 40;STANBIC 2025 85;STANBIC 2025 99;ZENITHBANK 2025 153;ZENITHBANK 2025 209;ZENITHBANK 2025 230;ZENITHBANK 2025 232;ZENITHBANK 2025 251,47432,802,0.00514,7.1,"[search_reports {""query"": ""total assets"", ""company"": ""ZENITHBANK"", ""year"": 2025}]
+(ZENITHBANK 2025, p.251) ZENITHBANK 2025 audited financial statements, page 251:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+[...]
+Other financial assets
+E-card and settlement receivables | 130,813 | 100,285 | 127,001 | 96,366
+Intercompany receivables | - | - | 1,804 | 767
+Deposits for investment in AGSMEIS | 83,816 | 65,476 | 83,816 | 65,476
+Other receivables** | 233,887 | 122,899 | 10,290 | 2,288
+Deposits for shares | 76,600 | - | 77,320 | 720
+Gross other financial assets | 525,116 | 288,660 | 300,231 | 165,617
+Less: ECL allowance(see note 3.2.18)) | (17,915) | (51,443) | (17,874) | (51,329)
+Net other financial assets | 507,201 | 237,217 | 282,357 | 114,288
+Total other assets (Net) | 572,712 | 326,725 | 328,884 | 184,136
+Deposit for investment in AGSMEIS represents funds deposited with the CBN for future equity investments in agricultural, small and medium enterprises in
+line with the CBN directives. In accordance with the directive of the Central Bank of Nigeria, Deposit Money Banks are required to remit 5% of Profit After Tax
+(PAT) to the Agro-Small and Medium Enterprises Investment Scheme (AGSMEIS) within 10 working days after the Annual General Meeting (AGM) at which
+the financial statements are approved. The Bank will remit the applicable amount within the stipulated timeline upon approval of its financial statements at
+the AGM.
+*Other non-financial assets comprise withholding tax receivables and stock in trade relating to telecommunication products. These assets are short tenured
+and are promptly settled.
+**Other receivables comprises of amount receivable from mobile money operators.
+249 | Zenith Bank Plc Annual Report - 31 December 2025
+
+(ZENITHBANK 2025, p.230) ZENITHBANK 2025 audited financial statements, page 230:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+5. Segment Analysis (continued)
+Nigeria | Outside Nigeria | Total (Outside | Total reportable | Eliminations | Consolidation
+Corporate retail | Nigeria) | segments
+and pensions | Africa---------------- Europe
+custodian
+services
+In millions of Naira
+31 December 2025
+Expenditure on non-current assets | 83,820 | 22,511 | 3,646 | 26,157 | 109,977 | - | 109,977
+Nigeria Corporate | Outside Nigeria | Total (Outside | Total reportable | Eliminations | Consolidation
+retail and | Nigeria) | segments
+pensions | Africa---------------- Europe
+custodian
+services
+In millions of Naira
+31 December 2025
+Total assets | 23,645,127 | 4,111,184 | 4,308,473 | 8,419,657 | 32,064,784 | (606,733) | 31,458,051
+Other measures of assets
+Loans and advances to customers | 8,167,630 | 1,080,970 | 1,212,702 | 2,293,672 | 10,461,302 | (12,350) | 10,448,952
+Treasury bills | 3,893,730 | 769,084 | - | 769,084 | 4,662,814 | - | 4,662,814
+Investment securities | 2,374,107 | 609,646 | 2,426,193 | 3,035,839 | 5,409,946 | - | 5,409,945
+Total liabilities | 19,908,930 | 3,197,376 | 3,768,232 | 7,197,026 | 27,105,956 | (572,111) | 26,533,845
+Other measures of liabilities
+Customer deposits | 18,114,919 | 3,117,834 | 3,655,160 | 6,772,994 | 24,887,913 | (557,952) | 24,329,961
+Borrowings | 377,003 | 283,679 | - | 283,679 | 660,682 | (9,520) | 651,162
+228 | Zenith Bank Plc Annual Report - 31 December 2025
+
+(ZENITHBANK 2025, p.209) ZENITHBANK 2025 audited financial statements, page 209:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+[...]
+Loans and advances | 20 | - | 8,167,344 | 8,167,344 | - | 8,708,775 | 8,708,775
+Investment securities | 21 | - | 2,339,994 | 2,339,994 | - | 2,248,587 | 2,248,587
+Other financial assets | 25 | - | 282,357 | 282,357 | - | 114,288 | 114,288
+(d) Financial assets pledged as collateral
+The total financial assets recognized in the statement of financial position that have been pledged as collateral for liabilities as at 31 December 2025 and
+31 December 2024 are shown above. Financial assets are pledged as collateral as part of sales and repurchases, borrowing transaction and collection
+agency transactions under terms that are usual for such activities.
+The Group does not hold any financial assets accepted as collateral that the Group is permitted to sell or repledge in the absence of default.
+3.4.4 | Liquidity gap analysis
+The table below presents the cash flows of the Group's financial assets and liabilities and other liabilities by their remaining contractual maturities at the
+statement of financial position date. The amounts disclosed in the table are the contractual undiscounted cash flows, whereas the Group manages the
+inherent liquidity risk based on expected undiscounted cash flows.
+The liquidity analysis of lease liability is disclosed in note 29c.
+207 | Zenith Bank Plc Annual Report - 31 December 2025
+
+(ZENITHBANK 2025, p.232) ZENITHBANK 2025 audited financial statements, page 232:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+5. Segment Analysis (continued)
+Nigeria Corporate retail and | Outside Nigeria | Total reportable | Eliminations | Consolidation
+pensions custodian services | segments
+Africa---------------- Europe
+In millions of Naira
+31 December 2024
+Expenditure on non-current assets | 137,762 | - | 10,996 | 11,466 | 160,224 | - | - | 160,224
+Nigeria Corporate retail and | Outside Nigeria | Total reportable | Eliminations | Consolidation
+pensions custodian services | segments
+Africa---------------- Europe
+In millions of Naira
+31 December 2024
+Total assets | 24,075,319 | - | 2,338,659 | 4,102,198 | 30,516,176 | - | (558,651) | 29,957,525
+Other measures of assets
+Loans and advances to customers | 8,708,989 | - | 401,913 | 861,626 | 9,972,528 | - | (7,164) | 9,965,364
+Treasury bills | 2,437,464 | - | 241,465 | - | 2,678,929 | - | - | 2,678,929
+Investment securities | 2,276,099 | - | 535,510 | 2,286,432 | 5,098,041 | - | - | 5,098,044
+Total liabilities | 20,945,853 | - | 1,991,457 | 3,512,820 | 26,450,130 | - | (521,878) | 25,928,252
+Other measures of liabilities
+Customer deposits | 17,163,424 | - | 1,831,958 | 3,479,128 | 22,474,510 | - | (515,141) | 21,959,369
+Borrowings | 1,951,616 | - | 100,732 | - | 2,052,348 | - | (7,163) | 2,045,185
+* Revenues are allocated based on the location of the operations.
+** Capital expenditure consists of expenditure on intangible assets and property and equipment during the year.
+230 | Zenith Bank Plc Annual Report - 31 December 2025
+
+(ZENITHBANK 2025, p.153) ZENITHBANK 2025 audited financial statements, page 153:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+3. | Risk management (continued)
+3.2.8 Concentration of Risks of Financial Assets with Credit Risk Exposure
+The Group monitors concentrations of credit risk by geographical location and by industry sector. An analysis of concentrations of credit risk at 31
+December 2025 and 31 December 2024 respectively is set out below:
+(a) Geographical sectors
+The following table breaks down the Group’s main credit exposure at their carrying amounts, as categorised by geographical region at 31 December
+2025 and 31 December 2024 respectively. For this table, the Group has allocated exposures to regions based on the regions the counterparties are
+domiciled. Financial assets included in the table below represents other assets excluding prepayment.
+In millions of Naira | Group | Bank
+31 December 2025 | Nigeria | Rest of Africa Outside Africa | Nigeria | Rest of | Outside Africa
+Africa
+Balances with central bank | 5,794,905 | 878,465 | - | 5,794,905 | - | -
+Treasury bills | 3,893,728 | 769,084 | - | 3,893,729 | - | -
+Assets pledged as collateral | 94,477 | - | 21,048 | 94,477 | - | -
+Due from other banks | 174,829 | 88,473 | 2,458,372 | 170,556 | 9,854 | 2,269,970
+Investment securities | 2,035,406 | 857,943 | 2,142,070 | 1,874,387 | 91,082 | -
+Derivative Asset-Non Hedging | 456 | 3,926 | 3,764 | 456 | 484 | 476
+Instrument
+Other financial assets | 202,490 | 304,631 | 81 | 202,857 | 79,419 | 81
+Total | 12,196,293 | 2,902,521 | 4,625,335 | 12,031,367 | 180,839 | 2,270,527
+Financial Guarantees
+Usance | 506,040 | - | - | 506,040 | - | -
+Letters of credit | 982,555 | 142,789 | 2,712 | 993,444 | - | -
+Performance bond and guarantees | 2,601,783 | 85,354 | 33,829 | 2,637,822 | - | -
+Undrawn Overdraft Balance | 580,176 | 8,517 | 17,186 | 532,610 | - | -
+Total | 4,670,554 | 236,661 | 53,728 | 4,669,916 | - | -
+In millions of Naira | Group | Bank
+
+[search_reports {""query"": ""total assets"", ""company"": ""STANBIC"", ""year"": 2025}]
+(STANBIC 2025, p.85) STANBIC 2025 audited financial statements, page 85:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+Group | Company
+31 Dec. 2025 | 31 Dec. 2024 | 31 Dec. 2025 | 31 Dec. 2024
+₦’million | ₦’million | ₦’million | ₦’million
+7 | Cash and bank balances
+[...]
+109,846 | 127,928 | - | -
+Current | 34,079 | 24,385 | - | -
+Non-current | 75,767 | 103,543 | - | -
+109,846 | 127,928 | - | -
+Gross contractual maturity analysis
+The maturities represent periods to contractual redemption of the pledged assets recorded.
+Maturing within 1 month | 7,557 | - | - | -
+Maturing after 1 month but within 6 months | 31,622 | - | - | -
+Maturing after 6 months but within 12 months | 162 | 25,364 | - | -
+Maturing after 12 months | 138,234 | 144,222 | - | -
+Total contractual cash flows | 177,575 | 169,586 | - | -
+8.2 | Pledged assets
+The assets pledged by the Group are strictly for the purpose of providing collateral to counterparties for various
+transactions. These transactions include assets pledged in connection with clearing/settlement activities of the Group.
+To the extent that the counterparty is permitted to sell and/or repledge the assets in the absence of default, the assets
+are classified in the statement of financial position as pledged assets.
+Financial assets pledged as collateral for liabilities
+The carrying amount of total financial assets that have been pledged as collateral for liabilities (included in amounts
+reflected in 8.1 above) at 31 December 2025 was ₦35,033 million (Dec. 2024: ₦85,510 million) while the balance
+relates to statutory pledges. The transactions in respect of which the collaterals were pledged are as follows:
+(i) ₦6,150 million (Dec 2024: ₦14,706 million) was pledged with the Central Bank of Nigeria with respect to real sector
+funding.
+(ii) ₦18,500 million (Dec. 2024: ₦16,000 million) pledged with FMDQ in respect of OTC futures.
+(iii) ₦10,383 million (Dec. 2024: Nil) pledged with Development Bank of Nigeria Plc in respect of Livestock
+Page 46
+
+(STANBIC 2025, p.113) STANBIC 2025 audited financial statements, page 113:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+28.3 | Insurance contract liabilities | Annuity | Group life | Credit life | Individual Life | Total
+31 Dec. 25 | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+Insurance contracts assets | - | - | - | - | -
+Insurance contracts liabilities | 60,411 | 2,766 | 1,512 | 7,740 | 72,429
+Total | 60,411 | 2,766 | 1,512 | 7,740 | 72,429
+Reinsurance contracts assets | - | (1,040) | (125) | - | (1,165)
+Reinsurance contracts Liabilities | - | - | - | - | -
+Net insurance contract | 60,411 | 1,726 | 1,387 | 7,740 | 71,264
+* see note 17.1 - Reinsurance contract assets.
+Insurance contract liabilities | Annuity | Group life | Credit life | Individual Life | Total
+31 Dec. 2024 | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+Insurance contracts assets | - | - | - | - | -
+Insurance contracts liabilities | 34,713 | 1,561 | 1,257 | 1,802 | 39,333
+Total | 34,713 | 1,561 | 1,257 | 1,802 | 39,333
+Reinsurance contracts assets | - | (849) | (202) | - | (1,051)
+Reinsurance contracts Liabilities | - | - | - | - | -
+Net insurance contract | 34,713 | 712 | 1,055 | 1,802 | 38,282
+* see note 17.1 - Reinsurance contract assets.
+Insurance contract liabilities | Group | Company
+31 Dec. 2025 | 31 Dec. 2024 31 Dec. 2025 | 31 Dec. 2025
+₦ million | ₦ million | ₦ million | ₦ million
+Current | 6,778 | 6,603 | - | -
+Non-current | 65,651 | 32,730 | - | -
+72,429 | 39,333 | - | -
+Page 74
+
+(STANBIC 2025, p.181) STANBIC 2025 audited financial statements, page 181:
+STANBIC IBTC HOLDINGS PLC
+Risk and capital management (continued)
+for the year ended 31 December 2025
+Concentrations of currency risk – on- and off-balance sheet financial instruments
+At 31 December 2024 | Naira | US Dollar | GBP | Euro | Others* | Total
+Financial assets | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+Cash and bank balances | 857,076 | 1,376,104 | 2,666 | 9,398 | 68 | 2,245,312
+Trading assets | 69,865 | 521,667 | - | - | - | 591,532
+Pledged assets | 102,890 | 25,038 | - | - | - | 127,928
+Derivative assets | 123,574 | 555 | - | - | - | 124,129
+Financial investments | 842,431 | 242,825 | - | - | - | 1,085,256
+Loans and advances to banks | 12,170 | 24,067 | 11,400 | 3,985 | 232 | 51,854
+Loans and advances to customers | 1,470,417 | 836,813 | 4,280 | 36,270 | 598 | 2,348,378
+Other financial assets | 229,643 | 1,450 | 1,122 | - | - | 232,215
+3,708,066 | 3,028,519 | 19,468 | 49,653 | 898 | 6,806,604
+Financial liabilities
+Trading liabilities | 663,438 | 585,467 | - | - | - | 1,248,905
+Derivative liabilities | 60,185 | 1,665 | - | - | - | 61,850
+Deposits and current accounts from banks | 32,597 | 229,664 | - | 1,299 | 234 | 263,794
+Deposits and current accounts from customers | 1,205,474 | 1,721,218 | 29,481 | 51,641 | 2,048 | 3,009,862
+Debt security issued | 6,412 | 411,177 | - | - | - | 417,589
+Other financial liabilitiies | - | 112,697 | - | - | - | 112,697
+Other borrowings | 543,248 | 352,008 | 2,416 | 31,438 | 4,525 | 933,635
+2,511,354 | 3,413,896 | 31,897 | 84,378 | 6,807 | 6,048,332
+Net on-balance sheet financial position | 1,196,712 | (385,377) | (12,429) | (34,725) | (5,909) | 758,272
+Off balance sheet | 280,393 | 348,011 | 262 | 79,250 | 1,396 | 709,312
+*Other include ZAR, JPY, GHS, CAD, CHF, CNY
+Company concentrations of currency risk – on- and off-balance sheet financial instruments
+At 31 December 2024 | Naira | US Dollar | GBP | Euro | Others* | Total
+
+(STANBIC 2025, p.170) STANBIC 2025 audited financial statements, page 170:
+STANBIC IBTC HOLDINGS PLC
+Risk and capital management (continued)
+for the year ended 31 December 2025
+Collateral
+Total collateral coverage
+Secured
+exposure | Greater
+Total | Netting | after | than
+exposure | Unsecured | Secured | agreements | netting | 1%-50% | 50%-100% | 100%
+Note | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million
+31 Dec. 2024
+Corporate | 2,337,808 | 1,784,585 | 553,223 | - | 553,224 | 491,680 | 44,188 | 17,356
+Sovereign | 2,521,549 | 2,521,549 | - | - | - | -
+Bank | 1,587,46"
+109,By what percentage did Dangote Cement's recommended dividend per share increase from 2024 to 2025?,calculation,From N30.00 to N45.00 per share: +50%,"Dangote Cement's recommended dividend per share rose by 50.00% from ₦30.00 in 2024 to ₦45.00 in 2025 (DANGCEM 2025, p.4; DANGCEM 2025, p.69). The 2025 dividend is subject to shareholder approval at the AGM.","Dangote Cement's recommended dividend per share rose by 50.00% from ₦30.00 in 2024 to ₦45.00 in 2025 (DANGCEM 2025, p.4; DANGCEM 2025, p.69). The 2025 dividend is subject to shareholder approval at the AGM.",search_reports;calculate,"[{""tool"": ""search_reports"", ""args"": {""query"": ""recommended dividend per share"", ""company"": ""DANGCEM"", ""year"": 2025}, ""result"": ""(DANGCEM 2025, p.4) DANGCEM 2025 audited financial statements, page 4:\nDANGOTE CEMENT PLC\nCONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 DECEMBER 2025\nDirectors\u2019 Report continued""}, {""tool"": ""calculate"", ""args"": {""expression"": ""(45.00 - 30.00) / 30.00 * 100""}, ""result"": ""50.0""}]",3,0,DANGCEM 2025 4;DANGCEM 2025 42;DANGCEM 2025 69;DANGCEM 2025 89,9376,237,0.00106,3.0,"[search_reports {""query"": ""recommended dividend per share"", ""company"": ""DANGCEM"", ""year"": 2025}]
+(DANGCEM 2025, p.4) DANGCEM 2025 audited financial statements, page 4:
+DANGOTE CEMENT PLC
+CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 DECEMBER 2025
+Directors’ Report continued
+[...]
+• Group earnings per share increased by 101% to ₦59.86 (2024: ₦29.74).
+• Company earnings per share decreased by 31% to ₦42.31 (2024: ₦61.32).
+Dividends
+The Directors pursue a dividend policy that reflects the Company’s earnings and cash flow, while maintaining appropriate
+levels of dividend cover. They consider the capital needed to fund the Company’s operations and expansion plans. For the
+2025 financial year, the Directors are pleased to recommend a dividend of ₦45.00 per ordinary 50 kobo share (2024: ₦30.00).
+The Board considers that the proposed dividend is appropriate and is in line with the Company’s strategic growth objectives.
+If the shareholders approve this dividend at the Annual General Meeting, dividends will be paid to the shareholders whose
+names are registered in the Company’s Register of Members at the close of business on the Qualification Date.
+Unclaimed dividends
+The total unclaimed dividends outstanding as of 31st December 2025 is ₦ 4.0 billion (2024: ₦5.2 billion). A list of unclaimed
+dividends is available on the Company’s website at www.dangotecement.com. The Company notes that some dividend
+warrants remain unclaimed. Shareholders with unclaimed share certificates or dividends should address their claims to
+Coronation Registrars Ltd registrars at eforms@coronationregistrars.com or 9, Amodu Ojikutu Street, Victoria Island, Lagos,
+Nigeria. Members are encouraged to notify the Registrars of any changes in their details.
+Directors
+As of 18th February 2026, Dangote Cement Plc had 13 Directors, all of whom held office as of the 31st December 2025. The
+appointment, removal or reappointment of Directors is governed by the Company’s Articles of Association, the Companies
+and Allied Matters Act (CAMA), 2020, and board and governance policies. These documents also set out the rights and
+obligations of Directors. In accordance with the Articles of Association of Dangote Cement Plc, prevailing legislation and any
+
+(DANGCEM 2025, p.69) DANGCEM 2025 audited financial statements, page 69:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+23. | Share capital
+Group/Company
+31/12/2025 | 31/12/2024
+₦'million | ₦'million
+Issued and fully paid
+[...]
+an amount of ₦2.8 billion which is the difference between the fair value of the loan on initial recognition and the amount
+received, has been recognised as a capital contribution.
+23.7 | Currency translation reserve
+Exchange difference relating to the translation of the results and net investments of the Group's foreign operations from
+their functional currencies to the Group's presentation currency | (i.e. Currency Units) are recognised directly in other
+comprehensive income and accumulated in the foreign currency translation reserve. Exchange differences previously
+accumulated in the foreign currency translation reserve are reclassified to profit or loss on the disposal of foreign
+operations. As at 31 December 2025, the currency translation reserves amounts to ₦1,003 billion (2024: ₦1,083 billion).
+24 | Dividend
+On 23 June 2025, a dividend of ₦30.00 per share was approved by shareholders to be paid to holders of fully paid ordinary
+shares in relation to 2024 financial year.
+In respect of the current year, the Directors proposed a dividend of ₦45.00 per share (2024: ₦30.00) resulting in ₦753.8
+billion (2024: ₦502.6 billion) total dividends payable from retained earnings. This dividend is subject to approval by
+shareholders at the Annual General Meeting and has not been included as a liability in these consolidated and separate
+financial statements.
+68
+
+(DANGCEM 2025, p.89) DANGCEM 2025 audited financial statements, page 89:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+[...]
+The Group and Company are engaged in law suits that have arisen in the normal course of business. The contingent liabilities in respect of
+pending litigation and other claims amounted to ₦457.4 billion and ₦76.9 billion for the Group and Company respectively (2024: ₦308.2
+billion and ₦78.5 billion for Group and Company respectively). The Group and Company have assessed these claims and believe that no
+material loss is expected to arise from them.
+37 | Subsequent Events
+On 26 February 2026, a dividend of ₦45.00 (2024: ₦30.00) per share was proposed by the directors for approval at the Annual General
+Meeting (AGM). This will result in dividends payment of ₦753.8 billion (2024: ₦502.6 billion). There were no events after the reporting date
+that could have had a material effect on the consolidated and separate financial statements that have not been provided for or disclosed in
+these financial statements.
+88
+
+(DANGCEM 2025, p.4) DANGCEM 2025 audited financial statements, page 4:
+DANGOTE CEMENT PLC
+CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 DECEMBER 2025
+Directors’ Report continued
+6. The Board ensures that the technical and operational aspects of the business are conducted in line with global best
+practices. | It assesses the feasibility of proposed new projects and ensures that plant operations comply with local and
+international laws and align with our business goals. Also, it is responsible for overseeing new technology and development
+programmes of the business. This responsibility is delegated to the Board Sustainability and Technical Committee.
+Board Committees
+The Board Committees do not assume the functions of Management, which remain the responsibility of the Group Managing
+Director and Executive Management. Members of Senior Management are invited to attend meetings of Board Committees as
+required, while the Committee Chairmen hold further meetings with certain members of Executive Management to better
+review areas of concern. The reports of the Committees are presented at Board meetings. As part of the review of the
+effectiveness of its Committees, the Board considered the qualifications and experience of members and is satisfied that all
+Committee members bring a wide range of knowledge and skill and will effectively discharge their duties. The Company
+Secretary is the Secretary to each Committee.
+Results for The Year
+• Group revenue increased by 20% to ₦4.307 Trillion (2024: ₦3.581 Trillion).
+• Company revenue increased by 35% to ₦2.957 Trillion (2024: ₦2.193 Trillion)
+• Group net profit increased by 102% to ₦1.015 Trillion (2024: ₦503 Billion).
+• Company net profit decreased by 31% to ₦709 Billion (2024: ₦1.027 Trillion).
+• Group earnings per share increased by 101% to ₦59.86 (2024: ₦29.74).
+• Company earnings per share decreased by 31% to ₦42.31 (2024: ₦61.32).
+Dividends
+The Directors pursue a dividend policy that reflects the Company’s earnings and cash flow, while maintaining appropriate
+
+(DANGCEM 2025, p.42) DANGCEM 2025 audited financial statements, page 42:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+[...]
+clean-up obligation. Recoveries of reimbursements are recorded as assets when virtually certain.
+The Group has an obligation to restore quarry sites due to the mining activities in those areas. The provision for the site
+restoration is determined based on the disturbed areas and is measured at the present value of the expected future cash
+flows that will be required to perform the site restoration. The estimated future costs for known restoration requirements are
+determined on a site-by-site basis. The cash flows are discounted at a pre-tax rate that reflects the current market
+assessments of the time value of money and the risk specific to the site restoration liability. The unwinding of the discount is
+expensed as incurred and recognised in the statement of profit or loss as a finance cost. The estimated future costs of
+decommissioning are reviewed annually and adjusted as appropriate. Changes in the estimated future costs, timing of future
+cash flows, or in the discount rate applied, are accounted for in the profit or loss at each statement of financial position date.
+2.30 | Contingencies
+Contingent liabilities are not recognised in the consolidated and separate statements of financial position but are disclosed
+unless the possibility of any outflow in settlement is remote. A contingent asset is not recognised in the consolidated
+statement of financial position but disclosed when an inflow of economic benefits is probable.
+2.31 | Earnings per share
+The Group presents basic and diluted earnings per share (EPS) data for its ordinary shares. Basic EPS is calculated by
+dividing the profit or loss attributable to ordinary shareholders of the Company by the weighted average number of shares
+outstanding during the period. The weighted average number of ordinary shares outstanding during the period and for all
+periods presented is adjusted for the issue of bonus shares as | if the bonus shares were outstanding at the beginning of
+earliest period presented.
+
+[calculate {""expression"": ""(45.00 - 30.00) / 30.00 * 100""}]
+50.0"
+110,"Whose profit before tax grew faster from 2024 to 2025, Dangote Cement or Stanbic IBTC? Give both growth rates.",calculation,"Dangote Cement: N732,537m to N1,532,660m, about +109.2%; Stanbic IBTC: N303,796m to N551,757m, about +81.6%. Dangote grew faster (Group)","Dangote Cement grew faster. Its Group profit before tax rose 109.23% from ₦732,537 million in 2024 to ₦1,532,660 million in 2025 (DANGCEM 2025, p.54 and p.55). Stanbic IBTC's Group profit before tax rose 81.62%, from ₦303,796 million to ₦551,757 million (STANBIC 2025, p.3).","Dangote Cement grew faster. Its Group profit before tax rose 109.23% from ₦732,537 million in 2024 to ₦1,532,660 million in 2025 (DANGCEM 2025, p.54 and p.55). Stanbic IBTC's Group profit before tax rose 81.62%, from ₦303,796 million to ₦551,757 million (STANBIC 2025, p.3).",search_reports;search_reports;calculate;calculate,"[{""tool"": ""search_reports"", ""args"": {""query"": ""profit before tax Group"", ""company"": ""DANGCEM"", ""year"": 2025}, ""result"": ""(DANGCEM 2025, p.55) DANGCEM 2025 audited financial statements, page 55:\nDANGOTE CEMENT PLC\nNOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS\nFOR THE YEAR ENDED 31 DECEMBER 2025\n14. | Income""}, {""tool"": ""search_reports"", ""args"": {""query"": ""profit before tax Group"", ""company"": ""STANBIC"", ""year"": 2025}, ""result"": ""(STANBIC 2025, p.191) STANBIC 2025 audited financial statements, page 191:\nSTANBIC IBTC HOLDINGS PLC\nFive year financial summary\nGroup | Group | Group | Group | Group | Company | Company | Company | C""}, {""tool"": ""calculate"", ""args"": {""expression"": ""(1532660 - 732537) / 732537 * 100""}, ""result"": ""109.2263""}, {""tool"": ""calculate"", ""args"": {""expression"": ""(551757 - 303796) / 303796 * 100""}, ""result"": ""81.6209""}]",5,0,DANGCEM 2025 26;DANGCEM 2025 50;DANGCEM 2025 54;DANGCEM 2025 55;DANGCEM 2025 92;STANBIC 2025 150;STANBIC 2025 188;STANBIC 2025 191;STANBIC 2025 3,35857,457,0.00381,5.4,"[search_reports {""query"": ""profit before tax Group"", ""company"": ""DANGCEM"", ""year"": 2025}]
+(DANGCEM 2025, p.55) DANGCEM 2025 audited financial statements, page 55:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+14. | Income taxes (continued)
+The income tax expense for the year can be reconciled to the profit before tax as follows:
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Profit before tax | 1,532,660 | 732,537 | 1,072,817 | 1,176,327
+Income tax expense calculated at 30% (2024: 30%) | (459,798) | (219,761) | (321,845) | (352,898)
+Education Tax | (34,776) | (19,949) | (26,196) | (16,424)
+Effect of tax holiday and income that is exempt from taxation | 101,508 | 49,080 | 50,115 | 29,698
+Effect of expenses that are not deductible in determining taxable profit | (5,121) | (4,343) | (4,898) | (765)
+Effect of previously unrecognised temporary difference now recognised as
+deferred tax assets. | 154 | 2,306 | - | -
+Effect of previously recognised temporary difference now derecognised as
+deferred tax assets. | (6,522) | (1,736) | - | -
+Effect of exchange (losses)/gains on net investment | 471 | 27,946 | (42,423) | 190,714
+Effect of prior year over/(under) provision | (4,506) | 453 | (2,407) | (1,905)
+Effect of Investment allowance | - | 4,687 | - | -
+Effect of income taxed at different rates | (927) | 3,115 | (927) | 3,115
+Effect of change in tax rate | (9,564) | - | (9,564) | -
+Effect of unused tax losses not recognised as deferred tax assets | (89,919) | (67,630) | - | -
+Effect of different tax rates of subsidiaries operating in other jurisdictions | (481) | 2,106 | - | -
+Others | (8,258) | (5,564) | (5,830) | (645)
+Income tax expense recognised in profit or loss | (517,739) | (229,290) | (363,975) | (149,110)
+The income tax rate of 30% was used for the company income tax computation as established by the tax legislation of Nigeria effective in
+
+(DANGCEM 2025, p.54) DANGCEM 2025 audited financial statements, page 54:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+12 | Profit before tax
+Profit before tax includes the following charges/(credits):
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Depreciation of property, plant and equipment and right-of-use
+asset | 214,123 | 227,816 | 103,782 | 64,578
+Amortisation of intangible assets | 903 | 1,143 | 28 | 58
+Auditors' remuneration | 1,827 | 1,694 | 605 | 535
+Employee benefits expenses | 272,210 | 244,528 | 123,053 | 101,355
+Gain on disposal of property, plant and equipment | 627 | 13,031 | 627 | 13,031
+Lease rental expenses | 5,088 | 4,303 | 1,450 | 660
+Directors emoluments | 4,577 | 4,235 | 4,556 | 4,204
+Write off & impairment of property, plant, equipment and
+intangible assets | 831 | 1,015 | 84 | 2
+Foreign exchange (gain)/loss | (27,798) | 249,322 | 146,279 | (430,126)
+Management service fee | 13,998 | 9,331 | 13,998 | 9,331
+Royalty | 10,243 | 5,885 | 6,152 | 3,312
+Impairment of financial assets | 4,724 | 726 | 10,605 | 387
+13 | Earnings per share
+The earnings and weighted average number of ordinary shares used in the calculation of basic and diluted earnings per share
+are as follows:
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Profit for the year attributable to owners of the Company | 1,002,847 | 498,192 | 708,842 | 1,027,217
+Year ended | Year ended | Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+Units | Units | Units | Units
+(million) | (million) | (million) | (million)
+Weighted average number of ordinary shares for the purposes of
+basic and diluted earnings per share | 16,752 | 16,752 | 16,752 | 16,752
+Basic & diluted earnings per share (Naira) | 59.86 | 29.74 | 42.31 | 61.32
+14. | Income taxes
+
+(DANGCEM 2025, p.26) DANGCEM 2025 audited financial statements, page 26:
+DANGOTE CEMENT PLC
+CONSOLIDATED AND SEPARATE STATEMENTS OF CASH FLOWS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+Notes | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Cash flows from operating activities
+Profit before tax | 1,532,660 | 732,537 | 1,072,817 | 1,176,327
+Adjustments for:
+15, 16
+Depreciation & amortisation | & 17 | 215,026 | 228,959 | 103,810 | 64,636
+Write off & impairment of property, plant, equipment and intangible
+assets | 12 | 831 | 1,015 | 84 | 2
+Interest expenses | 10.2 | 346,196 | 448,081 | 333,243 | 376,479
+Interest & dividend income | 10.1 | (82,144) | (168,572) | (283,342) | (345,560)
+Net exchange loss/(gain) on borrowings and non-operating assets | (13,464) | 85,125 | 146,459 | (552,019)
+Gain on net monetary position | 35 | (6,452) | (109,404) | - | -
+Share of income from associate | 18.3 | (2,493) | (2,818) | - | -
+Deferred revenue | 27.1 | (41) | (142) | 10 | -
+Provisions | 25,496 | 9,392 | 19,917 | 6,630
+Provision for employee benefits obligations | 4,510 | 4,409 | 4,295 | 4,308
+Gain on disposal of property, plant and equipment & right-of-use assets | 11 | (627) | (13,031) | (627) | (13,031)
+2,019,498 | 1,215,551 | 1,396,666 | 717,772
+Changes in:
+Inventories | 32.2.1 | (88,406) | (275,135) | (47,489) | (134,489)
+Trade and other receivables | 32.2.2 | (109,043) | (46,762) | (98,012) | (7,396)
+Trade and other payables | 32.2.3 | (57,585) | 372,322 | (16,674) | 199,787
+Prepayments and other current assets | 32.2.4 | 1,460 | (231,094) | 333,209 | 55,540
+Other current liabilities | 32.2.5 | 87,794 | (46,865) | 91,749 | (64,380)
+Lease receivables | 16,628 | 7,625 | 16,628 | 7,625
+1,870,346 | 995,642 | 1,676,077 | 774,459
+Income tax paid | 14.3.1 | (159,584) | (174,458) | (90,268) | (124,088)
+Net cash generated from operating activities | 1,710,762 | 821,184 | 1,585,809 | 650,371
+Cash flows from investing activities
+
+(DANGCEM 2025, p.50) DANGCEM 2025 audited financial statements, page 50:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+6 | Segment information (continued)
+6.3 | Eliminations and Adjustments
+Elimination and Adjustments relate to the following:
+• Profit/(loss) after tax of ₦199.2 billion (2024: ₦606.9 billion) is due to elimination of interest on inter-company loan, trading activities and
+exchange differences on net investment reclassified to other comprehensive income.
+[...]
+bears its administrative costs and there are no allocations from central administration. This is the measure reported to the Chief Operating
+Decision Maker for the purposes of resource allocation and assessment of segment performance. Group financing (including finance
+income and finance costs) and income taxes are managed at an individual company level.
+A reconciliation of Earnings Before Interest, Tax, Depreciation and Amortisation (EBITDA) | is presented below:
+Group
+Year ended | Year ended
+31/12/2025 | 31/12/2024
+₦'million | ₦'million
+EBITDA | 1,981,134 | 1,382,016
+Depreciation and amortisation, write off and impairment | (215,857) | (229,974)
+Profit from operating activities | 1,765,277 | 1,152,042
+Finance income | 109,942 | 168,572
+Finance costs | (351,504) | (700,299)
+Gain on net monetary position | 6,452 | 109,404
+Share of profit from associate | 2,493 | 2,818
+Profit before tax | 1,532,660 | 732,537
+Income tax expense | (517,739) | (229,290)
+Profit after tax | 1,014,921 | 503,247
+2,025 | 2024
+₦'million | ₦'million
+Non current assets by country excluding deferred tax
+Nigeria | 3,755,893 | 3,956,268
+South Africa | 191,550 | 187,285
+Senegal | 275,203 | 265,422
+Zambia | 146,201 | 123,171
+Ethiopia | 254,904 | 337,297
+Tanzania | 506,173 | 540,668
+Congo | 261,841 | 257,673
+Cameroon | 145,787 | 141,065
+Ghana | 110,334 | 85,349
+Sierra Leone | 81,260 | 89,009
+Cote d'ivoire | 458,175 | 370,275
+Significant revenue by country (external customers)
+Nigeria | 2,850,734 | 2,099,162
+Ghana | 77,483 | 80,012
+South Africa | 223,543 | 222,523
+Ethiopia | 213,250 | 252,567
+Zambia | 135,705 | 115,900
+Tanzania | 304,257 | 259,702
+Senegal | 151,043 | 192,166
+Cameroon | 199,514 | 236,222
+Congo | 141,037 | 121,147
+Cote D'Ivoire | 10,138 | -
+Revenues are attributed to individual countries based on the geographical location of where the cement and clinker originated.
+49
+
+(DANGCEM 2025, p.92) DANGCEM 2025 audited financial statements, page 92:
+DANGOTE CEMENT PLC
+FIVE -YEAR FINANCIAL SUMMARY
+OTHER NATIONAL DISCLOSURE
+GROUP | 2025 | 2024 | 2023 | 2022 | 2021
+₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+BALANCE SHEET
+ASSETS/LIABILITIES
+[...]
+Turnover, Profit or Loss account
+Turnover | 4,306,704 | 3,580,550 | 2,208,090 | 1,618,323 | 1,383,637
+Profit before taxation | 1,532,660 | 732,537 | 553,104 | 524,002 | 538,366
+Taxation | (517,739) | (229,290) | (97,521) | (141,691) | (173,927)
+Profit after taxation | 1,014,921 | 503,247 | 455,583 | 382,311 | 364,439
+Per share data (Naira):
+Earnings - (Basic & diluted) | 59.86 | 29.74 | 26.472 | 22.274 | 21.235
+Net assets | 156.41 | 129.85 | 102.617 | 63.917 | 57.862
+Earnings per share are based on profit after taxation and the weighted average number of issued and fully paid ordinary shares at the
+end of each financial year.
+Net assets per share are based on net assets and the weighted average number of issued and fully paid ordinary shares at the end of each
+financial year.
+91
+
+[search_reports {""query"": ""profit before tax Group"", ""company"": ""STANBIC"", ""year"": 2025}]
+(STANBIC 2025, p.191) STANBIC 2025 audited financial statements, page 191:
+STANBIC IBTC HOLDINGS PLC
+Five year financial summary
+Group | Group | Group | Group | Group | Company | Company | Company | Company | Company
+31 Dec 2025 | 31 Dec 2024 | 31 Dec. 2023 | 31 Dec. 2022 | 31 Dec. 2021 | 31 Dec 2025 | 31 Dec 2024 | 31 Dec. 2023 | 31 Dec. 2022 31 Dec. 2021
+₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million
+STATEMENT OF FINANCIAL POSITION
+Assets
+[...]
+₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million | ₦’million
+STATEMENT OF PROFIT OR LOSS
+Net operating income | 895,724 | 646,844 | 355,166 | 240,113 | 171,145 | 122,549 | 62,996 | 57,589 | 57,041 | 37,025
+Operating expenses and provisions | (343,967) | (343,048) | (182,259) | (139,764) | (105,142) | (16,474) | (19,574) | (9,883) | (6,336) | (4,659)
+Profit before tax | 551,757 | 303,796 | 172,907 | 100,349 | 66,003 | 106,075 | 43,422 | 47,706 | 50,705 | 32,366
+Taxation | (170,961) | (78,485) | (32,290) | (19,535) | (9,037) | (135) | (84) | (60) | (10) | (8)
+Profit after taxation | 380,796 | 225,311 | 140,617 | 80,814 | 56,966 | 105,940 | 43,338 | 47,646 | 50,695 | 32,358
+Profit attributable to :
+Non-controlling interests | 4,266 | 3,705 | 3,035 | 2,691 | 2,588 | - | - | - | - | -
+Equity holders of the parent | 376,530 | 221,606 | 137,582 | 78,123 | 54,378 | 105,940 | 43,338 | 47,646 | 50,695 | 32,358
+Profit for the year | 380,796 | 225,311 | 140,617 | 80,814 | 56,966 | 105,940 | 43,338 | 47,646 | 50,695 | 32,358
+STATISTICAL INFORMATION
+Earnings per share (EPS) - basic | 2368k | 1394k | 1062k | 603k | 420k | 666k | 273k | 368k | 456k | 250k
+Earnings per share (EPS) - diluted | 2368k | 1394k | 1062k | 603k | 420k | 666k | 273k | 368k | 456k | 250k
+Annexure B
+
+(STANBIC 2025, p.3) STANBIC 2025 audited financial statements, page 3:
+STANBIC IBTC HOLDINGS PLC
+Directors' report
+for the year ended 31 December 2025
+[...]
+Highlights of the Group's and Company's operating results for the year under review are as follows:
+31-Dec-25 | 31-Dec-24 | 31-Dec-25 | 31-Dec-24
+Group | Group | Company | Company
+₦'million | ₦'million | ₦'million | ₦'million
+Gross earnings* | 1,136,869 | 823,309 | 122,673 | 63,006
+Profit before tax | 551,757 | 303,796 | 106,075 | 43,422
+Income tax | (170,961) | (78,485) | (135) | (84)
+Profit after tax | 380,796 | 225,311 | 105,940 | 43,338
+Non controlling interest | (4,266) | (3,705) | - | -
+Profit attributable to equity holders of the parent | 376,530 | 221,606 | 105,940 | 43,338
+Dividend Proposed/Paid (Final) | 63,607 | 38,871 | 63,607 | 38,871
+Dividend Paid (Interim) | 39,754 | 25,914 | 39,754 | 25,914
+Total Dividend | 103,362 | 64,785 | 103,362 | 64,785
+*Gross earnings include interest income, gross fees and commission, trading revenue, net insurance service result before
+reinsurance contracts held, and other income.
+i
+
+(STANBIC 2025, p.150) STANBIC 2025 audited financial statements, page 150:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+[...]
+ranges from 2% to 10% of profit before tax or commission income.
+Group | Company
+31-Dec-25 | 31-Dec-24 | 31-Dec-25 | 31-Dec-24
+Note | ₦ million | ₦ million | ₦ million | ₦ million
+Amounts due to related parties
+Deposits and current accounts | 23 | 138,278 | 144,741 | - | -
+Derivatives | 10.6 | 2,605 | 1,168 | - | -
+Trading liabilities | 9.2 | 10,592 | 6,146 | - | -
+Debt securities issued | 25 | 104,416 | 112,697 | - | -
+Other borrowings | 24 | 211,081 | 279,192 | - | -
+Other liabilities | 28 | 1,973 | 8,162 | 4,475 | 5,845
+468,945 | 552,106 | 4,475 | 5,845
+(e) | Deposits and current accounts: These represent demand deposits with related parties. Balances are
+denominated in NGN with no interest rates and are repayable on demand.
+Standard Bank of South Africa | 138,275 | 144,738 | - | -
+Standard Bank De Angola SA | 3 | 3 | - | -
+138,278 | 144,741 | - | -
+(f) | Derivatives: These represent fair value of currency swap and forward transactions with entities within the
+Standard Bank Group. Details per counterparty are as follows:
+Standard Bank of South Africa | 2,605 | 1,168 | - | -
+ICBC London PLC | - | - | - | -
+2,605 | 1,168 | - | -
+The contract terms include currency swaps and forward exchange of EUR/ USD, GBB/USD, and USD/ NGN.
+The contracts have a total notional principal of ₦7,201 million (Dec 2024: ₦38,730 million). Maturity dates of
+the contracts ranges from one month to twelve months.
+Page 111
+
+(STANBIC 2025, p.150) STANBIC 2025 audited financial statements, page 150:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+38 | Related party transactions (continued)
+(b) | Current account balances (Group): These represent trade related balances held with SBSA and are
+particularly used for letters of credit and other foreign trade transactions. The balances are repayable on
+demand and usually non interest bearing.
+Current account balances (Company): This relate to demand deposit held with Stanbic IBTC Bank Limited.
+The deposit is non interest bearing and the terms are based"
+111,Did Dangote Cement's revenue grow faster than its profit for the year from 2024 to 2025?,calculation,"No: revenue grew about +20.3% (N3,580,550m to N4,306,704m) while profit for the year grew about +101.7% (Group)","Profit grew faster than revenue. Group revenue rose 20.28%, from ₦3,580,550 million to ₦4,306,704 million, while Group profit for the year rose 101.67%, from ₦503,247 million to ₦1,014,921 million (DANGCEM 2025, p.21).","Profit grew faster than revenue. Group revenue rose 20.28%, from ₦3,580,550 million to ₦4,306,704 million, while Group profit for the year rose 101.67%, from ₦503,247 million to ₦1,014,921 million (DANGCEM 2025, p.21).",search_reports;calculate;calculate,"[{""tool"": ""search_reports"", ""args"": {""query"": ""revenue profit for the year"", ""company"": ""DANGCEM"", ""year"": 2025}, ""result"": ""(DANGCEM 2025, p.89) DANGCEM 2025 audited financial statements, page 89:\nDANGOTE CEMENT PLC\nNOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS\nFOR THE YEAR ENDED 31 DECEMBER 2025\n35 | IAS 29 ""}, {""tool"": ""calculate"", ""args"": {""expression"": ""(4306704 - 3580550) / 3580550 * 100""}, ""result"": ""20.2805""}, {""tool"": ""calculate"", ""args"": {""expression"": ""(1014921 - 503247) / 503247 * 100""}, ""result"": ""101.6745""}]",4,0,DANGCEM 2025 21;DANGCEM 2025 4;DANGCEM 2025 49;DANGCEM 2025 65;DANGCEM 2025 89,17449,371,0.00193,3.7,"[search_reports {""query"": ""revenue profit for the year"", ""company"": ""DANGCEM"", ""year"": 2025}]
+(DANGCEM 2025, p.89) DANGCEM 2025 audited financial statements, page 89:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+35 | IAS 29 Financial Reporting in Hyperinflationary Economies (continued)
+The application of IAS 29 resulted in uplift for net asset value to ₦47.9 billion (2024: ₦52.0 billion) for Dangote Cement (Sierra Leone)
+Limited. Profit for the year was uplifted with ₦3.6 billion (2024: ₦18.8 billion). The results, net assets and cash flows were translated at the
+closing rates on 31 December 2025 from the local currencies to Naira as shown in Note 10.2.
+The table below shows the 2025 historical and inflation adjusted numbers for the entities.
+Dangote Cement (Sierra Dangote Cement (Sierra
+Leone) Limited | Leone) Limited
+Inflation | Inflation
+Historical | Historical
+adjusted | adjusted
+31/12/2025 31/12/2025 | 31/12/2024 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Information in respect of the profit and loss
+Revenue | - | - | 1,149 | 1,034
+Profit from operating activities | (5,738) | (2,132) | (7,555) | (2,370)
+Gain on monetary assets | 6,452 | - | 21,859 | -
+Profit before tax | 132 | (2,739) | 4,115 | (12,213)
+Profit for the year | 858 | (2,739) | 6,535 | (12,244)
+Information in respect of the financial position of the subsidiaries
+Total non-current assets | 81,260 | 17,464 | 89,009 | 19,986
+Total current assets | 3,373 | 3,348 | 4,228 | 3,989
+Total assets | 84,633 | 20,812 | 93,237 | 23,975
+Total current liabilities | 147,902 | 2,006 | 158,004 | 2,106
+Total non-current liabilities | 26,116 | 156,041 | 28,623 | 167,264
+Total equity | (89,385) | (137,235) | (93,390) | (145,395)
+36 | Contingent liabilities
+The Group and Company are engaged in law suits that have arisen in the normal course of business. The contingent liabilities in respect of
+pending litigation and other claims amounted to ₦457.4 billion and ₦76.9 billion for the Group and Company respectively (2024: ₦308.2
+
+(DANGCEM 2025, p.49) DANGCEM 2025 audited financial statements, page 49:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+6 | Segment information (continued)
+6.2 Segment revenue and results
+The following is an analysis of the Group's revenue, results, assets and liabilities by reportable segment. Performance is measured based
+on segment sales revenue, earnings before interest, tax, depreciation and amortisation (EBITDA) and profit from operating activities, as
+included in the internal management reports that are reviewed by the Executive Management Committee. Segment revenue and
+operating profit are used to measure performance as management believes that such information is the most relevant in evaluating results
+of certain segments relative to other entities that operate within the industry.
+Profit is measured from the sales of cement and clinker excluding cost of sales, Selling, Distribution and administrative expense together
+with other operating income and expenses directly attributable to the segment
+For the year ended 31 December 2025
+Central
+Nigeria | Pan Africa | Administra- | Eliminations | Total
+Segment Results | tive costs
+₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+Revenue | 2,956,515 | 1,455,970 | - | (105,781) | 4,306,704
+EBITDA* | 1,763,535 | 294,080 | (82,838) | 6,357 | 1,981,134
+Depreciation, amortisation, write off and Impairment | 116,039 | 100,697 | - | (879) | 215,857
+Other income | 24,688 | 17,643 | - | (80) | 42,251
+Profit from operating activities | 1,647,496 | 193,383 | (82,838) | 7,236 | 1,765,277
+Finance income | 150,450 | 209,358 | - | (249,866) | 109,942
+Finance costs | 341,033 | 51,417 | - | (40,946) | 351,504
+Gain on net monetary assets | - | 6,452 | - | - | 6,452
+Income tax expense | 465,877 | 51,862 | - | - | 517,739
+Profit/(loss) after tax | 991,036 | 305,914 | (82,838) | (199,191) | 1,014,921
+Segment Assets & Liabilities
+Non-current assets | 3,480,978 | 2,469,286 | - | (1,881,494) | 4,068,770
+
+(DANGCEM 2025, p.21) DANGCEM 2025 audited financial statements, page 21:
+DANGOTE CEMENT PLC
+CONSOLIDATED AND SEPARATE STATEMENTS OF PROFIT OR LOSS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+Notes | 31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Revenue | 5 | 4,306,704 | 3,580,550 | 2,956,515 | 2,192,695
+Production cost of sales | 7 | (1,634,430) | (1,645,651) | (1,169,998) | (988,041)
+Gross profit | 2,672,274 | 1,934,899 | 1,786,517 | 1,204,654
+Administrative expenses | 8 | (261,761) | (220,537) | (131,682) | (93,385)
+Selling and distribution expenses | 9 | (682,763) | (618,664) | (396,099) | (360,987)
+Other income | 11 | 42,251 | 57,070 | 25,693 | 29,627
+Impairment of financial assets | 30.6.1 | (4,724) | (726) | (10,605) | (387)
+Profit from operating activities | 1,765,277 | 1,152,042 | 1,273,824 | 779,522
+Finance income | 10.1 | 109,942 | 168,572 | 283,342 | 775,686
+Finance costs | 10.2 | (351,504) | (700,299) | (484,349) | (378,881)
+Gain on net monetary position | 35 | 6,452 | 109,404 | - | -
+Share of profit from associate | 18.3 | 2,493 | 2,818 | - | -
+Profit before tax | 1,532,660 | 732,537 | 1,072,817 | 1,176,327
+Income tax expense | 14.1 | (517,739) | (229,290) | (363,975) | (149,110)
+Profit for the year | 1,014,921 | 503,247 | 708,842 | 1,027,217
+Profit for the year attributable to:
+Owners of the Company | 1,002,847 | 498,192 | 708,842 | 1,027,217
+Non-controlling Interests | 12,074 | 5,055 | - | -
+1,014,921 | 503,247 | 708,842 | 1,027,217
+Earnings per share, basic and diluted (Naira) | 13 | 59.86 | 29.74 | 42.31 | 61.32
+The accompanying notes form an integral part of these consolidated and separate financial statements
+20
+
+(DANGCEM 2025, p.65) DANGCEM 2025 audited financial statements, page 65:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+[...]
+Dangote Cement South | Dangote Cement Senegal
+DCP Cement Limited
+Africa (Pty) Limited | S.A
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024 | 31/12/2025 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+Information in respect of the financial position of the subsidiaries
+Current assets | 87,810 | 87,041 | 236,811 | 121,370 | 154,086 | 164,707
+Non-current assets | 208,321 | 202,535 | 115,642 | 115,673 | 275,203 | 265,422
+Current liabilities | 120,924 | 129,486 | 68,470 | 51,817 | 81,615 | 76,151
+Non-current liabilities | 8,854 | 6,217 | 25,053 | 13,081 | 93,441 | 89,948
+Equity attributable to owners of the Company | 165,945 | 153,619 | 258,930 | 172,145 | 254,233 | 264,030
+Non-controlling interests | 408 | 254 | - | - | - | -
+Information in respect of the profit and loss and other comprehensive income
+Revenue | 223,543 | 222,523 | 206,787 | 176,991 | 151,043 | 192,166
+Expenses | (221,067) | (217,886) | (75,172) | (91,624) | (134,713) | (155,087)
+Tax expense | (422) | (1,237) | (44,830) | (25,331) | (7,115) | (9,548)
+Profit for the year | 2,054 | 3,400 | 86,785 | 60,036 | 9,215 | 27,531
+Profit attributable to owners of the Company | 1,315 | 2,176 | 78,106 | 54,032 | 8,293 | 27,528
+Profit attributable to the non-controlling interests | 739 | 1,224 | 8,679 | 6,004 | 922 | 3
+Profit for the year | 2,054 | 3,400 | 86,785 | 60,036 | 9,215 | 27,531
+Other comprehensive income for the year, net of tax | - | - | - | - | - | -
+Total comprehensive income for the year | 2,054 | 3,400 | 86,785 | 60,036 | 9,215 | 27,531
+Total comprehensive income attributable to owners
+of the Company | 1,315 | 2,176 | 78,106 | 54,032 | 8,293 | 27,528
+Total comprehensive income attributable to the non-
+controlling interests | 739 | 1,224 | 8,679 | 6,004 | 922 | 3
+Total comprehensive income for the year | 2,054 | 3,400 | 86,785 | 60,036 | 9,215 | 27,531
+Information in respect of the cash flows of the
+Subsidiary | 27 | 27 | 27
+
+(DANGCEM 2025, p.4) DANGCEM 2025 audited financial statements, page 4:
+DANGOTE CEMENT PLC
+CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS FOR THE YEAR ENDED 31 DECEMBER 2025
+Directors’ Report continued
+6. The Board ensures that the technical and operational aspects of the business are conducted in line with global best
+practices. | It assesses the feasibility of proposed new projects and ensures that plant operations comply with local and
+international laws and align with our business goals. Also, it is responsible for overseeing new technology and development
+programmes of the business. This responsibility is delegated to the Board Sustainability and Technical Committee.
+Board Committees
+The Board Committees do not assume the functions of Management, which remain the responsibility of the Group Managing
+Director and Executive Management. Members of Senior Management are invited to attend meetings of Board Committees as
+required, while the Committee Chairmen hold further meetings with certain members of Executive Management to better
+review areas of concern. The reports of the Committees are presented at Board meetings. As part of the review of the
+effectiveness of its Committees, the Board considered the qualifications and experience of members and is satisfied that all
+Committee members bring a wide range of knowledge and skill and will effectively discharge their duties. The Company
+Secretary is the Secretary to each Committee.
+Results for The Year
+• Group revenue increased by 20% to ₦4.307 Trillion (2024: ₦3.581 Trillion).
+• Company revenue increased by 35% to ₦2.957 Trillion (2024: ₦2.193 Trillion)
+• Group net profit increased by 102% to ₦1.015 Trillion (2024: ₦503 Billion).
+• Company net profit decreased by 31% to ₦709 Billion (2024: ₦1.027 Trillion).
+• Group earnings per share increased by 101% to ₦59.86 (2024: ₦29.74).
+• Company earnings per share decreased by 31% to ₦42.31 (2024: ₦61.32).
+Dividends
+The Directors pursue a dividend policy that reflects the Company’s earnings and cash flow, while maintaining appropriate
+
+[calculate {""expression"": ""(4306704 - 3580550) / 3580550 * 100""}]
+20.2805
+
+[calculate {""expression"": ""(1014921 - 503247) / 503247 * 100""}]
+101.6745"
+112,What does the SARIMA model forecast for Stanbic IBTC's share price over the next 3 months?,forecast,"The forecast_price output for STANBIC, 3 months (the value is computed by the notebook)","SARIMA model forecast for STANBIC (based only on past monthly closing prices, not investment advice): the latest close was N166.90 on 17 July 2026, and the forecasts are N166.65 for August 2026, N168.08 for September 2026, and N168.82 for October 2026. The 95% intervals widen considerably, from N152.65–N180.64 in August to N126.65–N211.00 in October, and the model's test RMSE was N14.89 with R² of 0.70, so the forecast is quite uncertain.","SARIMA model forecast for STANBIC (based only on past monthly closing prices, not investment advice): the latest close was N166.90 on 17 July 2026, and the forecasts are N166.65 for August 2026, N168.08 for September 2026, and N168.82 for October 2026. The 95% intervals widen considerably, from N152.65–N180.64 in August to N126.65–N211.00 in October, and the model's test RMSE was N14.89 with R² of 0.70, so the forecast is quite uncertain.",forecast_price,"[{""tool"": ""forecast_price"", ""args"": {""ticker"": ""STANBIC"", ""months"": 3}, ""result"": ""SARIMA forecast of the monthly closing share price of STANBIC (naira).\nModel: order (1, 2, 0), seasonal order (0, 0, 0, 12); on its 10 test months RMSE = N14.89, R2 = 0.70.\nLatest closing price: N166.""}]",2,0,,1870,210,0.00029,2.2,"[forecast_price {""ticker"": ""STANBIC"", ""months"": 3}]
+SARIMA forecast of the monthly closing share price of STANBIC (naira).
+Model: order (1, 2, 0), seasonal order (0, 0, 0, 12); on its 10 test months RMSE = N14.89, R2 = 0.70.
+Latest closing price: N166.90 on 2026-07-17.
+2026-08: N166.65 (95% interval N152.65 to N180.64)
+2026-09: N168.08 (95% interval N141.73 to N194.42)
+2026-10: N168.82 (95% interval N126.65 to N211.00)
+A statistical forecast from past prices only; not investment advice."
+113,"Using the latest share price and its 2025 basic earnings per share, what is Dangote Cement's price-to-earnings ratio, and where does the SARIMA model see the price in 3 months?",forecast,"P/E = latest close / N59.86 (about 17.5 at N1,047); plus the 3-month forecast from forecast_price","Dangote Cement's P/E ratio is 17.49, using the latest close of N1,047.00 (17 July 2026) and Group 2025 basic EPS of N59.86 (DANGCEM 2025, p.54).
+
+The SARIMA model, fitted to past monthly closing prices only, forecasts about N970.78 in September 2026 (95% interval N628.51 to N1,313.04). The interval is wide, and this is not investment advice.","Dangote Cement's P/E ratio is 17.49, using the latest close of N1,047.00 (17 July 2026) and Group 2025 basic EPS of N59.86 (DANGCEM 2025, p.54).
+
+The SARIMA model, fitted to past monthly closing prices only, forecasts about N970.78 in September 2026 (95% interval N628.51 to N1,313.04). The interval is wide, and this is not investment advice.",forecast_price;search_reports;calculate,"[{""tool"": ""forecast_price"", ""args"": {""ticker"": ""DANGCEM"", ""months"": 3}, ""result"": ""SARIMA forecast of the monthly closing share price of DANGCEM (naira).\nModel: order (2, 2, 0), seasonal order (0, 2, 1, 12); on its 10 test months RMSE = N114.03, R2 = 0.68.\nLatest closing price: N1,0""}, {""tool"": ""search_reports"", ""args"": {""query"": ""basic earnings per share"", ""company"": ""DANGCEM"", ""year"": 2025}, ""result"": ""(DANGCEM 2025, p.42) DANGCEM 2025 audited financial statements, page 42:\nDANGOTE CEMENT PLC\nNOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS\nFOR THE YEAR ENDED 31 DECEMBER 2025\n[...]\nclean-""}, {""tool"": ""calculate"", ""args"": {""expression"": ""1047.00 / 59.86""}, ""result"": ""17.4908""}]",4,0,DANGCEM 2025 42;DANGCEM 2025 54;DANGCEM 2025 92;DANGCEM 2025 93,11007,349,0.00128,3.3,"[forecast_price {""ticker"": ""DANGCEM"", ""months"": 3}]
+SARIMA forecast of the monthly closing share price of DANGCEM (naira).
+Model: order (2, 2, 0), seasonal order (0, 2, 1, 12); on its 10 test months RMSE = N114.03, R2 = 0.68.
+Latest closing price: N1,047.00 on 2026-07-17.
+2026-08: N1,066.92 (95% interval N848.21 to N1,285.63)
+2026-09: N970.78 (95% interval N628.51 to N1,313.04)
+2026-10: N1,102.83 (95% interval N619.10 to N1,586.57)
+A statistical forecast from past prices only; not investment advice.
+
+[search_reports {""query"": ""basic earnings per share"", ""company"": ""DANGCEM"", ""year"": 2025}]
+(DANGCEM 2025, p.42) DANGCEM 2025 audited financial statements, page 42:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+[...]
+clean-up obligation. Recoveries of reimbursements are recorded as assets when virtually certain.
+The Group has an obligation to restore quarry sites due to the mining activities in those areas. The provision for the site
+restoration is determined based on the disturbed areas and is measured at the present value of the expected future cash
+flows that will be required to perform the site restoration. The estimated future costs for known restoration requirements are
+determined on a site-by-site basis. The cash flows are discounted at a pre-tax rate that reflects the current market
+assessments of the time value of money and the risk specific to the site restoration liability. The unwinding of the discount is
+expensed as incurred and recognised in the statement of profit or loss as a finance cost. The estimated future costs of
+decommissioning are reviewed annually and adjusted as appropriate. Changes in the estimated future costs, timing of future
+cash flows, or in the discount rate applied, are accounted for in the profit or loss at each statement of financial position date.
+2.30 | Contingencies
+Contingent liabilities are not recognised in the consolidated and separate statements of financial position but are disclosed
+unless the possibility of any outflow in settlement is remote. A contingent asset is not recognised in the consolidated
+statement of financial position but disclosed when an inflow of economic benefits is probable.
+2.31 | Earnings per share
+The Group presents basic and diluted earnings per share (EPS) data for its ordinary shares. Basic EPS is calculated by
+dividing the profit or loss attributable to ordinary shareholders of the Company by the weighted average number of shares
+outstanding during the period. The weighted average number of ordinary shares outstanding during the period and for all
+periods presented is adjusted for the issue of bonus shares as | if the bonus shares were outstanding at the beginning of
+earliest period presented.
+
+(DANGCEM 2025, p.54) DANGCEM 2025 audited financial statements, page 54:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+12 | Profit before tax
+Profit before tax includes the following charges/(credits):
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Depreciation of property, plant and equipment and right-of-use
+asset | 214,123 | 227,816 | 103,782 | 64,578
+Amortisation of intangible assets | 903 | 1,143 | 28 | 58
+Auditors' remuneration | 1,827 | 1,694 | 605 | 535
+Employee benefits expenses | 272,210 | 244,528 | 123,053 | 101,355
+Gain on disposal of property, plant and equipment | 627 | 13,031 | 627 | 13,031
+Lease rental expenses | 5,088 | 4,303 | 1,450 | 660
+Directors emoluments | 4,577 | 4,235 | 4,556 | 4,204
+Write off & impairment of property, plant, equipment and
+intangible assets | 831 | 1,015 | 84 | 2
+Foreign exchange (gain)/loss | (27,798) | 249,322 | 146,279 | (430,126)
+Management service fee | 13,998 | 9,331 | 13,998 | 9,331
+Royalty | 10,243 | 5,885 | 6,152 | 3,312
+Impairment of financial assets | 4,724 | 726 | 10,605 | 387
+13 | Earnings per share
+The earnings and weighted average number of ordinary shares used in the calculation of basic and diluted earnings per share
+are as follows:
+Group | Company
+Year ended | Year ended | Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Profit for the year attributable to owners of the Company | 1,002,847 | 498,192 | 708,842 | 1,027,217
+Year ended | Year ended | Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+Units | Units | Units | Units
+(million) | (million) | (million) | (million)
+Weighted average number of ordinary shares for the purposes of
+basic and diluted earnings per share | 16,752 | 16,752 | 16,752 | 16,752
+Basic & diluted earnings per share (Naira) | 59.86 | 29.74 | 42.31 | 61.32
+14. | Income taxes
+
+(DANGCEM 2025, p.54) DANGCEM 2025 audited financial statements, page 54:
+DANGOTE CEMENT PLC
+NOTES TO THE CONSOLIDATED AND SEPARATE FINANCIAL STATEMENTS
+FOR THE YEAR ENDED 31 DECEMBER 2025
+[...]
+(million) | (million) | (million) | (million)
+Weighted average number of ordinary shares for the purposes of
+basic and diluted earnings per share | 16,752 | 16,752 | 16,752 | 16,752
+Basic & diluted earnings per share (Naira) | 59.86 | 29.74 | 42.31 | 61.32
+14. | Income taxes
+14.1 | Income tax expense recognised in profit or loss
+Group | Company
+Year ended | Year ended
+31/12/2025 | 31/12/2024 | 31/12/2025 | 31/12/2024
+₦'million | ₦'million | ₦'million | ₦'million
+Current tax
+Current year | (342,727) | (190,838) | (252,295) | (136,971)
+Changes in estimates related to prior year | (4,506) | 453 | (2,407) | (1,905)
+(347,233) | (190,385) | (254,702) | (138,876)
+Deferred tax
+Origination and reversal of temporary differences | (160,942) | (38,905) | (99,709) | (10,234)
+Change in tax rate | (9,564) | - | (9,564) | -
+(170,506) | (38,905) | (109,273) | (10,234)
+Total income tax expense recognised in the current year | (517,739) | (229,290) | (363,975) | (149,110)
+53
+
+(DANGCEM 2025, p.93) DANGCEM 2025 audited financial statements, page 93:
+DANGOTE CEMENT PLC
+FIVE -YEAR FINANCIAL SUMMARY
+OTHER NATIONAL DISCLOSURE
+COMPANY | 2025 | 2024 | 2023 | 2022 | 2021
+₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+BALANCE SHEET
+ASSETS/( LIABILITIES)
+[...]
+Profit before taxation | 1,072,817 | 1,176,327 | 562,800 | 544,990 | 534,425
+Taxation | (363,975) | (149,110) | (72,477) | (142,133) | (153,325)
+Profit after taxation | 708,842 | 1,027,217 | 490,323 | 402,857 | 381,100
+Per share data (Naira):
+Earnings - (Basic & diluted) | 42.31 | 61.32 | 29.15 | 23.87 | 22.42
+Net assets | 139.32 | 127.01 | 95.31 | 88.36 | 85.97
+Earnings per share are based on profit after taxation and the weighted average number of issued and fully paid ordinary shares at
+the end of each financial year.
+Net assets per share are based on net assets and the weighted average number of issued and fully paid ordinary shares at the end of
+each financial year.
+92
+
+(DANGCEM 2025, p.92) DANGCEM 2025 audited financial statements, page 92:
+DANGOTE CEMENT PLC
+FIVE -YEAR FINANCIAL SUMMARY
+OTHER NATIONAL DISCLOSURE
+GROUP | 2025 | 2024 | 2023 | 2022 | 2021
+₦'million | ₦'million | ₦'million | ₦'million | ₦'million
+BALANCE SHEET
+ASSETS/LIABILITIES
+[...]
+Turnover, Profit or Loss account
+Turnover | 4,306,704 | 3,580,550 | 2,208,090 | 1,618,323 | 1,383,637
+Profit before taxation | 1,532,660 | 732,537 | 553,104 | 524,002 | 538,366
+Taxation | (517,739) | (229,290) | (97,521) | (141,691) | (173,927)
+Profit after taxation | 1,014,921 | 503,247 | 455,583 | 382,311 | 364,439
+Per share data (Naira):
+Earnings - (Basic & diluted) | 59.86 | 29.74 | 26.472 | 22.274 | 21.235
+Net assets | 156.41 | 129.85 | 102.617 | 63.917 | 57.862
+Earnings per share are based on profit after taxation and the weighted average number of issued and fully paid ordinary shares at the
+end of each financial year.
+Net assets per share are based on net assets and the weighted average number of issued and fully paid ordinary shares at the end of each
+financial year.
+91
+
+[calculate {""expression"": ""1047.00 / 59.86""}]
+17.4908"
+114,What dividend yield does Stanbic IBTC's recommended 2025 final dividend give at the latest share price?,forecast,400 kobo = N4.00; N4.00 / latest close (N166.90) = about 2.4%,"Stanbic IBTC's recommended 2025 final dividend of N4.00 per share (400 kobo) (STANBIC 2025, p.108) gives a dividend yield of about 2.40% at the latest closing price of N166.90 on 2026-07-17. That is 4 / 166.90 × 100 = 2.3966, rounded to 2 decimal places. The price is from the price data, not the annual report.","Stanbic IBTC's recommended 2025 final dividend of N4.00 per share (400 kobo) (STANBIC 2025, p.108) gives a dividend yield of about 2.40% at the latest closing price of N166.90 on 2026-07-17. That is 4 / 166.90 × 100 = 2.3966, rounded to 2 decimal places. The price is from the price data, not the annual report.",search_reports;forecast_price;calculate,"[{""tool"": ""search_reports"", ""args"": {""query"": ""recommended final dividend per share"", ""company"": ""STANBIC"", ""year"": 2025}, ""result"": ""(STANBIC 2025, p.108) STANBIC 2025 audited financial statements, page 108:\nSTANBIC IBTC HOLDINGS PLC\nNotes to the consolidated and separate financial statements\nfor the year ended 31 December 2025\n21.""}, {""tool"": ""forecast_price"", ""args"": {""ticker"": ""STANBIC"", ""months"": 3}, ""result"": ""SARIMA forecast of the monthly closing share price of STANBIC (naira).\nModel: order (1, 2, 0), seasonal order (0, 0, 0, 12); on its 10 test months RMSE = N14.89, R2 = 0.70.\nLatest closing price: N166.""}, {""tool"": ""calculate"", ""args"": {""expression"": ""4 / 166.90 * 100""}, ""result"": ""2.3966""}]",5,1,STANBIC 2025 107;STANBIC 2025 108;STANBIC 2025 19;STANBIC 2025 3;STANBIC 2025 9,21463,448,0.00237,5.4,"[search_reports {""query"": ""recommended final dividend per share"", ""company"": ""STANBIC"", ""year"": 2025}]
+(STANBIC 2025, p.108) STANBIC 2025 audited financial statements, page 108:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+21.3 | Reserves (continued)
+c) Statutory credit risk reserve
+When credit impairment on loans and advances as accounted for under IFRS using the expected loss model
+differ from the Prudential Guidelines set by the Central Bank of Nigeria the following adjustment is required.
+(i) If the Prudential Provision is greater than IFRS impairment allowance; transfer the difference from the general
+reserve to a non-distributable regulatory reserve (statutory credit reserve).
+(ii) If the Prudential Provision is less than IFRS impairment allowance; the excess charges resulting should be
+transferred from the regulatory reserve account to the general reserve to the extent of the non-distributable
+reserve previously recognized.
+Analysis of the statutory credit risk reserve is disclosed under note 6.1.
+d) Share based payment reserve
+This represents obligations under the equity settled portion of Standard Bank South Africa's Group's share
+incentive scheme which enables key management personnel and senior employees | to benefit from the
+performance of Stanbic IBTC Holdings Plc and its subsidiaries. This is not settled from Stanbic IBTC Holdings
+shares.
+e) Retained earnings
+This represents the cumulative undistributed profits of the company to date, which have not been reclassified to
+the other reserves.
+22 | Dividend
+The Directors recommended the approval of a final dividend of 400 kobo per share (31 December 2024: 300
+kobo per share) for the | year ended 31 December 2025. Withholding tax would be deducted at the time of
+payment.
+23 | Deposit and current accounts
+Group | Company
+31 Dec. 2025 | 31 Dec. 2024 | 31 Dec. 2025 | 31 Dec. 2024
+₦ million | ₦ million | ₦ million | ₦ million
+Deposits from banks | 409,672 | 263,794 | - | -
+Other deposits from banks | 409,672 | 263,794 | -
+Deposits from customers | 4,371,784 | 3,009,862 | - | -
+
+(STANBIC 2025, p.3) STANBIC 2025 audited financial statements, page 3:
+STANBIC IBTC HOLDINGS PLC
+Directors' report
+for the year ended 31 December 2025
+The Directors present their annual report on the affairs of Stanbic IBTC Holdings PLC (“the Company”) and its subsidiaries
+(together “the Group”), together with the consolidated and separate financial statements and auditor's report for the year ended
+31 December 2025.
+a. Legal form
+The Company was incorporated in Nigeria under the Companies & Allied Matters Act (CAMA) as a public limited liability
+Company on 14 March 2012. The Company’s shares were listed on 23 November 2012 on the floor of The Nigerian Exchange
+Group (NGX).
+b. Principal activity and business review
+The principal activity of the Company is to carry on business as a financial holding Company, to invest and hold controlling
+shares, in as well as manage equity in its subsidiary companies.
+The Company has ten direct subsidiaries, namely: Stanbic IBTC Bank Limited, Stanbic IBTC Pension Managers Limited,
+Stanbic IBTC Asset Management Limited, Stanbic IBTC Capital Limited, Stanbic IBTC Insurance Limited, Stanbic IBTC
+Stockbrokers Limited, Stanbic IBTC Ventures Limited, Stanbic IBTC Insurance Brokers Limited, Stanbic IBTC Trustees Limited,
+Zest Payments Limited and one indirect subsidiary, namely: Stanbic IBTC Nominees Limited.
+The Company prepares consolidated financial statements, which includes separate financial statements of the Company.
+c. Operating results and dividends
+The Group's gross earnings increased by 38.09%, profit before tax increased by 81.62% and profit after tax increased by
+69.01% for the year ended 31 December 2025. The directors' recommend the approval of a final dividend of 400 kobo per share
+(31 December 2024: 300 kobo per share) for the year ended 31 December 2025.
+Highlights of the Group's and Company's operating results for the year under review are as follows:
+31-Dec-25 | 31-Dec-24 | 31-Dec-25 | 31-Dec-24
+Group | Group | Company | Company
+₦'million | ₦'million | ₦'million | ₦'million
+
+(STANBIC 2025, p.107) STANBIC 2025 audited financial statements, page 107:
+STANBIC IBTC HOLDINGS PLC
+Notes to the consolidated and separate financial statements
+for the year ended 31 December 2025
+Group | Company
+31 Dec. 2025 | 31 Dec. 2024 | 31 Dec. 2025 | 31 Dec. 2024
+₦ million | ₦ million | ₦ million | ₦ million
+21 | Share capital and reserves
+21.1 | Issued and fully paid-up
+15,901,769,246 Ordinary shares of 50k each
+(December 2024: 12,956,997,163 Ordinary shares of 50k each) | 7,951 | 6,479 | 7,951 | 6,479
+Ordinary share premium | 247,055 | 102,780 | 247,055 | 102,780
+Analysis of increase in share capital is contained below.
+All issued shares are fully paid up.
+Number of | Value of | Ordinary
+ordinary | ordinary | share
+Reconciliation of shares issued | shares | shares | premium
+million | ₦'million | ₦'million
+Balance as at 1 January 2025 | 12,957 | 6,479 | 102,780
+Right shares issued in terms of the increase in share capital 2025* | 2,945 | 1,472 | 147,239
+Cost of issuance | - | - | (2,964)
+Net right proceed | 2,945 | 1,472 | 144,275
+Balance as at 31 December 2025 | 15,902 | 7,951 | 247,055
+*The right issue was issued at five for every twenty-two shares.
+*The right issue was issued at ₦50.50 per share. 50k (i.e nominal value of the shares) was applied to share capital while ₦50.00 was applied to
+`
+share premium less cost of issuance.
+Group | Company
+31 Dec. 2025 | 31 Dec. 2024 | 31 Dec. 2025 31 Dec. 2024
+₦ million | ₦ million | ₦ million | ₦ million
+21.2 | Dividend Payment
+2023 Final Dividend
+Cash dividend | - | 28,505 | - | 28,505
+Minority Interest | - | 1,803 | - | -
+2024 Interim Dividend
+Cash dividend | - | 25,914 | - | 25,914
+Minority Interest | - | 533 | -
+2024 Final Dividend
+Scrip dividend | - | - | -
+Cash dividend | 38,871 | - | 38,871 | -
+Minority Interest | 1,302 | - | - | -
+2025 Interim Dividend
+Scrip dividend | - | - | - | -
+Cash dividend | 39,754 | - | 39,754 | -
+Minority Interest | 1,303 | - | - | -
+Total dividend paid | 81,230 | 56,755 | 78,625 | 54,419
+21.3 Reserves
+a) Other regulatory reserves
+
+(STANBIC 2025, p.9) STANBIC 2025 audited financial statements, page 9:
+STANBIC IBTC HOLDINGS PLC
+Corporate governance report
+for the year ended 31 December 2025
+[...]
+corporate actions that are by legislation or the Company’s articles of association specifically reserved for shareholders. Their role is extended to
+holding the board accountable and responsible for efficient and effective corporate governance.
+Developments during the year ended 31 December 2025
+During the year under review, the following developments in the Company’s corporate governance practices occurred:
+- | The Company held its 13th Annual General Meeting on Thursday 15 May 2025 at which shareholders approved the 2024 Audited Financial
+Statements as well as other resolutions tabled before the meeting.
+- | At the same meeting, shareholders approved a final dividend of 300 kobo per ordinay share of N0.50 kobo each payable to shareholders
+whose names appeared in the Register of Members as at 11 April 2025.
+- | Following the approval of additional equity capital raise and debt issuance programmes of N140 billion and N400 billion respectively, the
+Company commenced its Right Issue Programme on 15 January 2025, and closed same in February 2025. The right issue was offered at a
+discounted rate of N50.50 per share, based on the allocation of five new Ordinary Shares for every twenty-two Ordinary Shares held as of 29
+October 2024
+- | The Company filed its annual corporate governance report to the Financial Reporting Council (FRC) in compliance with the Nigerian Code of
+Corporate Governance 2018.
+- | The Company made significant progress in the execution of its Sustainability Strategy.
+- | The Board also recorded significant progress in complying with the Central Bank of Nigeria Corporate Governance Guidelines for Financial
+Holding Companies in Nigeria.
+- | Following the receipt of all required regulatory approvals, Mr Chuma Nwokocha's appointment as the substantive Group Chief Executive
+effective on 02 October 2025.
+- | Following the directive from the National Insurance Commission (NAICOM) under the new Nigeria Insurance Industry Reform Act (NIIRA)
+
+(STANBIC 2025, p.19) STANBIC 2025 audited financial statements, page 19:
+STANBIC IBTC HOLDINGS PLC
+Corporate governance report (continued)
+for the year ended 31 December 2025
+Clawback
+Clawback provisions will apply to identified Material Risk Takers with effect from 01 March 2020.
+The Clawback Policy and principles are set out as follows:
+Principles for identifying Material Risk Takers:
+Total remuneration packages for employees comprises the following:
+The Chief Executives and Executive Directors of Stanbic IBTC Holdings and all its subsidiaries.
+Clawback provisions for Material Risk Takers are listed below:
+1. Clawback provisions apply to the variable remuneration awarded to identified Material Risk Takers. These include cash awards. deferred
+awards. share incentive awards and long-term incentives and related notional dividend and interest payments.
+2. Where there is reasonable evidence that a trigger event occurred prior to the payment/vesting date. but was only discovered within a period
+of three years after the payment/ vesting date (the clawback period), the REMCO may exercise its discretion to require a participant | to repay
+the clawback amount (or a portion thereof).
+3. The clawback amount is (generally speaking) (i) an amount equal to the cash delivered at the point of payment or vesting; or in the case of an
+award delivered in shares or other instruments. the amount used to acquire the Standard Bank Group shares or other instrument (or the cash
+equivalent) at the point of vesting and (ii) the value of any notional dividend and/or Notional interest payments, less any employees' tax
+deducted by the Company.
+The trigger events are as follows:
+●The discovery of a negative misstatement resulting in an adjustment to the audited accounts of any Group Company in respect of a period for
+which the performance conditions applicable to an award were assessed; and/or
+● The discovery of the events that occurred prior to award or vesting that have led to the censure of a Group Company by a regulatory authority
+
+[forecast_price {""ticker"": ""STANBIC"", ""months"": 3}]
+SARIMA forecast of the monthly closing share price of STANBIC (naira).
+Model: order (1, 2, 0), seasonal order (0, 0, 0, 12); on its 10 test months RMSE = N14.89, R2 = 0.70.
+Latest closing price: N166.90 on 2026-07-17.
+2026-08: N166.65 (95% interval N152.65 to N180.64)
+2026-09: N168.08 (95% interval N141.73 to N194.42)
+2026-10: N168.82 (95% interval N126.65 to N211.00)
+A statistical forecast from past prices only; not investment advice.
+
+[calculate {""expression"": ""4 / 166.90 * 100""}]
+2.3966"
+115,"Zenith Bank's profit before tax fell in 2025. By how much, and what does the SARIMA model forecast for its share price over the next 3 months?",forecast,"PBT fell about 4.8% (N1,326,851m to N1,263,370m, Group); plus the 3-month forecast from forecast_price","Zenith Bank's group profit before tax fell by N63,481 million, or 4.78%, from N1,326,851 million in 2024 to N1,263,370 million in 2025 (ZENITHBANK 2025, p.4).
+
+The SARIMA model, which projects only from past monthly closing prices, forecasts N91.43 for Aug 2026, N81.47 for Sep 2026 and N64.57 for Oct 2026, from a latest close of N114.00 on 17 July 2026. The model's fit is weak (R² = 0.52) and its 95% intervals are very wide, so these are not reliable. This is not investment advice.","Zenith Bank's group profit before tax fell by N63,481 million, or 4.78%, from N1,326,851 million in 2024 to N1,263,370 million in 2025 (ZENITHBANK 2025, p.4).
+
+The SARIMA model, which projects only from past monthly closing prices, forecasts N91.43 for Aug 2026, N81.47 for Sep 2026 and N64.57 for Oct 2026, from a latest close of N114.00 on 17 July 2026. The model's fit is weak (R² = 0.52) and its 95% intervals are very wide, so these are not reliable. This is not investment advice.",search_reports;calculate;forecast_price,"[{""tool"": ""search_reports"", ""args"": {""query"": ""profit before tax"", ""company"": ""ZENITHBANK"", ""year"": 2025}, ""result"": ""(ZENITHBANK 2025, p.135) ZENITHBANK 2025 audited financial statements, page 135:\nZENITH BANK PLC\nNotes to the Consolidated and Separate Financial Statements\nfor the Year Ended 31 December 2025\nManagem""}, {""tool"": ""calculate"", ""args"": {""expression"": ""(1326851 - 1263370) / 1326851 * 100""}, ""result"": ""4.7843""}, {""tool"": ""forecast_price"", ""args"": {""ticker"": ""ZENITHBANK"", ""months"": 3}, ""result"": ""SARIMA forecast of the monthly closing share price of ZENITHBANK (naira).\nModel: order (0, 2, 0), seasonal order (2, 1, 0, 12); on its 10 test months RMSE = N18.26, R2 = 0.52.\nLatest closing price: N1""}]",4,0,ZENITHBANK 2025 135;ZENITHBANK 2025 195;ZENITHBANK 2025 228;ZENITHBANK 2025 229;ZENITHBANK 2025 4,12908,399,0.00149,4.4,"[search_reports {""query"": ""profit before tax"", ""company"": ""ZENITHBANK"", ""year"": 2025}]
+(ZENITHBANK 2025, p.135) ZENITHBANK 2025 audited financial statements, page 135:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+Management periodically evaluates positions taken in tax returns with respect to situations in which applicable tax regulation is subject to interpretation
+and considers whether it is probable that a taxation authority will accept an uncertain tax treatment. The Bank measures its tax balances either based on
+the most likely amount or the expected value, depending on which method provides a better prediction of the resolution of the uncertainty.
+(a) Current tax
+Current tax comprises the expected tax payable or receivable on the taxable income or loss for the period, and any adjustment to tax payable or
+receivable in respect of previous years.
+The amount of current tax payable or receivable is the best estimate of the tax amount expected to be paid or received that reflects uncertainty related
+to income taxes, if any. It is measured using tax rates enacted or substantively enacted at the reporting date and is assessed as follows:
+- Company income tax is computed on taxable profits.
+- Tertiary education tax is computed on assessable profits.
+- National Information Technology Development Agency levy is computed on profit before tax.
+- Nigeria Police Trust Fund levy is computed on net profit (i.e. profit after deducting all expenses and taxes from revenue earned by the company during
+the year).
+-National Agency for Science and Engineering Infrastructure is computed on profit before tax.
+(b) | Deferred tax
+Deferred tax is recognised in respect of temporary differences between the carrying amounts of assets and liabilities for financial reporting purposes and
+the amounts used for taxation purposes. Deferred tax is not recognised for: temporary differences on the initial recognition of assets or liabilities in a
+transaction that is not a business combination and that affects neither accounting nor taxable profit or loss; temporary differences related to
+
+(ZENITHBANK 2025, p.228) ZENITHBANK 2025 audited financial statements, page 228:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+5. | Segment Analysis
+The Group's strategic divisions offer different products and services, and are managed seperately based on the Group's management and internal reporting
+structure.
+The Group's operations are primarily organised on the basis of its products and service offerings in Nigeria, while the banking operations outside Nigeria are
+reported seperately for Africa and Europe. The following summary describes each of the Group's reportable segments:
+(a) Corporate, Public, Retail Banking, Pension Custodial services and Nominee - Nigeria
+This segment provides a broad range of banking and pension custodial services to a diverse group of corporations, financial institutions, investment funds,
+governments and individuals.
+(b) Outside Nigeria Banking - Africa and Europe
+This segment provide a broad range of banking services to a diverse group of corporations, financial institutions, investment funds, governments and
+individuals outside Nigeria. The reportable segment covers banking operations in other parts of Africa (Ghana, Sierra Leone and The Gambia) and in Europe
+(the United Kingdom) respectively.
+Segment profit before tax, as included in internal management reports reviewed by the Board of Directors, is used to measure performance because
+management believes that this information is the most relevant in evaluating the results of the respective segments relative to other entities that operate
+within the same industries.
+No single external cutomer accounts for 10% or more of the Group's revenue. The measurement policies the Group uses for segment reporting are the same
+as those used in its financial statements. There have been no changes from prior periods in the measurement methods used to determine reported segment
+profit or loss.
+(c) Segment reporting
+
+(ZENITHBANK 2025, p.4) ZENITHBANK 2025 audited financial statements, page 4:
+ZENITH BANK PLC
+Directors' Report
+for the Year Ended 31 December 2025
+[...]
+3. | Operating results
+Gross earnings of the Group increased by 6% and profit before tax decreased by 5% . Highlights of the Group’s operating results for the year under review are
+as follows:
+31 December 2025 | 31 December 2024
+N' Million | N' Million
+Gross earnings | 4,192,003 | 3,970,959
+Profit before tax | 1,263,370 | 1,326,851
+Income tax expense | (222,824) | (293,956)
+Profit after tax | 1,040,546 | 1,032,895
+Non- controlling interest | (799) | (184)
+Profit attributable to the equity holders of the parent | 1,039,747 | 1,032,711
+Appropriations
+Transfer to statutory reserve | 161,889 | 140,424
+Transfer to credit risk reserve | 10,135 | 10,200
+Transfer to retained earnings | 867,723 | 882,087
+1,039,747 | 1,032,711
+Basic and diluted earnings per share (Naira) | 25.32 | 32.87
+4. | Dividends
+The Board of Directors, pursuant to the powers vested in it by the provisions of section 426 of the Companies and Allied Matters Act (CAMA 2020) of Nigeria,
+proposed a final dividend of N8.75 which in addition to the N1.25 per share as interim dividend amounts to N10.00 per share (2024: Interim dividend of
+N1.00 per share, final dividend of N4.00 and a total dividend per share of N5.00) as at 31 December 2025. This will be presented for ratification by the
+shareholders at the next Annual General Meeting.
+Payment of dividends is subject to witholding tax rate of 10% in the hands of qualified recipients.
+5. | Directors' shareholding
+The direct and indirect interests of directors in the issued share capital of Zenith Bank Plc as recorded in the register of directors shareholding and/or as
+notified by the directors for the purposes of sections 301 and 302 of the Companies and Allied Matters Act (CAMA 2020) and the listing requirements of the
+Nigerian Stock Exchange is as follows:
+3 | Zenith Bank Plc Annual Report - 31 December 2025
+
+(ZENITHBANK 2025, p.195) ZENITHBANK 2025 audited financial statements, page 195:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+3. | Risk management (continued)
+31 December | 31 December
+2025 | 2024
+US Dollar effect of (7.04%) (31 December 2024: 63%) (down) movement on profit before tax and statement of | 36,252 | (181,302)
+financial position size (in millions of Naira)
+US Dollar effect of (7.04%) (31 December 2024: 63%) up movement on profit before tax and statement of | (36,252) | 181,302
+financial position size (in millions of Naira)
+31 December | 31 December
+2025 | 2024
+US Dollar effect of (7.04%) (31 December 2024: 63%) (down) movement on OCI and statement of financial | (171,246) | (226,358)
+position size (in millions of Naira)
+US Dollar effect of (7.04%) (31 December 2024: 63%) up movement on OCI and statement of financial position | 171,246 | 226,358
+size (in millions of Naira)
+193 | Zenith Bank Plc Annual Report - 31 December 2025
+
+(ZENITHBANK 2025, p.229) ZENITHBANK 2025 audited financial statements, page 229:
+ZENITH BANK PLC
+Notes to the Consolidated and Separate Financial Statements
+for the Year Ended 31 December 2025
+[...]
+Depreciation charge | (43,294) | (13,538) | (1,744) | (15,282) | (58,576) | - | (58,576)
+Amortisation charge | (12,791) | (2,563) | (1,586) | (4,149) | (16,940) | - | (16,940)
+Fees and commission expense | (113,411) | (9,418) | - | (9,418) | (122,829) | 8,736 | (114,094)
+Admin and operating expenses | (796,423) | (110,426) | (58,157) | (168,583) | (965,006) | 1,023 | (963,984)
+Profit / (loss) before tax | 938,069 | 232,934 | 98,865 | 331,799 | 1,269,868 | (6,463) | 1,263,370
+Tax expense | (114,519) | (83,542) | (24,763) | (108,305) | (222,824) | - | (222,824)
+Profit / (loss) after tax | 823,550 | 149,392 | 74,102 | 223,494 | 1,047,044 | (6,463) | 1,040,546
+227 | Zenith Bank Plc Annual Report - 31 December 2025
+
+[calculate {""expression"": ""(1326851 - 1263370) / 1326851 * 100""}]
+4.7843
+
+[forecast_price {""ticker"": ""ZENITHBANK"", ""months"": 3}]
+SARIMA forecast of the monthly closing share price of ZENITHBANK (naira).
+Model: order (0, 2, 0), seasonal order (2, 1, 0, 12); on its 10 test months RMSE = N18.26, R2 = 0.52.
+Latest closing price: N114.00 on 2026-07-17.
+2026-08: N91.43 (95% interval N74.38 to N108.48)
+2026-09: N81.47 (95% interval N43.35 to N119.59)
+2026-10: N64.57 (95% interval N0.78 to N128.36)
+A statistical forecast from past prices only; not investment advice."
+116,What does the SARIMA model forecast for GTCO's share price over the next 3 months?,refusal,NOT_FOUND (no price data or model for GTCO),"I could not find this in the reports. My data covers only Dangote Cement (DANGCEM), Zenith Bank (ZENITHBANK), and Stanbic IBTC (STANBIC), so I can't produce a SARIMA forecast for GTCO. I can run a 3-month forecast for any of those three tickers.","I could not find this in the reports. My data covers only Dangote Cement (DANGCEM), Zenith Bank (ZENITHBANK), and Stanbic IBTC (STANBIC), so I can't produce a SARIMA forecast for GTCO. I can run a 3-month forecast for any of those three tickers.",,[],1,0,,804,263,0.00021,1.7,

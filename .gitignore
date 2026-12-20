@@ -221,3 +221,14 @@ __marimo__/
 
 ## we will remove from .gitignore in the final production
 stock_data/".env" 
+
+# --- NGX RAG project ---
+# Report PDFs, the guide, models and rebuilt data stay on Google Drive
+*.pdf
+models/
+data/
+app/reports/
+app/data/
+*.parquet
+*.index
+*.gsheet

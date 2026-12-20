@@ -1,0 +1,69 @@
+id,type,company,split,question,first_correct_rank,coverage,retrieved_top5
+1,lookup,DANGCEM,dev,What was Dangote Cement's revenue in 2024?,,0.0,DANGCEM 2024 p.49; DANGCEM 2025 p.48; DANGCEM 2024 p.91; DANGCEM 2024 p.72; DANGCEM 2024 p.3
+2,lookup,STANBIC,dev,What were Stanbic IBTC's total assets at the end of 2025?,,0.0,STANBIC 2025 p.103; STANBIC 2025 p.152; STANBIC 2025 p.105; STANBIC 2025 p.111; STANBIC 2025 p.190
+3,comparison,ZENITHBANK,dev,How did Zenith Bank's profit after tax change from 2024 to 2025?,1.0,1.0,ZENITHBANK 2025 p.4; ZENITHBANK 2025 p.281; ZENITHBANK 2024 p.150; ZENITHBANK 2024 p.4; ZENITHBANK 2025 p.110
+4,comparison,ZENITHBANK,dev,"Which had the higher profit before tax in 2025, Zenith Bank or Stanbic IBTC?",1.0,0.5,STANBIC 2025 p.3; STANBIC 2025 p.146; STANBIC 2025 p.146; STANBIC 2025 p.190; ZENITHBANK 2025 p.197
+5,narrative,DANGCEM,dev,What risks did Dangote Cement highlight about foreign exchange?,1.0,1.0,DANGCEM 2025 p.79; DANGCEM 2024 p.81; DANGCEM 2024 p.71; DANGCEM 2024 p.62; DANGCEM 2025 p.31
+7,lookup,DANGCEM,test,What was Dangote Cement's revenue for the year ended 31 December 2025?,4.0,1.0,DANGCEM 2025 p.48; DANGCEM 2025 p.27; DANGCEM 2025 p.57; DANGCEM 2025 p.21; DANGCEM 2025 p.89
+8,lookup,DANGCEM,dev,What was Dangote Cement's profit before tax in 2025?,8.0,0.0,DANGCEM 2025 p.55; DANGCEM 2025 p.55; DANGCEM 2025 p.54; DANGCEM 2025 p.27; DANGCEM 2025 p.89
+9,lookup,DANGCEM,test,What was Dangote Cement's profit before tax in 2024?,,0.0,DANGCEM 2024 p.56; DANGCEM 2025 p.55; DANGCEM 2024 p.55; DANGCEM 2024 p.91; DANGCEM 2025 p.54
+10,lookup,DANGCEM,test,What was Dangote Cement's profit for the year in 2025?,16.0,0.0,DANGCEM 2025 p.27; DANGCEM 2025 p.89; DANGCEM 2025 p.3; DANGCEM 2025 p.65; DANGCEM 2025 p.57
+11,lookup,DANGCEM,test,What was Dangote Cement's profit for the year in 2024?,18.0,0.0,DANGCEM 2024 p.91; DANGCEM 2024 p.3; DANGCEM 2024 p.27; DANGCEM 2024 p.68; DANGCEM 2024 p.89
+12,lookup,DANGCEM,dev,What was Dangote Cement's basic earnings per share in 2025?,3.0,1.0,DANGCEM 2025 p.54; DANGCEM 2025 p.54; DANGCEM 2025 p.21; DANGCEM 2025 p.69; DANGCEM 2025 p.89
+13,lookup,DANGCEM,test,What was Dangote Cement's gross profit in 2025?,13.0,0.0,DANGCEM 2025 p.27; DANGCEM 2025 p.89; DANGCEM 2025 p.3; DANGCEM 2025 p.65; DANGCEM 2025 p.79
+14,lookup,DANGCEM,test,How much income tax expense did Dangote Cement report for 2025?,4.0,1.0,DANGCEM 2025 p.55; DANGCEM 2025 p.55; DANGCEM 2025 p.54; DANGCEM 2025 p.21; DANGCEM 2025 p.49
+15,lookup,DANGCEM,test,What was Dangote Cement's revenue in 2023?,,0.0,DANGCEM 2024 p.49; DANGCEM 2024 p.91; DANGCEM 2024 p.72; DANGCEM 2024 p.68; DANGCEM 2024 p.75
+16,lookup,DANGCEM,dev,What was Dangote Cement's total comprehensive income for 2025?,1.0,1.0,DANGCEM 2025 p.22; DANGCEM 2025 p.25; DANGCEM 2025 p.65; DANGCEM 2025 p.24; DANGCEM 2025 p.24
+17,lookup,DANGCEM,test,What were Dangote Cement's total assets at 31 December 2025?,12.0,0.0,DANGCEM 2025 p.61; DANGCEM 2025 p.89; DANGCEM 2025 p.61; DANGCEM 2025 p.59; DANGCEM 2025 p.27
+18,lookup,DANGCEM,test,What were Dangote Cement's total assets at 31 December 2024?,,0.0,DANGCEM 2024 p.63; DANGCEM 2024 p.3; DANGCEM 2024 p.60; DANGCEM 2024 p.62; DANGCEM 2024 p.25
+19,lookup,DANGCEM,test,What US dollar exchange rate did Dangote Cement use at 31 December 2025?,1.0,1.0,DANGCEM 2025 p.79; DANGCEM 2025 p.53; DANGCEM 2025 p.79; DANGCEM 2025 p.61; DANGCEM 2025 p.26
+20,lookup,DANGCEM,dev,What were Dangote Cement's contingent liabilities from pending litigation at the end of 2025?,1.0,1.0,DANGCEM 2025 p.89; DANGCEM 2025 p.3; DANGCEM 2025 p.84; DANGCEM 2025 p.27; DANGCEM 2025 p.55
+21,lookup,DANGCEM,test,What dividend per share did Dangote Cement's directors recommend for 2025?,1.0,1.0,DANGCEM 2025 p.4; DANGCEM 2025 p.89; DANGCEM 2025 p.69; DANGCEM 2025 p.69; DANGCEM 2025 p.3
+22,lookup,DANGCEM,test,What dividend per share did Dangote Cement's directors recommend for 2024?,1.0,1.0,DANGCEM 2024 p.4; DANGCEM 2024 p.91; DANGCEM 2025 p.4; DANGCEM 2025 p.89; DANGCEM 2024 p.71
+23,lookup,DANGCEM,test,Who audited Dangote Cement's 2025 financial statements?,,0.0,DANGCEM 2025 p.1; DANGCEM 2025 p.3; DANGCEM 2025 p.27; DANGCEM 2025 p.57; DANGCEM 2025 p.16
+24,lookup,DANGCEM,dev,What total dividend payment will Dangote Cement's proposed 2025 dividend result in?,1.0,1.0,DANGCEM 2025 p.89; DANGCEM 2025 p.4; DANGCEM 2025 p.26; DANGCEM 2025 p.70; DANGCEM 2025 p.69
+25,lookup,ZENITHBANK,test,What was Zenith Bank's profit before tax for 2025?,1.0,1.0,ZENITHBANK 2025 p.4; ZENITHBANK 2025 p.229; ZENITHBANK 2025 p.237; ZENITHBANK 2025 p.110; ZENITHBANK 2025 p.246
+26,lookup,ZENITHBANK,test,What was Zenith Bank's profit before tax for 2024?,5.0,1.0,ZENITHBANK 2024 p.150; ZENITHBANK 2024 p.4; ZENITHBANK 2024 p.148; ZENITHBANK 2024 p.164; ZENITHBANK 2024 p.40
+27,lookup,ZENITHBANK,test,What was Zenith Bank's profit after tax in 2025?,1.0,1.0,ZENITHBANK 2025 p.4; ZENITHBANK 2025 p.281; ZENITHBANK 2025 p.110; ZENITHBANK 2025 p.229; ZENITHBANK 2025 p.286
+28,lookup,ZENITHBANK,dev,What was Zenith Bank's profit after tax in 2024?,3.0,1.0,ZENITHBANK 2024 p.150; ZENITHBANK 2024 p.4; ZENITHBANK 2024 p.40; ZENITHBANK 2025 p.4; ZENITHBANK 2024 p.204
+29,lookup,ZENITHBANK,test,What was Zenith Bank's profit after tax in 2023?,2.0,1.0,ZENITHBANK 2024 p.4; ZENITHBANK 2024 p.40; ZENITHBANK 2024 p.202; ZENITHBANK 2024 p.150; ZENITHBANK 2024 p.3
+30,lookup,ZENITHBANK,test,What were Zenith Bank's total assets at 31 December 2025?,4.0,1.0,ZENITHBANK 2025 p.253; ZENITHBANK 2025 p.256; ZENITHBANK 2025 p.239; ZENITHBANK 2025 p.111; ZENITHBANK 2025 p.252
+31,lookup,ZENITHBANK,test,What were Zenith Bank's total assets at 31 December 2024?,16.0,0.0,ZENITHBANK 2024 p.173; ZENITHBANK 2024 p.170; ZENITHBANK 2024 p.197; ZENITHBANK 2024 p.84; ZENITHBANK 2025 p.239
+32,lookup,ZENITHBANK,dev,What was Zenith Bank's net interest income in 2025?,4.0,1.0,ZENITHBANK 2025 p.234; ZENITHBANK 2025 p.3; ZENITHBANK 2025 p.114; ZENITHBANK 2025 p.110; ZENITHBANK 2025 p.277
+33,lookup,ZENITHBANK,test,What was Zenith Bank's interest and similar income in 2025?,3.0,1.0,ZENITHBANK 2025 p.233; ZENITHBANK 2025 p.3; ZENITHBANK 2025 p.110; ZENITHBANK 2025 p.234; ZENITHBANK 2025 p.233
+34,lookup,ZENITHBANK,test,How much impairment charge on financial instruments did Zenith Bank record in 2025?,7.0,0.0,ZENITHBANK 2025 p.169; ZENITHBANK 2025 p.233; ZENITHBANK 2025 p.3; ZENITHBANK 2025 p.280; ZENITHBANK 2025 p.167
+35,lookup,ZENITHBANK,test,What were Zenith Bank's gross earnings in 2025?,1.0,1.0,ZENITHBANK 2025 p.4; ZENITHBANK 2025 p.288; ZENITHBANK 2025 p.4; ZENITHBANK 2025 p.286; ZENITHBANK 2025 p.3
+36,lookup,ZENITHBANK,dev,What total dividend per share did Zenith Bank declare for 2025?,2.0,1.0,ZENITHBANK 2025 p.274; ZENITHBANK 2025 p.4; ZENITHBANK 2025 p.113; ZENITHBANK 2025 p.112; ZENITHBANK 2025 p.6
+37,lookup,ZENITHBANK,test,How many branches did Zenith Bank have at 31 December 2025?,1.0,1.0,ZENITHBANK 2025 p.4; ZENITHBANK 2025 p.279; ZENITHBANK 2025 p.169; ZENITHBANK 2025 p.260; ZENITHBANK 2025 p.117
+38,lookup,ZENITHBANK,test,What were Zenith Bank's customers' deposits at 31 December 2025?,10.0,0.0,ZENITHBANK 2025 p.260; ZENITHBANK 2025 p.201; ZENITHBANK 2025 p.260; ZENITHBANK 2025 p.196; ZENITHBANK 2025 p.253
+39,lookup,ZENITHBANK,test,Who is Zenith Bank's external auditor?,16.0,0.0,ZENITHBANK 2024 p.17; ZENITHBANK 2025 p.18; ZENITHBANK 2024 p.17; ZENITHBANK 2025 p.16; ZENITHBANK 2024 p.23
+40,lookup,STANBIC,dev,What were Stanbic IBTC's total assets at the end of 2024?,,0.0,STANBIC 2024 p.92; STANBIC 2024 p.139; STANBIC 2024 p.94; STANBIC 2024 p.100; STANBIC 2025 p.103
+41,lookup,STANBIC,test,What was Stanbic IBTC's profit before tax in 2025?,4.0,1.0,STANBIC 2025 p.146; STANBIC 2025 p.146; STANBIC 2025 p.188; STANBIC 2025 p.3; STANBIC 2025 p.3
+42,lookup,STANBIC,test,What was Stanbic IBTC's profit before tax in 2024?,6.0,0.0,STANBIC 2024 p.133; STANBIC 2024 p.175; STANBIC 2024 p.133; STANBIC 2024 p.3; STANBIC 2024 p.3
+43,lookup,STANBIC,test,What was Stanbic IBTC's profit after tax in 2025?,1.0,1.0,STANBIC 2025 p.3; STANBIC 2025 p.188; STANBIC 2025 p.3; STANBIC 2025 p.146; STANBIC 2025 p.43
+44,lookup,STANBIC,dev,What was Stanbic IBTC's net interest income in 2025?,16.0,0.0,STANBIC 2025 p.45; STANBIC 2025 p.135; STANBIC 2025 p.121; STANBIC 2025 p.99; STANBIC 2025 p.43
+45,lookup,STANBIC,test,What were Stanbic IBTC's gross earnings in 2025?,1.0,1.0,STANBIC 2025 p.3; STANBIC 2025 p.190; STANBIC 2025 p.3; STANBIC 2025 p.99; STANBIC 2025 p.92
+46,lookup,STANBIC,test,What final dividend did Stanbic IBTC's directors recommend for 2025?,2.0,1.0,STANBIC 2025 p.107; STANBIC 2025 p.3; STANBIC 2025 p.5; STANBIC 2025 p.3; STANBIC 2025 p.6
+47,lookup,STANBIC,test,What were Stanbic IBTC's basic earnings per share in 2025?,3.0,1.0,STANBIC 2025 p.188; STANBIC 2025 p.3; STANBIC 2025 p.41; STANBIC 2025 p.191; STANBIC 2025 p.107
+48,lookup,STANBIC,dev,What was Stanbic IBTC's total equity at the end of 2025?,,0.0,STANBIC 2025 p.44; STANBIC 2025 p.43; STANBIC 2025 p.152; STANBIC 2025 p.190; STANBIC 2025 p.134
+49,narrative,DANGCEM,test,Which hyperinflationary economy did Dangote Cement apply IAS 29 to in 2025?,1.0,1.0,DANGCEM 2025 p.87; DANGCEM 2025 p.88; DANGCEM 2025 p.89; DANGCEM 2025 p.27; DANGCEM 2025 p.48
+50,narrative,DANGCEM,test,For which countries did Dangote Cement apply hyperinflation accounting (IAS 29) in 2024?,,0.0,DANGCEM 2025 p.87; DANGCEM 2024 p.89; DANGCEM 2024 p.91; DANGCEM 2025 p.89; DANGCEM 2024 p.90
+51,narrative,DANGCEM,test,What is Dangote Cement's dividend policy?,2.0,1.0,DANGCEM 2024 p.4; DANGCEM 2025 p.4; DANGCEM 2024 p.5; DANGCEM 2025 p.69; DANGCEM 2025 p.27
+52,narrative,DANGCEM,dev,Which financial risks does Dangote Cement's Corporate Treasury manage?,1.0,1.0,DANGCEM 2025 p.79; DANGCEM 2024 p.81; DANGCEM 2024 p.3; DANGCEM 2025 p.3; DANGCEM 2025 p.69
+53,narrative,DANGCEM,test,What events after the reporting period did Dangote Cement disclose for 2025?,2.0,1.0,DANGCEM 2025 p.3; DANGCEM 2025 p.89; DANGCEM 2025 p.5; DANGCEM 2025 p.57; DANGCEM 2025 p.27
+54,narrative,DANGCEM,test,What foreign currency risks did Dangote Cement describe in its 2024 report?,,0.0,DANGCEM 2024 p.81; DANGCEM 2025 p.79; DANGCEM 2024 p.89; DANGCEM 2024 p.81; DANGCEM 2024 p.71
+55,narrative,ZENITHBANK,test,What subsidiaries does Zenith Bank have?,5.0,1.0,ZENITHBANK 2025 p.270; ZENITHBANK 2024 p.188; ZENITHBANK 2025 p.270; ZENITHBANK 2024 p.188; ZENITHBANK 2024 p.46
+56,narrative,ZENITHBANK,dev,How does Zenith Bank account for hyperinflation in its subsidiaries?,1.0,1.0,ZENITHBANK 2025 p.136; ZENITHBANK 2024 p.65; ZENITHBANK 2024 p.146; ZENITHBANK 2024 p.188; ZENITHBANK 2025 p.259
+57,narrative,ZENITHBANK,test,How did Zenith Bank's gross earnings and profit before tax move in 2025?,1.0,1.0,ZENITHBANK 2025 p.4; ZENITHBANK 2025 p.238; ZENITHBANK 2025 p.286; ZENITHBANK 2025 p.288; ZENITHBANK 2025 p.195
+58,narrative,ZENITHBANK,test,What withholding tax applies to Zenith Bank's dividends?,2.0,1.0,ZENITHBANK 2025 p.132; ZENITHBANK 2025 p.274; ZENITHBANK 2025 p.134; ZENITHBANK 2024 p.63; ZENITHBANK 2024 p.61
+59,narrative,STANBIC,test,What did Stanbic IBTC's auditors say about their tenure in the 2025 report?,1.0,1.0,STANBIC 2025 p.7; STANBIC 2025 p.30; STANBIC 2025 p.34; STANBIC 2025 p.30; STANBIC 2025 p.138
+60,narrative,STANBIC,dev,What subsidiaries does Stanbic IBTC Holdings have?,13.0,0.0,STANBIC 2025 p.149; STANBIC 2025 p.96; STANBIC 2024 p.9; STANBIC 2024 p.85; STANBIC 2024 p.85
+61,narrative,STANBIC,test,Summarise Stanbic IBTC's operating results for 2025.,1.0,1.0,STANBIC 2025 p.3; STANBIC 2025 p.3; STANBIC 2025 p.188; STANBIC 2025 p.79; STANBIC 2025 p.92
+62,comparison,ZENITHBANK,test,"Which had larger total assets at the end of 2025, Zenith Bank or Stanbic IBTC?",,0.0,STANBIC 2025 p.46; STANBIC 2025 p.134; STANBIC 2025 p.190; STANBIC 2025 p.110; STANBIC 2025 p.191
+63,comparison,DANGCEM,test,How much did Dangote Cement's revenue grow from 2024 to 2025?,8.0,0.0,DANGCEM 2025 p.48; DANGCEM 2024 p.49; DANGCEM 2025 p.73; DANGCEM 2024 p.91; DANGCEM 2025 p.89
+64,comparison,STANBIC,dev,How did Stanbic IBTC's profit after tax change between 2024 and 2025?,3.0,1.0,STANBIC 2025 p.146; STANBIC 2024 p.3; STANBIC 2025 p.3; STANBIC 2025 p.3; STANBIC 2025 p.146
+65,comparison,ZENITHBANK,test,"Which earned more profit after tax in 2025, Dangote Cement or Zenith Bank?",14.0,0.0,DANGCEM 2025 p.57; DANGCEM 2025 p.89; DANGCEM 2025 p.48; DANGCEM 2025 p.3; DANGCEM 2025 p.57
+66,comparison,ZENITHBANK,test,Compare the 2025 dividend per share of Zenith Bank and Dangote Cement.,1.0,0.5,DANGCEM 2025 p.4; DANGCEM 2025 p.69; DANGCEM 2025 p.89; ZENITHBANK 2025 p.274; DANGCEM 2025 p.69
+67,comparison,ZENITHBANK,test,Did Zenith Bank's profit before tax rise or fall in 2025 compared with 2024?,1.0,1.0,ZENITHBANK 2025 p.4; ZENITHBANK 2025 p.195; ZENITHBANK 2024 p.114; ZENITHBANK 2024 p.64; ZENITHBANK 2024 p.4
+68,comparison,STANBIC,dev,How did Stanbic IBTC's net interest income change from 2024 to 2025?,,0.0,STANBIC 2025 p.43; STANBIC 2025 p.135; STANBIC 2025 p.43; STANBIC 2025 p.188; STANBIC 2024 p.42
+69,comparison,DANGCEM,test,How did the countries where Dangote Cement applied hyperinflation accounting change between 2024 and 2025?,1.0,1.0,DANGCEM 2025 p.87; DANGCEM 2024 p.89; DANGCEM 2025 p.27; DANGCEM 2024 p.27; DANGCEM 2025 p.88

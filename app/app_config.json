@@ -1,0 +1,50 @@
+{
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "reranker": "BAAI/bge-reranker-base",
+  "switches": {
+    "use_filter": true,
+    "hybrid": true,
+    "rerank": true
+  },
+  "hybrid_depth": 40,
+  "rrf_k": 60,
+  "top_k": 5,
+  "rerank_pool_app": 20,
+  "aliases": {
+    "ZENITHBANK": [
+      "zenith"
+    ],
+    "DANGCEM": [
+      "dangote"
+    ],
+    "STANBIC": [
+      "stanbic",
+      "ibtc"
+    ]
+  },
+  "query_prefix": "Represent this sentence for searching relevant passages: ",
+  "agent_model": "claude-haiku-5-5",
+  "agent_effort": "medium",
+  "agent_max_tokens": 4000,
+  "max_steps": 8,
+  "price": [
+    0.1,
+    0.5
+  ],
+  "passage_chars": 2600,
+  "daily_budget_usd": 0.2,
+  "reports": {
+    "DANGCEM 2024": "reports/DANGCEM_2024.pdf",
+    "DANGCEM 2025": "reports/DANGCEM_2025.pdf",
+    "STANBIC 2024": "reports/STANBIC_2024.pdf",
+    "STANBIC 2025": "reports/STANBIC_2025.pdf",
+    "ZENITHBANK 2024": "reports/ZENITHBANK_2024.pdf",
+    "ZENITHBANK 2025": "reports/ZENITHBANK_2025.pdf"
+  },
+  "headline": {
+    "judge_accuracy": 0.959,
+    "s5_correct": 1.0,
+    "n_questions": 74,
+    "n_stage5": 16
+  }
+}

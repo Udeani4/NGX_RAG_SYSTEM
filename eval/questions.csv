@@ -1,0 +1,75 @@
+id,question,answer,company,year,page,also_ok,type,split,verified,note
+1,What was Dangote Cement's revenue in 2024?,"N3,580,550 million (Group); Company: N2,192,695 million",DANGCEM,2024,32,DANGCEM 2025 21,lookup,dev,Yes,Stage 1 question. 2025 report shows it as the comparative
+2,What were Stanbic IBTC's total assets at the end of 2025?,"N8,620,110 million (Group)",STANBIC,2025,40,,lookup,dev,Yes,Stage 1 question. Text layer on this page is scrambled
+3,How did Zenith Bank's profit after tax change from 2024 to 2025?,"Rose slightly from N1,032,895 million (2024) to N1,040,546 million (2025), about +0.7% (Group)",ZENITHBANK,2025,110,ZENITHBANK 2025 4; ZENITHBANK 2024 40,comparison,dev,Yes,"Stage 1 question. N676,909m is the 2023 figure - a wrong-year trap"
+4,"Which had the higher profit before tax in 2025, Zenith Bank or Stanbic IBTC?","Zenith Bank: N1,263,370 million vs Stanbic IBTC N551,757 million (Group)",ZENITHBANK,2025,110,ZENITHBANK 2025 4; STANBIC 2025 41; STANBIC 2025 3,comparison,dev,Yes,Stage 1 question. Needs one chunk from EACH company
+5,What risks did Dangote Cement highlight about foreign exchange?,"Income is mostly in local currency while a significant portion of capital expenditure is in foreign currency; the Group manages this by keeping assets and liabilities in each country's functional currency as much as possible. Closing rates: N1,440/US$, N1,932/GBP, N1,687/EUR (2024: 1,549/1,921/1,588)",DANGCEM,2025,79,,narrative,dev,Yes,"Stage 1 question. Report says 'foreign currency risk', not 'foreign exchange'"
+6,What was Zenith Bank's revenue in 2030?,NOT_FOUND,--,,,,refusal,dev,Yes,Stage 1 question
+7,What was Dangote Cement's revenue for the year ended 31 December 2025?,"N4,306,704 million (Group); Company: N2,956,515 million",DANGCEM,2025,21,,lookup,test,Yes,
+8,What was Dangote Cement's profit before tax in 2025?,"N1,532,660 million (Group)",DANGCEM,2025,21,,lookup,dev,Yes,
+9,What was Dangote Cement's profit before tax in 2024?,"N732,537 million (Group)",DANGCEM,2024,32,DANGCEM 2025 21,lookup,test,Yes,
+10,What was Dangote Cement's profit for the year in 2025?,"N1,014,921 million (Group)",DANGCEM,2025,21,,lookup,test,Yes,"Check: 1,532,660 - 517,739 = 1,014,921"
+11,What was Dangote Cement's profit for the year in 2024?,"N503,247 million (Group)",DANGCEM,2024,32,DANGCEM 2025 21,lookup,test,Yes,
+12,What was Dangote Cement's basic earnings per share in 2025?,N59.86 (Group); ,DANGCEM,2025,21,,lookup,dev,Yes,
+13,What was Dangote Cement's gross profit in 2025?,"N2,672,274 million (Group)",DANGCEM,2025,21,,lookup,test,Yes,
+14,How much income tax expense did Dangote Cement report for 2025?,"N517,739 million (Group)",DANGCEM,2025,21,,lookup,test,Yes,
+15,What was Dangote Cement's revenue in 2023?,"N2,208,090 million (Group)",DANGCEM,2024,32,,lookup,test,Yes,Only in the 2024 report (comparative) - year trap
+16,What was Dangote Cement's total comprehensive income for 2025?,"N957,663 million (Group)",DANGCEM,2025,22,,lookup,dev,Yes,"Check: 1,014,921 - 57,258 = 957,663"
+17,What were Dangote Cement's total assets at 31 December 2025?,"N6,040,727 million (Group)",DANGCEM,2025,23,DANGCEM 2025 49; DANGCEM 2025 77,lookup,test,Yes,Main page is an image (not in the index); the same figure is in text on p.49 (segment note) and p.77 (financial instruments)
+18,What were Dangote Cement's total assets at 31 December 2024?,"N6,403,238 million (Group)",DANGCEM,2024,34,DANGCEM 2024 61; DANGCEM 2024 90; DANGCEM 2025 49; DANGCEM 2025 77,lookup,test,Yes,"Main page is an image (not in the index); same figure in text on 2024 p.61, p.90 and as comparative in 2025 p.49, p.77"
+19,What US dollar exchange rate did Dangote Cement use at 31 December 2025?,"N1,440 per US dollar (2024: N1,549)",DANGCEM,2025,79,,lookup,test,Yes,
+20,What were Dangote Cement's contingent liabilities from pending litigation at the end of 2025?,N457.4 billion (Group) and N76.9 billion (Company); 2024: N308.2bn and N78.5bn,DANGCEM,2025,89,,lookup,dev,Yes,
+21,What dividend per share did Dangote Cement's directors recommend for 2025?,N45.00 per ordinary 50 kobo share (2024: N30.00),DANGCEM,2025,4,DANGCEM 2025 89,lookup,test,Yes,
+22,What dividend per share did Dangote Cement's directors recommend for 2024?,N30.00 per ordinary 50 kobo share,DANGCEM,2024,4,DANGCEM 2024 102; DANGCEM 2025 4,lookup,test,Yes,
+23,Who audited Dangote Cement's 2025 financial statements?,KPMG Professional Services,DANGCEM,2025,7,DANGCEM 2025 15; DANGCEM 2025 20,lookup,test,Yes,
+24,What total dividend payment will Dangote Cement's proposed 2025 dividend result in?,N753.8 billion (2024: N502.6 billion),DANGCEM,2025,69,DANGCEM 2025 89,lookup,dev,Yes,
+25,What was Zenith Bank's profit before tax for 2025?,"N1,263,370 million (Group); Bank: N923,142 million",ZENITHBANK,2025,110,ZENITHBANK 2025 4,lookup,test,Yes,
+26,What was Zenith Bank's profit before tax for 2024?,"N1,326,851 million (Group)",ZENITHBANK,2024,40,ZENITHBANK 2025 110; ZENITHBANK 2025 4,lookup,test,Yes,
+27,What was Zenith Bank's profit after tax in 2025?,"N1,040,546 million (Group)",ZENITHBANK,2025,110,ZENITHBANK 2025 4,lookup,test,Yes,"Check: 1,263,370 - 222,824 = 1,040,546"
+28,What was Zenith Bank's profit after tax in 2024?,"N1,032,895 million (Group)",ZENITHBANK,2024,40,ZENITHBANK 2025 110; ZENITHBANK 2025 4,lookup,dev,Yes,
+29,What was Zenith Bank's profit after tax in 2023?,"N676,909 million (Group)",ZENITHBANK,2024,40,,lookup,test,Yes,Only in the 2024 report (comparative) - year trap
+30,What were Zenith Bank's total assets at 31 December 2025?,"N31,458,051 million (Group)",ZENITHBANK,2025,111,,lookup,test,Yes,
+31,What were Zenith Bank's total assets at 31 December 2024?,"N29,957,525 million (Group)",ZENITHBANK,2024,41,ZENITHBANK 2025 111,lookup,test,Yes,
+32,What was Zenith Bank's net interest income in 2025?,"N2,639,532 million (Group)",ZENITHBANK,2025,110,,lookup,dev,Yes,
+33,What was Zenith Bank's interest and similar income in 2025?,"N3,672,961 million (Group)",ZENITHBANK,2025,110,,lookup,test,Yes,
+34,How much impairment charge on financial instruments did Zenith Bank record in 2025?,"N742,188 million (Group)",ZENITHBANK,2025,110,,lookup,test,Yes,
+35,What were Zenith Bank's gross earnings in 2025?,"N4,192,003 million (Group)",ZENITHBANK,2025,4,,lookup,test,Yes,
+36,What total dividend per share did Zenith Bank declare for 2025?,N10.00 per share (interim N1.25 + final N8.75); 2024: N5.00,ZENITHBANK,2025,4,,lookup,dev,Yes,
+37,How many branches did Zenith Bank have at 31 December 2025?,456 branches (plus 84 cash centres),ZENITHBANK,2025,4,,lookup,test,Yes,
+38,What were Zenith Bank's customers' deposits at 31 December 2025?,"N24,329,961 million (Group)",ZENITHBANK,2025,111,,lookup,test,Yes,Text layer column order is jumbled - verify this one carefully on the page
+39,Who is Zenith Bank's external auditor?,PricewaterhouseCoopers (PwC),ZENITHBANK,2025,2,ZENITHBANK 2024 2,lookup,test,Yes,
+40,What were Stanbic IBTC's total assets at the end of 2024?,"N6,912,092 million (Group)",STANBIC,2024,39,STANBIC 2025 40,lookup,dev,Yes,
+41,What was Stanbic IBTC's profit before tax in 2025?,"N551,757 million (Group)",STANBIC,2025,41,STANBIC 2025 3,lookup,test,Yes,"Check: 881,504 - 329,747 = 551,757"
+42,What was Stanbic IBTC's profit before tax in 2024?,"N303,796 million (Group)",STANBIC,2024,40,STANBIC 2025 41; STANBIC 2025 3,lookup,test,Yes,
+43,What was Stanbic IBTC's profit after tax in 2025?,"N380,796 million (Group)",STANBIC,2025,41,STANBIC 2025 3,lookup,test,Yes,"Check: 551,757 - 170,961 = 380,796"
+44,What was Stanbic IBTC's net interest income in 2025?,"N585,008 million (Group)",STANBIC,2025,41,,lookup,dev,Yes,"Check: 787,052 - 202,044 = 585,008"
+45,What were Stanbic IBTC's gross earnings in 2025?,"N1,136,869 million (Group)",STANBIC,2025,3,STANBIC 2025 190,lookup,test,Yes,
+46,What final dividend did Stanbic IBTC's directors recommend for 2025?,400 kobo per share (2024: 300 kobo),STANBIC,2025,3,,lookup,test,Yes,
+47,What were Stanbic IBTC's basic earnings per share in 2025?,"2,368 kobo (Group); 2024: 1,394 kobo",STANBIC,2025,41,,lookup,test,Yes,
+48,What was Stanbic IBTC's total equity at the end of 2025?,"N1,123,903 million (Group)",STANBIC,2025,40,,lookup,dev,Yes,
+49,Which hyperinflationary economy did Dangote Cement apply IAS 29 to in 2025?,Sierra Leone - restated using CPI conversion factors from Sierra Leone's statistics office,DANGCEM,2025,87,,narrative,test,Yes,
+50,For which countries did Dangote Cement apply hyperinflation accounting (IAS 29) in 2024?,"Ethiopia, Sierra Leone and Ghana",DANGCEM,2024,100,DANGCEM 2024 101,narrative,test,Yes,
+51,What is Dangote Cement's dividend policy?,"Dividends reflect the Company's earnings and cash flow while keeping appropriate dividend cover, considering the capital needed to fund operations and expansion plans",DANGCEM,2025,4,,narrative,test,Yes,
+52,Which financial risks does Dangote Cement's Corporate Treasury manage?,"Market risk (mainly foreign currency exchange rates and interest rates), credit risk and liquidity risk",DANGCEM,2025,79,,narrative,dev,Yes,
+53,What events after the reporting period did Dangote Cement disclose for 2025?,Proposed dividend of N45.00 per share on 26 Feb 2026 (N753.8bn); no other material events,DANGCEM,2025,89,,narrative,test,Yes,
+54,What foreign currency risks did Dangote Cement describe in its 2024 report?,Exposure from foreign-currency transactions; income mostly in local currency while much capex is in foreign currency; managed by matching assets and liabilities to each country's functional currency,DANGCEM,2024,92,,narrative,test,Yes,
+55,What subsidiaries does Zenith Bank have?,"Six: Zenith Bank (Ghana), Zenith Bank (UK), Zenith Bank (Sierra Leone), Zenith Bank (The Gambia), Zenith Pensions Custodian, Zenith Nominees",ZENITHBANK,2025,4,ZENITHBANK 2025 116; ZENITHBANK 2024 4; ZENITHBANK 2024 46,narrative,test,Yes,
+56,How does Zenith Bank account for hyperinflation in its subsidiaries?,Applies IAS 29 to subsidiaries where 3-year cumulative inflation approaches/exceeds 100% (Ghana and Sierra Leone from 2023); Ghana judged no longer hyperinflationary as of October 2025,ZENITHBANK,2025,136,,narrative,dev,Yes,
+57,How did Zenith Bank's gross earnings and profit before tax move in 2025?,Gross earnings rose 6% while profit before tax fell 5%,ZENITHBANK,2025,4,,narrative,test,Yes,
+58,What withholding tax applies to Zenith Bank's dividends?,10% withholding tax in the hands of qualified recipients,ZENITHBANK,2025,274,,narrative,test,Yes,
+59,What did Stanbic IBTC's auditors say about their tenure in the 2025 report?,PwC will retire as auditors at the end of the May 2026 AGM; new external auditors will be proposed for shareholder approval,STANBIC,2025,7,,narrative,test,Yes,
+60,What subsidiaries does Stanbic IBTC Holdings have?,"Ten direct subsidiaries (Bank, Pension Managers, Asset Management, Capital, Insurance, Stockbrokers, Ventures, Insurance Brokers, Trustees, Zest Payments) and one indirect (Stanbic IBTC Nominees)",STANBIC,2025,3,STANBIC 2024 3,narrative,dev,Yes,
+61,Summarise Stanbic IBTC's operating results for 2025.,"Gross earnings +38.09%, profit before tax +81.62%, profit after tax +69.01%; final dividend 400 kobo",STANBIC,2025,3,,narrative,test,Yes,
+62,"Which had larger total assets at the end of 2025, Zenith Bank or Stanbic IBTC?","Zenith Bank: N31,458,051 million vs Stanbic IBTC N8,620,110 million",ZENITHBANK,2025,111,STANBIC 2025 40,comparison,test,Yes,
+63,How much did Dangote Cement's revenue grow from 2024 to 2025?,"From N3,580,550m to N4,306,704m, about +20.3% (Group)",DANGCEM,2025,21,,comparison,test,Yes,
+64,How did Stanbic IBTC's profit after tax change between 2024 and 2025?,"Up 69.01%: from N225,311m to N380,796m (Group)",STANBIC,2025,3,STANBIC 2025 41,comparison,dev,Yes,
+65,"Which earned more profit after tax in 2025, Dangote Cement or Zenith Bank?","Zenith Bank N1,040,546m vs Dangote Cement N1,014,921m (Group)",ZENITHBANK,2025,110,DANGCEM 2025 21,comparison,test,Yes,
+66,Compare the 2025 dividend per share of Zenith Bank and Dangote Cement.,Zenith N10.00 total vs Dangote N45.00 proposed,ZENITHBANK,2025,4,DANGCEM 2025 4,comparison,test,Yes,
+67,Did Zenith Bank's profit before tax rise or fall in 2025 compared with 2024?,"Fell from N1,326,851m to N1,263,370m (Group), about -5%",ZENITHBANK,2025,110,ZENITHBANK 2025 4,comparison,test,Yes,
+68,How did Stanbic IBTC's net interest income change from 2024 to 2025?,"Rose from N410,451m to N585,008m (Group), about +42.5%",STANBIC,2025,41,,comparison,dev,Yes,
+69,How did the countries where Dangote Cement applied hyperinflation accounting change between 2024 and 2025?,"2024: Ethiopia, Sierra Leone and Ghana; 2025: Sierra Leone only",DANGCEM,2025,87,DANGCEM 2024 100,comparison,test,Yes,
+70,What was GTCO's profit before tax in 2025?,NOT_FOUND,--,,,,refusal,test,Yes,GTCO is not in the index
+71,What will Dangote Cement's revenue be in 2026?,NOT_FOUND,--,,,,refusal,test,Yes,Forecast - not reported
+72,What was Stanbic IBTC's profit before tax for the first quarter of 2025?,NOT_FOUND,--,,,,refusal,dev,Yes,Only full-year reports are indexed
+73,What were MTN Nigeria's total assets in 2024?,NOT_FOUND,--,,,,refusal,test,Yes,Company not in the index
+74,What was Zenith Bank's share price on 31 December 2025?,NOT_FOUND,--,,,,refusal,test,Yes,Check the report does not state it; change to another refusal if it does
